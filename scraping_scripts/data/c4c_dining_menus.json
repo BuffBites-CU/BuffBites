@@ -311,9 +311,9 @@
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
-              "protein_g": 0.0,
-              "potassium_mg": 132.0,
-              "calcium_mg": 5.6,
+              "protein_g": 1.0,
+              "potassium_mg": 134.0,
+              "calcium_mg": 6.0,
               "iron_mg": 0.2
             }
           },
@@ -4297,7 +4297,7 @@
               "saturated_fat_g": 12.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 61.0,
-              "sodium_mg": 365.0,
+              "sodium_mg": 364.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -8480,7 +8480,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -14941,7 +14941,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -19115,7 +19115,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -26268,15 +26268,15 @@
               "fat_g": 10.0,
               "saturated_fat_g": 3.9,
               "trans_fat_g": 0.5,
-              "cholesterol_mg": 41.0,
-              "sodium_mg": 560.0,
+              "cholesterol_mg": 42.0,
+              "sodium_mg": 561.0,
               "carbohydrates_g": 27.0,
               "fiber_g": 12.0,
               "added_sugar_g": 1.0,
               "total_sugar_g": 2.0,
               "protein_g": 22.0,
               "potassium_mg": 354210.0,
-              "calcium_mg": 35.0,
+              "calcium_mg": 36.0,
               "iron_mg": 3.8
             }
           },
@@ -26427,7 +26427,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -30577,7 +30577,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -35126,8 +35126,8 @@
             "name": "Spicy Kimchi",
             "description": "",
             "serving_size": "2 oz",
-            "calories": 9.0,
-            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosodium Glutamate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum..",
+            "calories": 20.0,
+            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosdium Glutimate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum., Contains: Fish (Anchovy).",
             "allergens": [
               "Fish"
             ],
@@ -35135,20 +35135,20 @@
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 9.0,
-              "fat_g": 0.3,
+              "calories": 20.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 282.0,
-              "carbohydrates_g": 1.0,
+              "sodium_mg": 506.0,
+              "carbohydrates_g": 4.0,
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
-              "protein_g": 1.0,
-              "potassium_mg": 86.0,
-              "calcium_mg": 19.0,
-              "iron_mg": 1.4
+              "protein_g": 0.0,
+              "potassium_mg": 142.0,
+              "calcium_mg": 40.0,
+              "iron_mg": 0.0
             }
           }
         ],
@@ -37885,7 +37885,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -41945,7 +41945,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -42540,15 +42540,15 @@
               "fat_g": 10.0,
               "saturated_fat_g": 3.9,
               "trans_fat_g": 0.5,
-              "cholesterol_mg": 41.0,
-              "sodium_mg": 560.0,
+              "cholesterol_mg": 42.0,
+              "sodium_mg": 561.0,
               "carbohydrates_g": 27.0,
               "fiber_g": 12.0,
               "added_sugar_g": 1.0,
               "total_sugar_g": 2.0,
               "protein_g": 22.0,
               "potassium_mg": 354210.0,
-              "calcium_mg": 35.0,
+              "calcium_mg": 36.0,
               "iron_mg": 3.8
             }
           },
@@ -48767,15 +48767,15 @@
               "fat_g": 10.0,
               "saturated_fat_g": 3.9,
               "trans_fat_g": 0.5,
-              "cholesterol_mg": 41.0,
-              "sodium_mg": 560.0,
+              "cholesterol_mg": 42.0,
+              "sodium_mg": 561.0,
               "carbohydrates_g": 27.0,
               "fiber_g": 12.0,
               "added_sugar_g": 1.0,
               "total_sugar_g": 2.0,
               "protein_g": 22.0,
               "potassium_mg": 354210.0,
-              "calcium_mg": 35.0,
+              "calcium_mg": 36.0,
               "iron_mg": 3.8
             }
           },
@@ -49070,7 +49070,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -53107,7 +53107,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -59568,7 +59568,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -63512,7 +63512,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -66290,30 +66290,30 @@
             }
           },
           {
-            "name": "Shredded Pulled Pork",
+            "name": "Pork Carnitas",
             "description": "",
-            "serving_size": "4 oz serving",
-            "calories": 267.0,
-            "ingredients": "Pork Shoulder Butt Boneless, Brown Sugar, Chili Powder (Ingredients:  Jalapeno Chili Powder), Garlic Powder, Kosher Salt, Black pepper (Black Pepper), Cayenne Pepper (Black Pepper), Colman's Dry Mustard (Mustard flour. 100% pure white & brown mustard seeds.).",
+            "serving_size": "2 oz serving",
+            "calories": 144.0,
+            "ingredients": "Pork Shoulder Butt Boneless, Garlic Granules, Ground Cumin Seed, Oregano Leaf, Chili Powder (Ingredients:  Jalapeno Chili Powder), Kosher Salt, Coriander - Ground, Black pepper (Black Pepper).",
             "allergens": [],
             "dietary_labels": [],
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 267.0,
-              "fat_g": 15.0,
-              "saturated_fat_g": 6.0,
+              "calories": 144.0,
+              "fat_g": 8.0,
+              "saturated_fat_g": 2.9,
               "trans_fat_g": 0.1,
-              "cholesterol_mg": 113.0,
-              "sodium_mg": 127.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "cholesterol_mg": 57.0,
+              "sodium_mg": 189.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
-              "protein_g": 30.0,
-              "potassium_mg": 369.0,
-              "calcium_mg": 30.0,
-              "iron_mg": 2.2
+              "protein_g": 16.0,
+              "potassium_mg": 231.0,
+              "calcium_mg": 33.5,
+              "iron_mg": 2.0
             }
           }
         ],
@@ -68460,8 +68460,8 @@
             "name": "Spicy Kimchi",
             "description": "",
             "serving_size": "1 oz",
-            "calories": 5.0,
-            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosodium Glutamate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum..",
+            "calories": 10.0,
+            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosdium Glutimate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum., Contains: Fish (Anchovy).",
             "allergens": [
               "Fish"
             ],
@@ -68469,20 +68469,20 @@
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 5.0,
-              "fat_g": 0.1,
+              "calories": 10.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 141.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "sodium_mg": 253.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 0.0,
+              "total_sugar_g": 1.0,
               "protein_g": 0.0,
-              "potassium_mg": 43.0,
-              "calcium_mg": 9.5,
-              "iron_mg": 0.7
+              "potassium_mg": 71.0,
+              "calcium_mg": 20.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -69581,7 +69581,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -73651,7 +73651,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -76265,30 +76265,30 @@
             }
           },
           {
-            "name": "Shredded Pulled Pork",
+            "name": "Pork Carnitas",
             "description": "",
-            "serving_size": "4 oz serving",
-            "calories": 267.0,
-            "ingredients": "Pork Shoulder Butt Boneless, Brown Sugar, Chili Powder (Ingredients:  Jalapeno Chili Powder), Garlic Powder, Kosher Salt, Black pepper (Black Pepper), Cayenne Pepper (Black Pepper), Colman's Dry Mustard (Mustard flour. 100% pure white & brown mustard seeds.).",
+            "serving_size": "2 oz serving",
+            "calories": 144.0,
+            "ingredients": "Pork Shoulder Butt Boneless, Garlic Granules, Ground Cumin Seed, Oregano Leaf, Chili Powder (Ingredients:  Jalapeno Chili Powder), Kosher Salt, Coriander - Ground, Black pepper (Black Pepper).",
             "allergens": [],
             "dietary_labels": [],
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 267.0,
-              "fat_g": 15.0,
-              "saturated_fat_g": 6.0,
+              "calories": 144.0,
+              "fat_g": 8.0,
+              "saturated_fat_g": 2.9,
               "trans_fat_g": 0.1,
-              "cholesterol_mg": 113.0,
-              "sodium_mg": 127.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "cholesterol_mg": 57.0,
+              "sodium_mg": 189.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
-              "protein_g": 30.0,
-              "potassium_mg": 369.0,
-              "calcium_mg": 30.0,
-              "iron_mg": 2.2
+              "protein_g": 16.0,
+              "potassium_mg": 231.0,
+              "calcium_mg": 33.5,
+              "iron_mg": 2.0
             }
           }
         ],
@@ -78801,8 +78801,8 @@
             "name": "Spicy Kimchi",
             "description": "",
             "serving_size": "1 oz",
-            "calories": 5.0,
-            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosodium Glutamate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum..",
+            "calories": 10.0,
+            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosdium Glutimate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum., Contains: Fish (Anchovy).",
             "allergens": [
               "Fish"
             ],
@@ -78810,20 +78810,20 @@
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 5.0,
-              "fat_g": 0.1,
+              "calories": 10.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 141.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "sodium_mg": 253.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 0.0,
+              "total_sugar_g": 1.0,
               "protein_g": 0.0,
-              "potassium_mg": 43.0,
-              "calcium_mg": 9.5,
-              "iron_mg": 0.7
+              "potassium_mg": 71.0,
+              "calcium_mg": 20.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -79041,30 +79041,32 @@
             }
           },
           {
-            "name": "Sambal",
+            "name": "Sambal Ground Chili Paste",
             "description": "",
-            "serving_size": "2 fl oz",
-            "calories": 38.0,
-            "ingredients": "Fresno Red Peppers, Rice Wine Vinegar (Rice vinegar, water, high fructose corn syrup, salt, brown sugar.), Water, Roma Tomatoes, Ginger, Garlic, Green Onion, Kosher Salt.",
+            "serving_size": "1 Tbsp",
+            "calories": 0.0,
+            "ingredients": "Ingredients: Chili, Salt, Acetic Acid, Potassium Sorbate and Sodium metabisulfite as preservatives, Xanthan Gum.CONTAINS SULPHITE (SODIUM METABISULFITE).",
             "allergens": [],
-            "dietary_labels": [],
-            "is_vegan": false,
-            "is_vegetarian": false,
+            "dietary_labels": [
+              "Vegan"
+            ],
+            "is_vegan": true,
+            "is_vegetarian": true,
             "nutrition": {
-              "calories": 38.0,
-              "fat_g": 0.2,
+              "calories": 0.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 446.0,
-              "carbohydrates_g": 9.0,
-              "fiber_g": 1.0,
+              "sodium_mg": 315.0,
+              "carbohydrates_g": 0.0,
+              "fiber_g": 0.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 6.0,
-              "protein_g": 1.0,
-              "potassium_mg": 130.0,
-              "calcium_mg": 14.0,
-              "iron_mg": 0.3
+              "total_sugar_g": 0.0,
+              "protein_g": 0.0,
+              "potassium_mg": 63.0,
+              "calcium_mg": 4.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -79751,7 +79753,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -83927,7 +83929,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -87234,30 +87236,30 @@
             }
           },
           {
-            "name": "Shredded Pulled Pork",
+            "name": "Pork Carnitas",
             "description": "",
-            "serving_size": "4 oz serving",
-            "calories": 267.0,
-            "ingredients": "Pork Shoulder Butt Boneless, Brown Sugar, Chili Powder (Ingredients:  Jalapeno Chili Powder), Garlic Powder, Kosher Salt, Black pepper (Black Pepper), Cayenne Pepper (Black Pepper), Colman's Dry Mustard (Mustard flour. 100% pure white & brown mustard seeds.).",
+            "serving_size": "2 oz serving",
+            "calories": 144.0,
+            "ingredients": "Pork Shoulder Butt Boneless, Garlic Granules, Ground Cumin Seed, Oregano Leaf, Chili Powder (Ingredients:  Jalapeno Chili Powder), Kosher Salt, Coriander - Ground, Black pepper (Black Pepper).",
             "allergens": [],
             "dietary_labels": [],
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 267.0,
-              "fat_g": 15.0,
-              "saturated_fat_g": 6.0,
+              "calories": 144.0,
+              "fat_g": 8.0,
+              "saturated_fat_g": 2.9,
               "trans_fat_g": 0.1,
-              "cholesterol_mg": 113.0,
-              "sodium_mg": 127.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "cholesterol_mg": 57.0,
+              "sodium_mg": 189.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
-              "protein_g": 30.0,
-              "potassium_mg": 369.0,
-              "calcium_mg": 30.0,
-              "iron_mg": 2.2
+              "protein_g": 16.0,
+              "potassium_mg": 231.0,
+              "calcium_mg": 33.5,
+              "iron_mg": 2.0
             }
           },
           {
@@ -89890,8 +89892,8 @@
             "name": "Spicy Kimchi",
             "description": "",
             "serving_size": "1 oz",
-            "calories": 5.0,
-            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosodium Glutamate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum..",
+            "calories": 10.0,
+            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosdium Glutimate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum., Contains: Fish (Anchovy).",
             "allergens": [
               "Fish"
             ],
@@ -89899,20 +89901,20 @@
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 5.0,
-              "fat_g": 0.1,
+              "calories": 10.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 141.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "sodium_mg": 253.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 0.0,
+              "total_sugar_g": 1.0,
               "protein_g": 0.0,
-              "potassium_mg": 43.0,
-              "calcium_mg": 9.5,
-              "iron_mg": 0.7
+              "potassium_mg": 71.0,
+              "calcium_mg": 20.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -90280,30 +90282,32 @@
             }
           },
           {
-            "name": "Sambal",
+            "name": "Sambal Ground Chili Paste",
             "description": "",
-            "serving_size": "2 fl oz",
-            "calories": 38.0,
-            "ingredients": "Fresno Red Peppers, Rice Wine Vinegar (Rice vinegar, water, high fructose corn syrup, salt, brown sugar.), Water, Roma Tomatoes, Ginger, Garlic, Green Onion, Kosher Salt.",
+            "serving_size": "1 Tbsp",
+            "calories": 0.0,
+            "ingredients": "Ingredients: Chili, Salt, Acetic Acid, Potassium Sorbate and Sodium metabisulfite as preservatives, Xanthan Gum.CONTAINS SULPHITE (SODIUM METABISULFITE).",
             "allergens": [],
-            "dietary_labels": [],
-            "is_vegan": false,
-            "is_vegetarian": false,
+            "dietary_labels": [
+              "Vegan"
+            ],
+            "is_vegan": true,
+            "is_vegetarian": true,
             "nutrition": {
-              "calories": 38.0,
-              "fat_g": 0.2,
+              "calories": 0.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 446.0,
-              "carbohydrates_g": 9.0,
-              "fiber_g": 1.0,
+              "sodium_mg": 315.0,
+              "carbohydrates_g": 0.0,
+              "fiber_g": 0.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 6.0,
-              "protein_g": 1.0,
-              "potassium_mg": 130.0,
-              "calcium_mg": 14.0,
-              "iron_mg": 0.3
+              "total_sugar_g": 0.0,
+              "protein_g": 0.0,
+              "potassium_mg": 63.0,
+              "calcium_mg": 4.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -90834,15 +90838,15 @@
               "fat_g": 10.0,
               "saturated_fat_g": 3.9,
               "trans_fat_g": 0.5,
-              "cholesterol_mg": 41.0,
-              "sodium_mg": 560.0,
+              "cholesterol_mg": 42.0,
+              "sodium_mg": 561.0,
               "carbohydrates_g": 27.0,
               "fiber_g": 12.0,
               "added_sugar_g": 1.0,
               "total_sugar_g": 2.0,
               "protein_g": 22.0,
               "potassium_mg": 354210.0,
-              "calcium_mg": 35.0,
+              "calcium_mg": 36.0,
               "iron_mg": 3.8
             }
           },
@@ -91214,7 +91218,7 @@
               "saturated_fat_g": 12.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 61.0,
-              "sodium_mg": 365.0,
+              "sodium_mg": 364.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -95172,7 +95176,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -98524,30 +98528,30 @@
             }
           },
           {
-            "name": "Shredded Pulled Pork",
+            "name": "Pork Carnitas",
             "description": "",
-            "serving_size": "4 oz serving",
-            "calories": 267.0,
-            "ingredients": "Pork Shoulder Butt Boneless, Brown Sugar, Chili Powder (Ingredients:  Jalapeno Chili Powder), Garlic Powder, Kosher Salt, Black pepper (Black Pepper), Cayenne Pepper (Black Pepper), Colman's Dry Mustard (Mustard flour. 100% pure white & brown mustard seeds.).",
+            "serving_size": "2 oz serving",
+            "calories": 144.0,
+            "ingredients": "Pork Shoulder Butt Boneless, Garlic Granules, Ground Cumin Seed, Oregano Leaf, Chili Powder (Ingredients:  Jalapeno Chili Powder), Kosher Salt, Coriander - Ground, Black pepper (Black Pepper).",
             "allergens": [],
             "dietary_labels": [],
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 267.0,
-              "fat_g": 15.0,
-              "saturated_fat_g": 6.0,
+              "calories": 144.0,
+              "fat_g": 8.0,
+              "saturated_fat_g": 2.9,
               "trans_fat_g": 0.1,
-              "cholesterol_mg": 113.0,
-              "sodium_mg": 127.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "cholesterol_mg": 57.0,
+              "sodium_mg": 189.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
-              "protein_g": 30.0,
-              "potassium_mg": 369.0,
-              "calcium_mg": 30.0,
-              "iron_mg": 2.2
+              "protein_g": 16.0,
+              "potassium_mg": 231.0,
+              "calcium_mg": 33.5,
+              "iron_mg": 2.0
             }
           }
         ],
@@ -99789,8 +99793,8 @@
             "name": "Spicy Kimchi",
             "description": "",
             "serving_size": "2 oz",
-            "calories": 9.0,
-            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosodium Glutamate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum..",
+            "calories": 20.0,
+            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosdium Glutimate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum., Contains: Fish (Anchovy).",
             "allergens": [
               "Fish"
             ],
@@ -99798,20 +99802,20 @@
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 9.0,
-              "fat_g": 0.3,
+              "calories": 20.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 282.0,
-              "carbohydrates_g": 1.0,
+              "sodium_mg": 506.0,
+              "carbohydrates_g": 4.0,
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
-              "protein_g": 1.0,
-              "potassium_mg": 86.0,
-              "calcium_mg": 19.0,
-              "iron_mg": 1.4
+              "protein_g": 0.0,
+              "potassium_mg": 142.0,
+              "calcium_mg": 40.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -101876,30 +101880,32 @@
             }
           },
           {
-            "name": "Sambal",
+            "name": "Sambal Ground Chili Paste",
             "description": "",
-            "serving_size": "2 fl oz",
-            "calories": 38.0,
-            "ingredients": "Fresno Red Peppers, Rice Wine Vinegar (Rice vinegar, water, high fructose corn syrup, salt, brown sugar.), Water, Roma Tomatoes, Ginger, Garlic, Green Onion, Kosher Salt.",
+            "serving_size": "1 Tbsp",
+            "calories": 0.0,
+            "ingredients": "Ingredients: Chili, Salt, Acetic Acid, Potassium Sorbate and Sodium metabisulfite as preservatives, Xanthan Gum.CONTAINS SULPHITE (SODIUM METABISULFITE).",
             "allergens": [],
-            "dietary_labels": [],
-            "is_vegan": false,
-            "is_vegetarian": false,
+            "dietary_labels": [
+              "Vegan"
+            ],
+            "is_vegan": true,
+            "is_vegetarian": true,
             "nutrition": {
-              "calories": 38.0,
-              "fat_g": 0.2,
+              "calories": 0.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 446.0,
-              "carbohydrates_g": 9.0,
-              "fiber_g": 1.0,
+              "sodium_mg": 315.0,
+              "carbohydrates_g": 0.0,
+              "fiber_g": 0.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 6.0,
-              "protein_g": 1.0,
-              "potassium_mg": 130.0,
-              "calcium_mg": 14.0,
-              "iron_mg": 0.3
+              "total_sugar_g": 0.0,
+              "protein_g": 0.0,
+              "potassium_mg": 63.0,
+              "calcium_mg": 4.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -102691,7 +102697,7 @@
               "saturated_fat_g": 12.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 61.0,
-              "sodium_mg": 365.0,
+              "sodium_mg": 364.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -106700,7 +106706,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -107264,15 +107270,15 @@
               "fat_g": 10.0,
               "saturated_fat_g": 3.9,
               "trans_fat_g": 0.5,
-              "cholesterol_mg": 41.0,
-              "sodium_mg": 560.0,
+              "cholesterol_mg": 42.0,
+              "sodium_mg": 561.0,
               "carbohydrates_g": 27.0,
               "fiber_g": 12.0,
               "added_sugar_g": 1.0,
               "total_sugar_g": 2.0,
               "protein_g": 22.0,
               "potassium_mg": 354210.0,
-              "calcium_mg": 35.0,
+              "calcium_mg": 36.0,
               "iron_mg": 3.8
             }
           },
@@ -109189,9 +109195,9 @@
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
-              "protein_g": 0.0,
-              "potassium_mg": 132.0,
-              "calcium_mg": 5.6,
+              "protein_g": 1.0,
+              "potassium_mg": 134.0,
+              "calcium_mg": 6.0,
               "iron_mg": 0.2
             }
           },
@@ -110244,30 +110250,30 @@
             }
           },
           {
-            "name": "Shredded Pulled Pork",
+            "name": "Pork Carnitas",
             "description": "",
-            "serving_size": "4 oz serving",
-            "calories": 267.0,
-            "ingredients": "Pork Shoulder Butt Boneless, Brown Sugar, Chili Powder (Ingredients:  Jalapeno Chili Powder), Garlic Powder, Kosher Salt, Black pepper (Black Pepper), Cayenne Pepper (Black Pepper), Colman's Dry Mustard (Mustard flour. 100% pure white & brown mustard seeds.).",
+            "serving_size": "2 oz serving",
+            "calories": 144.0,
+            "ingredients": "Pork Shoulder Butt Boneless, Garlic Granules, Ground Cumin Seed, Oregano Leaf, Chili Powder (Ingredients:  Jalapeno Chili Powder), Kosher Salt, Coriander - Ground, Black pepper (Black Pepper).",
             "allergens": [],
             "dietary_labels": [],
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 267.0,
-              "fat_g": 15.0,
-              "saturated_fat_g": 6.0,
+              "calories": 144.0,
+              "fat_g": 8.0,
+              "saturated_fat_g": 2.9,
               "trans_fat_g": 0.1,
-              "cholesterol_mg": 113.0,
-              "sodium_mg": 127.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "cholesterol_mg": 57.0,
+              "sodium_mg": 189.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
-              "protein_g": 30.0,
-              "potassium_mg": 369.0,
-              "calcium_mg": 30.0,
-              "iron_mg": 2.2
+              "protein_g": 16.0,
+              "potassium_mg": 231.0,
+              "calcium_mg": 33.5,
+              "iron_mg": 2.0
             }
           },
           {
@@ -112989,8 +112995,8 @@
             "name": "Spicy Kimchi",
             "description": "",
             "serving_size": "1 oz",
-            "calories": 5.0,
-            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosodium Glutamate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum..",
+            "calories": 10.0,
+            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosdium Glutimate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum., Contains: Fish (Anchovy).",
             "allergens": [
               "Fish"
             ],
@@ -112998,20 +113004,20 @@
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 5.0,
-              "fat_g": 0.1,
+              "calories": 10.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 141.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "sodium_mg": 253.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 0.0,
+              "total_sugar_g": 1.0,
               "protein_g": 0.0,
-              "potassium_mg": 43.0,
-              "calcium_mg": 9.5,
-              "iron_mg": 0.7
+              "potassium_mg": 71.0,
+              "calcium_mg": 20.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -113383,30 +113389,32 @@
             }
           },
           {
-            "name": "Sambal",
+            "name": "Sambal Ground Chili Paste",
             "description": "",
-            "serving_size": "2 fl oz",
-            "calories": 38.0,
-            "ingredients": "Fresno Red Peppers, Rice Wine Vinegar (Rice vinegar, water, high fructose corn syrup, salt, brown sugar.), Water, Roma Tomatoes, Ginger, Garlic, Green Onion, Kosher Salt.",
+            "serving_size": "1 Tbsp",
+            "calories": 0.0,
+            "ingredients": "Ingredients: Chili, Salt, Acetic Acid, Potassium Sorbate and Sodium metabisulfite as preservatives, Xanthan Gum.CONTAINS SULPHITE (SODIUM METABISULFITE).",
             "allergens": [],
-            "dietary_labels": [],
-            "is_vegan": false,
-            "is_vegetarian": false,
+            "dietary_labels": [
+              "Vegan"
+            ],
+            "is_vegan": true,
+            "is_vegetarian": true,
             "nutrition": {
-              "calories": 38.0,
-              "fat_g": 0.2,
+              "calories": 0.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 446.0,
-              "carbohydrates_g": 9.0,
-              "fiber_g": 1.0,
+              "sodium_mg": 315.0,
+              "carbohydrates_g": 0.0,
+              "fiber_g": 0.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 6.0,
-              "protein_g": 1.0,
-              "potassium_mg": 130.0,
-              "calcium_mg": 14.0,
-              "iron_mg": 0.3
+              "total_sugar_g": 0.0,
+              "protein_g": 0.0,
+              "potassium_mg": 63.0,
+              "calcium_mg": 4.0,
+              "iron_mg": 0.0
             }
           }
         ],
@@ -113691,15 +113699,15 @@
               "fat_g": 10.0,
               "saturated_fat_g": 3.9,
               "trans_fat_g": 0.5,
-              "cholesterol_mg": 41.0,
-              "sodium_mg": 560.0,
+              "cholesterol_mg": 42.0,
+              "sodium_mg": 561.0,
               "carbohydrates_g": 27.0,
               "fiber_g": 12.0,
               "added_sugar_g": 1.0,
               "total_sugar_g": 2.0,
               "protein_g": 22.0,
               "potassium_mg": 354210.0,
-              "calcium_mg": 35.0,
+              "calcium_mg": 36.0,
               "iron_mg": 3.8
             }
           },
@@ -114161,7 +114169,7 @@
               "saturated_fat_g": 12.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 61.0,
-              "sodium_mg": 365.0,
+              "sodium_mg": 364.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -118176,7 +118184,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -120196,9 +120204,9 @@
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
-              "protein_g": 0.0,
-              "potassium_mg": 132.0,
-              "calcium_mg": 5.6,
+              "protein_g": 1.0,
+              "potassium_mg": 134.0,
+              "calcium_mg": 6.0,
               "iron_mg": 0.2
             }
           },
@@ -121312,30 +121320,30 @@
             }
           },
           {
-            "name": "Shredded Pulled Pork",
+            "name": "Pork Carnitas",
             "description": "",
-            "serving_size": "4 oz serving",
-            "calories": 267.0,
-            "ingredients": "Pork Shoulder Butt Boneless, Brown Sugar, Chili Powder (Ingredients:  Jalapeno Chili Powder), Garlic Powder, Kosher Salt, Black pepper (Black Pepper), Cayenne Pepper (Black Pepper), Colman's Dry Mustard (Mustard flour. 100% pure white & brown mustard seeds.).",
+            "serving_size": "2 oz serving",
+            "calories": 144.0,
+            "ingredients": "Pork Shoulder Butt Boneless, Garlic Granules, Ground Cumin Seed, Oregano Leaf, Chili Powder (Ingredients:  Jalapeno Chili Powder), Kosher Salt, Coriander - Ground, Black pepper (Black Pepper).",
             "allergens": [],
             "dietary_labels": [],
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 267.0,
-              "fat_g": 15.0,
-              "saturated_fat_g": 6.0,
+              "calories": 144.0,
+              "fat_g": 8.0,
+              "saturated_fat_g": 2.9,
               "trans_fat_g": 0.1,
-              "cholesterol_mg": 113.0,
-              "sodium_mg": 127.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "cholesterol_mg": 57.0,
+              "sodium_mg": 189.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
-              "protein_g": 30.0,
-              "potassium_mg": 369.0,
-              "calcium_mg": 30.0,
-              "iron_mg": 2.2
+              "protein_g": 16.0,
+              "potassium_mg": 231.0,
+              "calcium_mg": 33.5,
+              "iron_mg": 2.0
             }
           }
         ],
@@ -123752,8 +123760,8 @@
             "name": "Spicy Kimchi",
             "description": "",
             "serving_size": "1 oz",
-            "calories": 5.0,
-            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosodium Glutamate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum..",
+            "calories": 10.0,
+            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosdium Glutimate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum., Contains: Fish (Anchovy).",
             "allergens": [
               "Fish"
             ],
@@ -123761,20 +123769,20 @@
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 5.0,
-              "fat_g": 0.1,
+              "calories": 10.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 141.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "sodium_mg": 253.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 0.0,
+              "total_sugar_g": 1.0,
               "protein_g": 0.0,
-              "potassium_mg": 43.0,
-              "calcium_mg": 9.5,
-              "iron_mg": 0.7
+              "potassium_mg": 71.0,
+              "calcium_mg": 20.0,
+              "iron_mg": 0.0
             }
           }
         ],
@@ -124112,30 +124120,32 @@
             }
           },
           {
-            "name": "Sambal",
+            "name": "Sambal Ground Chili Paste",
             "description": "",
-            "serving_size": "2 fl oz",
-            "calories": 38.0,
-            "ingredients": "Fresno Red Peppers, Rice Wine Vinegar (Rice vinegar, water, high fructose corn syrup, salt, brown sugar.), Water, Roma Tomatoes, Ginger, Garlic, Green Onion, Kosher Salt.",
+            "serving_size": "1 Tbsp",
+            "calories": 0.0,
+            "ingredients": "Ingredients: Chili, Salt, Acetic Acid, Potassium Sorbate and Sodium metabisulfite as preservatives, Xanthan Gum.CONTAINS SULPHITE (SODIUM METABISULFITE).",
             "allergens": [],
-            "dietary_labels": [],
-            "is_vegan": false,
-            "is_vegetarian": false,
+            "dietary_labels": [
+              "Vegan"
+            ],
+            "is_vegan": true,
+            "is_vegetarian": true,
             "nutrition": {
-              "calories": 38.0,
-              "fat_g": 0.2,
+              "calories": 0.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 446.0,
-              "carbohydrates_g": 9.0,
-              "fiber_g": 1.0,
+              "sodium_mg": 315.0,
+              "carbohydrates_g": 0.0,
+              "fiber_g": 0.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 6.0,
-              "protein_g": 1.0,
-              "potassium_mg": 130.0,
-              "calcium_mg": 14.0,
-              "iron_mg": 0.3
+              "total_sugar_g": 0.0,
+              "protein_g": 0.0,
+              "potassium_mg": 63.0,
+              "calcium_mg": 4.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -124945,7 +124955,7 @@
               "saturated_fat_g": 12.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 61.0,
-              "sodium_mg": 365.0,
+              "sodium_mg": 364.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -128952,7 +128962,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -130690,7 +130700,7 @@
             "description": "",
             "serving_size": "4 oz",
             "calories": 199.0,
-            "ingredients": "Linguini Pasta (Semolina (wheat), Durum Wheat Flour, Vitamin B3 (niacin), Iron (ferrous Sulfate), Vitamin B1 (thiamine Mononitrate), Vitamin B2 (riboflavin), Folic Acid.  Contains: Wheat, May Contain: Eggs), Whole Milk (Milk, vitamin d3.), Whipping Cream (Heavy cream, carrageenan., Contains: Milk.), Water, Base Roux Dry GF (Chickpea Flour, Rice Flour, Quinoa Flour, Food Starch --Modified, Rice Starch.), Sundried Tomatoes, Parmesan Cheese (Pasteurized cow's milk, cheese culture, salt, enzymes.), Cheese Mozzarella Shredded (INGREDIENTS: Low moisture part skim mozzarella cheese (pasteurized part skim milk, cheese cultures, salt, enzymes)), Organic Baby Spinach, Rice Bran Oil (100% Rice Bran Oil), Extra Virgin Olive Oil, Garlic Whole Peeled Case, Parmesan Cheese ((pasteurized milk, salt, cheese cultures, enzymes), powdered cellulose (to prevent caking).), Lemon Juice (Lemon juice from concentrate (water, concentrated lemon juice), sodium benzoate, sodium metabisulfite and sodium sulfite (preservatives), lemon oil.), Kosher Salt, Black pepper (Black Pepper), Oregano Leaf, White Pepper, Garlic Granules, Onion Granules, Ground Nutmeg.",
+            "ingredients": "Linguini Pasta (Semolina (wheat), Durum Wheat Flour, Vitamin B3 (niacin), Iron (ferrous Sulfate), Vitamin B1 (thiamine Mononitrate), Vitamin B2 (riboflavin), Folic Acid.  Contains: Wheat), Whole Milk (Milk, vitamin d3.), Whipping Cream (Heavy cream, carrageenan., Contains: Milk.), Water, Base Roux Dry GF (Chickpea Flour, Rice Flour, Quinoa Flour, Food Starch --Modified, Rice Starch.), Sundried Tomatoes, Parmesan Cheese (Pasteurized cow's milk, cheese culture, salt, enzymes.), Cheese Mozzarella Shredded (INGREDIENTS: Low moisture part skim mozzarella cheese (pasteurized part skim milk, cheese cultures, salt, enzymes)), Organic Baby Spinach, Rice Bran Oil (100% Rice Bran Oil), Extra Virgin Olive Oil, Garlic Whole Peeled Case, Parmesan Cheese ((pasteurized milk, salt, cheese cultures, enzymes), powdered cellulose (to prevent caking).), Lemon Juice (Lemon juice from concentrate (water, concentrated lemon juice), sodium benzoate, sodium metabisulfite and sodium sulfite (preservatives), lemon oil.), Kosher Salt, Black pepper (Black Pepper), Oregano Leaf, White Pepper, Garlic Granules, Onion Granules, Ground Nutmeg.",
             "allergens": [
               "Milk",
               "Wheat"
@@ -130980,9 +130990,9 @@
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
-              "protein_g": 0.0,
-              "potassium_mg": 132.0,
-              "calcium_mg": 5.6,
+              "protein_g": 1.0,
+              "potassium_mg": 134.0,
+              "calcium_mg": 6.0,
               "iron_mg": 0.2
             }
           },
@@ -131911,30 +131921,30 @@
             }
           },
           {
-            "name": "Shredded Pulled Pork",
+            "name": "Pork Carnitas",
             "description": "",
-            "serving_size": "4 oz serving",
-            "calories": 267.0,
-            "ingredients": "Pork Shoulder Butt Boneless, Brown Sugar, Chili Powder (Ingredients:  Jalapeno Chili Powder), Garlic Powder, Kosher Salt, Black pepper (Black Pepper), Cayenne Pepper (Black Pepper), Colman's Dry Mustard (Mustard flour. 100% pure white & brown mustard seeds.).",
+            "serving_size": "2 oz serving",
+            "calories": 144.0,
+            "ingredients": "Pork Shoulder Butt Boneless, Garlic Granules, Ground Cumin Seed, Oregano Leaf, Chili Powder (Ingredients:  Jalapeno Chili Powder), Kosher Salt, Coriander - Ground, Black pepper (Black Pepper).",
             "allergens": [],
             "dietary_labels": [],
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 267.0,
-              "fat_g": 15.0,
-              "saturated_fat_g": 6.0,
+              "calories": 144.0,
+              "fat_g": 8.0,
+              "saturated_fat_g": 2.9,
               "trans_fat_g": 0.1,
-              "cholesterol_mg": 113.0,
-              "sodium_mg": 127.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "cholesterol_mg": 57.0,
+              "sodium_mg": 189.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
-              "protein_g": 30.0,
-              "potassium_mg": 369.0,
-              "calcium_mg": 30.0,
-              "iron_mg": 2.2
+              "protein_g": 16.0,
+              "potassium_mg": 231.0,
+              "calcium_mg": 33.5,
+              "iron_mg": 2.0
             }
           },
           {
@@ -133660,8 +133670,8 @@
             "name": "Spicy Kimchi",
             "description": "",
             "serving_size": "1 oz",
-            "calories": 5.0,
-            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosodium Glutamate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum..",
+            "calories": 10.0,
+            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosdium Glutimate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum., Contains: Fish (Anchovy).",
             "allergens": [
               "Fish"
             ],
@@ -133669,20 +133679,20 @@
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 5.0,
-              "fat_g": 0.1,
+              "calories": 10.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 141.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "sodium_mg": 253.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 0.0,
+              "total_sugar_g": 1.0,
               "protein_g": 0.0,
-              "potassium_mg": 43.0,
-              "calcium_mg": 9.5,
-              "iron_mg": 0.7
+              "potassium_mg": 71.0,
+              "calcium_mg": 20.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -134057,30 +134067,32 @@
             }
           },
           {
-            "name": "Sambal",
+            "name": "Sambal Ground Chili Paste",
             "description": "",
-            "serving_size": "2 fl oz",
-            "calories": 38.0,
-            "ingredients": "Fresno Red Peppers, Rice Wine Vinegar (Rice vinegar, water, high fructose corn syrup, salt, brown sugar.), Water, Roma Tomatoes, Ginger, Garlic, Green Onion, Kosher Salt.",
+            "serving_size": "1 Tbsp",
+            "calories": 0.0,
+            "ingredients": "Ingredients: Chili, Salt, Acetic Acid, Potassium Sorbate and Sodium metabisulfite as preservatives, Xanthan Gum.CONTAINS SULPHITE (SODIUM METABISULFITE).",
             "allergens": [],
-            "dietary_labels": [],
-            "is_vegan": false,
-            "is_vegetarian": false,
+            "dietary_labels": [
+              "Vegan"
+            ],
+            "is_vegan": true,
+            "is_vegetarian": true,
             "nutrition": {
-              "calories": 38.0,
-              "fat_g": 0.2,
+              "calories": 0.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 446.0,
-              "carbohydrates_g": 9.0,
-              "fiber_g": 1.0,
+              "sodium_mg": 315.0,
+              "carbohydrates_g": 0.0,
+              "fiber_g": 0.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 6.0,
-              "protein_g": 1.0,
-              "potassium_mg": 130.0,
-              "calcium_mg": 14.0,
-              "iron_mg": 0.3
+              "total_sugar_g": 0.0,
+              "protein_g": 0.0,
+              "potassium_mg": 63.0,
+              "calcium_mg": 4.0,
+              "iron_mg": 0.0
             }
           }
         ],
@@ -134380,7 +134392,7 @@
               "total_sugar_g": 1.0,
               "protein_g": 7.0,
               "potassium_mg": 118070.0,
-              "calcium_mg": 11.7,
+              "calcium_mg": 12.0,
               "iron_mg": 1.3
             }
           },
@@ -134672,7 +134684,7 @@
               "saturated_fat_g": 12.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 61.0,
-              "sodium_mg": 365.0,
+              "sodium_mg": 364.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -138831,7 +138843,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -140555,9 +140567,9 @@
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
-              "protein_g": 0.0,
-              "potassium_mg": 132.0,
-              "calcium_mg": 5.6,
+              "protein_g": 1.0,
+              "potassium_mg": 134.0,
+              "calcium_mg": 6.0,
               "iron_mg": 0.2
             }
           },
@@ -141548,30 +141560,30 @@
             }
           },
           {
-            "name": "Shredded Pulled Pork",
+            "name": "Pork Carnitas",
             "description": "",
-            "serving_size": "4 oz serving",
-            "calories": 267.0,
-            "ingredients": "Pork Shoulder Butt Boneless, Brown Sugar, Chili Powder (Ingredients:  Jalapeno Chili Powder), Garlic Powder, Kosher Salt, Black pepper (Black Pepper), Cayenne Pepper (Black Pepper), Colman's Dry Mustard (Mustard flour. 100% pure white & brown mustard seeds.).",
+            "serving_size": "2 oz serving",
+            "calories": 144.0,
+            "ingredients": "Pork Shoulder Butt Boneless, Garlic Granules, Ground Cumin Seed, Oregano Leaf, Chili Powder (Ingredients:  Jalapeno Chili Powder), Kosher Salt, Coriander - Ground, Black pepper (Black Pepper).",
             "allergens": [],
             "dietary_labels": [],
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 267.0,
-              "fat_g": 15.0,
-              "saturated_fat_g": 6.0,
+              "calories": 144.0,
+              "fat_g": 8.0,
+              "saturated_fat_g": 2.9,
               "trans_fat_g": 0.1,
-              "cholesterol_mg": 113.0,
-              "sodium_mg": 127.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "cholesterol_mg": 57.0,
+              "sodium_mg": 189.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
-              "protein_g": 30.0,
-              "potassium_mg": 369.0,
-              "calcium_mg": 30.0,
-              "iron_mg": 2.2
+              "protein_g": 16.0,
+              "potassium_mg": 231.0,
+              "calcium_mg": 33.5,
+              "iron_mg": 2.0
             }
           }
         ],
@@ -143778,8 +143790,8 @@
             "name": "Spicy Kimchi",
             "description": "",
             "serving_size": "1 oz",
-            "calories": 5.0,
-            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosodium Glutamate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum..",
+            "calories": 10.0,
+            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosdium Glutimate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum., Contains: Fish (Anchovy).",
             "allergens": [
               "Fish"
             ],
@@ -143787,20 +143799,20 @@
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 5.0,
-              "fat_g": 0.1,
+              "calories": 10.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 141.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "sodium_mg": 253.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 0.0,
+              "total_sugar_g": 1.0,
               "protein_g": 0.0,
-              "potassium_mg": 43.0,
-              "calcium_mg": 9.5,
-              "iron_mg": 0.7
+              "potassium_mg": 71.0,
+              "calcium_mg": 20.0,
+              "iron_mg": 0.0
             }
           }
         ],
@@ -144074,6 +144086,35 @@
               "potassium_mg": 14.0,
               "calcium_mg": 29.0,
               "iron_mg": 0.4
+            }
+          },
+          {
+            "name": "Sambal Ground Chili Paste",
+            "description": "",
+            "serving_size": "1 Tbsp",
+            "calories": 0.0,
+            "ingredients": "Ingredients: Chili, Salt, Acetic Acid, Potassium Sorbate and Sodium metabisulfite as preservatives, Xanthan Gum.CONTAINS SULPHITE (SODIUM METABISULFITE).",
+            "allergens": [],
+            "dietary_labels": [
+              "Vegan"
+            ],
+            "is_vegan": true,
+            "is_vegetarian": true,
+            "nutrition": {
+              "calories": 0.0,
+              "fat_g": 0.0,
+              "saturated_fat_g": 0.0,
+              "trans_fat_g": 0.0,
+              "cholesterol_mg": 0.0,
+              "sodium_mg": 315.0,
+              "carbohydrates_g": 0.0,
+              "fiber_g": 0.0,
+              "added_sugar_g": 0.0,
+              "total_sugar_g": 0.0,
+              "protein_g": 0.0,
+              "potassium_mg": 63.0,
+              "calcium_mg": 4.0,
+              "iron_mg": 0.0
             }
           }
         ],
@@ -144511,7 +144552,7 @@
               "saturated_fat_g": 12.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 61.0,
-              "sodium_mg": 365.0,
+              "sodium_mg": 364.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -148694,7 +148735,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -151623,30 +151664,30 @@
             }
           },
           {
-            "name": "Shredded Pulled Pork",
+            "name": "Pork Carnitas",
             "description": "",
-            "serving_size": "4 oz serving",
-            "calories": 267.0,
-            "ingredients": "Pork Shoulder Butt Boneless, Brown Sugar, Chili Powder (Ingredients:  Jalapeno Chili Powder), Garlic Powder, Kosher Salt, Black pepper (Black Pepper), Cayenne Pepper (Black Pepper), Colman's Dry Mustard (Mustard flour. 100% pure white & brown mustard seeds.).",
+            "serving_size": "2 oz serving",
+            "calories": 144.0,
+            "ingredients": "Pork Shoulder Butt Boneless, Garlic Granules, Ground Cumin Seed, Oregano Leaf, Chili Powder (Ingredients:  Jalapeno Chili Powder), Kosher Salt, Coriander - Ground, Black pepper (Black Pepper).",
             "allergens": [],
             "dietary_labels": [],
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 267.0,
-              "fat_g": 15.0,
-              "saturated_fat_g": 6.0,
+              "calories": 144.0,
+              "fat_g": 8.0,
+              "saturated_fat_g": 2.9,
               "trans_fat_g": 0.1,
-              "cholesterol_mg": 113.0,
-              "sodium_mg": 127.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "cholesterol_mg": 57.0,
+              "sodium_mg": 189.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
-              "protein_g": 30.0,
-              "potassium_mg": 369.0,
-              "calcium_mg": 30.0,
-              "iron_mg": 2.2
+              "protein_g": 16.0,
+              "potassium_mg": 231.0,
+              "calcium_mg": 33.5,
+              "iron_mg": 2.0
             }
           }
         ],
@@ -154193,8 +154234,8 @@
             "name": "Spicy Kimchi",
             "description": "",
             "serving_size": "1 oz",
-            "calories": 5.0,
-            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosodium Glutamate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum..",
+            "calories": 10.0,
+            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosdium Glutimate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum., Contains: Fish (Anchovy).",
             "allergens": [
               "Fish"
             ],
@@ -154202,20 +154243,20 @@
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 5.0,
-              "fat_g": 0.1,
+              "calories": 10.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 141.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "sodium_mg": 253.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 0.0,
+              "total_sugar_g": 1.0,
               "protein_g": 0.0,
-              "potassium_mg": 43.0,
-              "calcium_mg": 9.5,
-              "iron_mg": 0.7
+              "potassium_mg": 71.0,
+              "calcium_mg": 20.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -154557,30 +154598,32 @@
             }
           },
           {
-            "name": "Sambal",
+            "name": "Sambal Ground Chili Paste",
             "description": "",
-            "serving_size": "2 fl oz",
-            "calories": 38.0,
-            "ingredients": "Fresno Red Peppers, Rice Wine Vinegar (Rice vinegar, water, high fructose corn syrup, salt, brown sugar.), Water, Roma Tomatoes, Ginger, Garlic, Green Onion, Kosher Salt.",
+            "serving_size": "1 Tbsp",
+            "calories": 0.0,
+            "ingredients": "Ingredients: Chili, Salt, Acetic Acid, Potassium Sorbate and Sodium metabisulfite as preservatives, Xanthan Gum.CONTAINS SULPHITE (SODIUM METABISULFITE).",
             "allergens": [],
-            "dietary_labels": [],
-            "is_vegan": false,
-            "is_vegetarian": false,
+            "dietary_labels": [
+              "Vegan"
+            ],
+            "is_vegan": true,
+            "is_vegetarian": true,
             "nutrition": {
-              "calories": 38.0,
-              "fat_g": 0.2,
+              "calories": 0.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 446.0,
-              "carbohydrates_g": 9.0,
-              "fiber_g": 1.0,
+              "sodium_mg": 315.0,
+              "carbohydrates_g": 0.0,
+              "fiber_g": 0.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 6.0,
-              "protein_g": 1.0,
-              "potassium_mg": 130.0,
-              "calcium_mg": 14.0,
-              "iron_mg": 0.3
+              "total_sugar_g": 0.0,
+              "protein_g": 0.0,
+              "potassium_mg": 63.0,
+              "calcium_mg": 4.0,
+              "iron_mg": 0.0
             }
           }
         ],
@@ -155152,7 +155195,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -159326,7 +159369,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -162900,30 +162943,30 @@
             }
           },
           {
-            "name": "Shredded Pulled Pork",
+            "name": "Pork Carnitas",
             "description": "",
-            "serving_size": "4 oz serving",
-            "calories": 267.0,
-            "ingredients": "Pork Shoulder Butt Boneless, Brown Sugar, Chili Powder (Ingredients:  Jalapeno Chili Powder), Garlic Powder, Kosher Salt, Black pepper (Black Pepper), Cayenne Pepper (Black Pepper), Colman's Dry Mustard (Mustard flour. 100% pure white & brown mustard seeds.).",
+            "serving_size": "2 oz serving",
+            "calories": 144.0,
+            "ingredients": "Pork Shoulder Butt Boneless, Garlic Granules, Ground Cumin Seed, Oregano Leaf, Chili Powder (Ingredients:  Jalapeno Chili Powder), Kosher Salt, Coriander - Ground, Black pepper (Black Pepper).",
             "allergens": [],
             "dietary_labels": [],
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 267.0,
-              "fat_g": 15.0,
-              "saturated_fat_g": 6.0,
+              "calories": 144.0,
+              "fat_g": 8.0,
+              "saturated_fat_g": 2.9,
               "trans_fat_g": 0.1,
-              "cholesterol_mg": 113.0,
-              "sodium_mg": 127.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "cholesterol_mg": 57.0,
+              "sodium_mg": 189.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
-              "protein_g": 30.0,
-              "potassium_mg": 369.0,
-              "calcium_mg": 30.0,
-              "iron_mg": 2.2
+              "protein_g": 16.0,
+              "potassium_mg": 231.0,
+              "calcium_mg": 33.5,
+              "iron_mg": 2.0
             }
           },
           {
@@ -165555,8 +165598,8 @@
             "name": "Spicy Kimchi",
             "description": "",
             "serving_size": "1 oz",
-            "calories": 5.0,
-            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosodium Glutamate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum..",
+            "calories": 10.0,
+            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosdium Glutimate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum., Contains: Fish (Anchovy).",
             "allergens": [
               "Fish"
             ],
@@ -165564,20 +165607,20 @@
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 5.0,
-              "fat_g": 0.1,
+              "calories": 10.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 141.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "sodium_mg": 253.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 0.0,
+              "total_sugar_g": 1.0,
               "protein_g": 0.0,
-              "potassium_mg": 43.0,
-              "calcium_mg": 9.5,
-              "iron_mg": 0.7
+              "potassium_mg": 71.0,
+              "calcium_mg": 20.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -166013,30 +166056,32 @@
             }
           },
           {
-            "name": "Sambal",
+            "name": "Sambal Ground Chili Paste",
             "description": "",
-            "serving_size": "2 fl oz",
-            "calories": 38.0,
-            "ingredients": "Fresno Red Peppers, Rice Wine Vinegar (Rice vinegar, water, high fructose corn syrup, salt, brown sugar.), Water, Roma Tomatoes, Ginger, Garlic, Green Onion, Kosher Salt.",
+            "serving_size": "1 Tbsp",
+            "calories": 0.0,
+            "ingredients": "Ingredients: Chili, Salt, Acetic Acid, Potassium Sorbate and Sodium metabisulfite as preservatives, Xanthan Gum.CONTAINS SULPHITE (SODIUM METABISULFITE).",
             "allergens": [],
-            "dietary_labels": [],
-            "is_vegan": false,
-            "is_vegetarian": false,
+            "dietary_labels": [
+              "Vegan"
+            ],
+            "is_vegan": true,
+            "is_vegetarian": true,
             "nutrition": {
-              "calories": 38.0,
-              "fat_g": 0.2,
+              "calories": 0.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 446.0,
-              "carbohydrates_g": 9.0,
-              "fiber_g": 1.0,
+              "sodium_mg": 315.0,
+              "carbohydrates_g": 0.0,
+              "fiber_g": 0.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 6.0,
-              "protein_g": 1.0,
-              "potassium_mg": 130.0,
-              "calcium_mg": 14.0,
-              "iron_mg": 0.3
+              "total_sugar_g": 0.0,
+              "protein_g": 0.0,
+              "potassium_mg": 63.0,
+              "calcium_mg": 4.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -166507,15 +166552,15 @@
               "fat_g": 10.0,
               "saturated_fat_g": 3.9,
               "trans_fat_g": 0.5,
-              "cholesterol_mg": 41.0,
-              "sodium_mg": 560.0,
+              "cholesterol_mg": 42.0,
+              "sodium_mg": 561.0,
               "carbohydrates_g": 27.0,
               "fiber_g": 12.0,
               "added_sugar_g": 1.0,
               "total_sugar_g": 2.0,
               "protein_g": 22.0,
               "potassium_mg": 354210.0,
-              "calcium_mg": 35.0,
+              "calcium_mg": 36.0,
               "iron_mg": 3.8
             }
           },
@@ -166666,7 +166711,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -170816,7 +170861,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -173245,9 +173290,9 @@
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
-              "protein_g": 0.0,
-              "potassium_mg": 132.0,
-              "calcium_mg": 5.6,
+              "protein_g": 1.0,
+              "potassium_mg": 134.0,
+              "calcium_mg": 6.0,
               "iron_mg": 0.2
             }
           },
@@ -174272,30 +174317,30 @@
             }
           },
           {
-            "name": "Shredded Pulled Pork",
+            "name": "Pork Carnitas",
             "description": "",
-            "serving_size": "4 oz serving",
-            "calories": 267.0,
-            "ingredients": "Pork Shoulder Butt Boneless, Brown Sugar, Chili Powder (Ingredients:  Jalapeno Chili Powder), Garlic Powder, Kosher Salt, Black pepper (Black Pepper), Cayenne Pepper (Black Pepper), Colman's Dry Mustard (Mustard flour. 100% pure white & brown mustard seeds.).",
+            "serving_size": "2 oz serving",
+            "calories": 144.0,
+            "ingredients": "Pork Shoulder Butt Boneless, Garlic Granules, Ground Cumin Seed, Oregano Leaf, Chili Powder (Ingredients:  Jalapeno Chili Powder), Kosher Salt, Coriander - Ground, Black pepper (Black Pepper).",
             "allergens": [],
             "dietary_labels": [],
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 267.0,
-              "fat_g": 15.0,
-              "saturated_fat_g": 6.0,
+              "calories": 144.0,
+              "fat_g": 8.0,
+              "saturated_fat_g": 2.9,
               "trans_fat_g": 0.1,
-              "cholesterol_mg": 113.0,
-              "sodium_mg": 127.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "cholesterol_mg": 57.0,
+              "sodium_mg": 189.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
-              "protein_g": 30.0,
-              "potassium_mg": 369.0,
-              "calcium_mg": 30.0,
-              "iron_mg": 2.2
+              "protein_g": 16.0,
+              "potassium_mg": 231.0,
+              "calcium_mg": 33.5,
+              "iron_mg": 2.0
             }
           }
         ],
@@ -175597,8 +175642,8 @@
             "name": "Spicy Kimchi",
             "description": "",
             "serving_size": "2 oz",
-            "calories": 9.0,
-            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosodium Glutamate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum..",
+            "calories": 20.0,
+            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosdium Glutimate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum., Contains: Fish (Anchovy).",
             "allergens": [
               "Fish"
             ],
@@ -175606,20 +175651,20 @@
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 9.0,
-              "fat_g": 0.3,
+              "calories": 20.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 282.0,
-              "carbohydrates_g": 1.0,
+              "sodium_mg": 506.0,
+              "carbohydrates_g": 4.0,
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
-              "protein_g": 1.0,
-              "potassium_mg": 86.0,
-              "calcium_mg": 19.0,
-              "iron_mg": 1.4
+              "protein_g": 0.0,
+              "potassium_mg": 142.0,
+              "calcium_mg": 40.0,
+              "iron_mg": 0.0
             }
           }
         ],
@@ -177219,8 +177264,8 @@
             "name": "Spicy Kimchi",
             "description": "",
             "serving_size": "1 oz",
-            "calories": 5.0,
-            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosodium Glutamate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum..",
+            "calories": 10.0,
+            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosdium Glutimate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum., Contains: Fish (Anchovy).",
             "allergens": [
               "Fish"
             ],
@@ -177228,20 +177273,20 @@
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 5.0,
-              "fat_g": 0.1,
+              "calories": 10.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 141.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "sodium_mg": 253.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 0.0,
+              "total_sugar_g": 1.0,
               "protein_g": 0.0,
-              "potassium_mg": 43.0,
-              "calcium_mg": 9.5,
-              "iron_mg": 0.7
+              "potassium_mg": 71.0,
+              "calcium_mg": 20.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -177646,30 +177691,32 @@
             }
           },
           {
-            "name": "Sambal",
+            "name": "Sambal Ground Chili Paste",
             "description": "",
-            "serving_size": "2 fl oz",
-            "calories": 38.0,
-            "ingredients": "Fresno Red Peppers, Rice Wine Vinegar (Rice vinegar, water, high fructose corn syrup, salt, brown sugar.), Water, Roma Tomatoes, Ginger, Garlic, Green Onion, Kosher Salt.",
+            "serving_size": "1 Tbsp",
+            "calories": 0.0,
+            "ingredients": "Ingredients: Chili, Salt, Acetic Acid, Potassium Sorbate and Sodium metabisulfite as preservatives, Xanthan Gum.CONTAINS SULPHITE (SODIUM METABISULFITE).",
             "allergens": [],
-            "dietary_labels": [],
-            "is_vegan": false,
-            "is_vegetarian": false,
+            "dietary_labels": [
+              "Vegan"
+            ],
+            "is_vegan": true,
+            "is_vegetarian": true,
             "nutrition": {
-              "calories": 38.0,
-              "fat_g": 0.2,
+              "calories": 0.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 446.0,
-              "carbohydrates_g": 9.0,
-              "fiber_g": 1.0,
+              "sodium_mg": 315.0,
+              "carbohydrates_g": 0.0,
+              "fiber_g": 0.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 6.0,
-              "protein_g": 1.0,
-              "potassium_mg": 130.0,
-              "calcium_mg": 14.0,
-              "iron_mg": 0.3
+              "total_sugar_g": 0.0,
+              "protein_g": 0.0,
+              "potassium_mg": 63.0,
+              "calcium_mg": 4.0,
+              "iron_mg": 0.0
             }
           }
         ],
@@ -178357,7 +178404,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -182417,7 +182464,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -183012,15 +183059,15 @@
               "fat_g": 10.0,
               "saturated_fat_g": 3.9,
               "trans_fat_g": 0.5,
-              "cholesterol_mg": 41.0,
-              "sodium_mg": 560.0,
+              "cholesterol_mg": 42.0,
+              "sodium_mg": 561.0,
               "carbohydrates_g": 27.0,
               "fiber_g": 12.0,
               "added_sugar_g": 1.0,
               "total_sugar_g": 2.0,
               "protein_g": 22.0,
               "potassium_mg": 354210.0,
-              "calcium_mg": 35.0,
+              "calcium_mg": 36.0,
               "iron_mg": 3.8
             }
           },
@@ -184880,9 +184927,9 @@
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
-              "protein_g": 0.0,
-              "potassium_mg": 132.0,
-              "calcium_mg": 5.6,
+              "protein_g": 1.0,
+              "potassium_mg": 134.0,
+              "calcium_mg": 6.0,
               "iron_mg": 0.2
             }
           },
@@ -185905,30 +185952,30 @@
             }
           },
           {
-            "name": "Shredded Pulled Pork",
+            "name": "Pork Carnitas",
             "description": "",
-            "serving_size": "4 oz serving",
-            "calories": 267.0,
-            "ingredients": "Pork Shoulder Butt Boneless, Brown Sugar, Chili Powder (Ingredients:  Jalapeno Chili Powder), Garlic Powder, Kosher Salt, Black pepper (Black Pepper), Cayenne Pepper (Black Pepper), Colman's Dry Mustard (Mustard flour. 100% pure white & brown mustard seeds.).",
+            "serving_size": "2 oz serving",
+            "calories": 144.0,
+            "ingredients": "Pork Shoulder Butt Boneless, Garlic Granules, Ground Cumin Seed, Oregano Leaf, Chili Powder (Ingredients:  Jalapeno Chili Powder), Kosher Salt, Coriander - Ground, Black pepper (Black Pepper).",
             "allergens": [],
             "dietary_labels": [],
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 267.0,
-              "fat_g": 15.0,
-              "saturated_fat_g": 6.0,
+              "calories": 144.0,
+              "fat_g": 8.0,
+              "saturated_fat_g": 2.9,
               "trans_fat_g": 0.1,
-              "cholesterol_mg": 113.0,
-              "sodium_mg": 127.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "cholesterol_mg": 57.0,
+              "sodium_mg": 189.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
-              "protein_g": 30.0,
-              "potassium_mg": 369.0,
-              "calcium_mg": 30.0,
-              "iron_mg": 2.2
+              "protein_g": 16.0,
+              "potassium_mg": 231.0,
+              "calcium_mg": 33.5,
+              "iron_mg": 2.0
             }
           },
           {
@@ -188647,8 +188694,8 @@
             "name": "Spicy Kimchi",
             "description": "",
             "serving_size": "1 oz",
-            "calories": 5.0,
-            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosodium Glutamate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum..",
+            "calories": 10.0,
+            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosdium Glutimate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum., Contains: Fish (Anchovy).",
             "allergens": [
               "Fish"
             ],
@@ -188656,20 +188703,20 @@
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 5.0,
-              "fat_g": 0.1,
+              "calories": 10.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 141.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "sodium_mg": 253.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 0.0,
+              "total_sugar_g": 1.0,
               "protein_g": 0.0,
-              "potassium_mg": 43.0,
-              "calcium_mg": 9.5,
-              "iron_mg": 0.7
+              "potassium_mg": 71.0,
+              "calcium_mg": 20.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -188980,30 +189027,32 @@
             }
           },
           {
-            "name": "Sambal",
+            "name": "Sambal Ground Chili Paste",
             "description": "",
-            "serving_size": "2 fl oz",
-            "calories": 38.0,
-            "ingredients": "Fresno Red Peppers, Rice Wine Vinegar (Rice vinegar, water, high fructose corn syrup, salt, brown sugar.), Water, Roma Tomatoes, Ginger, Garlic, Green Onion, Kosher Salt.",
+            "serving_size": "1 Tbsp",
+            "calories": 0.0,
+            "ingredients": "Ingredients: Chili, Salt, Acetic Acid, Potassium Sorbate and Sodium metabisulfite as preservatives, Xanthan Gum.CONTAINS SULPHITE (SODIUM METABISULFITE).",
             "allergens": [],
-            "dietary_labels": [],
-            "is_vegan": false,
-            "is_vegetarian": false,
+            "dietary_labels": [
+              "Vegan"
+            ],
+            "is_vegan": true,
+            "is_vegetarian": true,
             "nutrition": {
-              "calories": 38.0,
-              "fat_g": 0.2,
+              "calories": 0.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 446.0,
-              "carbohydrates_g": 9.0,
-              "fiber_g": 1.0,
+              "sodium_mg": 315.0,
+              "carbohydrates_g": 0.0,
+              "fiber_g": 0.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 6.0,
-              "protein_g": 1.0,
-              "potassium_mg": 130.0,
-              "calcium_mg": 14.0,
-              "iron_mg": 0.3
+              "total_sugar_g": 0.0,
+              "protein_g": 0.0,
+              "potassium_mg": 63.0,
+              "calcium_mg": 4.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -189437,15 +189486,15 @@
               "fat_g": 10.0,
               "saturated_fat_g": 3.9,
               "trans_fat_g": 0.5,
-              "cholesterol_mg": 41.0,
-              "sodium_mg": 560.0,
+              "cholesterol_mg": 42.0,
+              "sodium_mg": 561.0,
               "carbohydrates_g": 27.0,
               "fiber_g": 12.0,
               "added_sugar_g": 1.0,
               "total_sugar_g": 2.0,
               "protein_g": 22.0,
               "potassium_mg": 354210.0,
-              "calcium_mg": 35.0,
+              "calcium_mg": 36.0,
               "iron_mg": 3.8
             }
           },
@@ -189740,7 +189789,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -193777,7 +193826,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -195798,9 +195847,9 @@
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
-              "protein_g": 0.0,
-              "potassium_mg": 132.0,
-              "calcium_mg": 5.6,
+              "protein_g": 1.0,
+              "potassium_mg": 134.0,
+              "calcium_mg": 6.0,
               "iron_mg": 0.2
             }
           },
@@ -196849,30 +196898,30 @@
             }
           },
           {
-            "name": "Shredded Pulled Pork",
+            "name": "Pork Carnitas",
             "description": "",
-            "serving_size": "4 oz serving",
-            "calories": 267.0,
-            "ingredients": "Pork Shoulder Butt Boneless, Brown Sugar, Chili Powder (Ingredients:  Jalapeno Chili Powder), Garlic Powder, Kosher Salt, Black pepper (Black Pepper), Cayenne Pepper (Black Pepper), Colman's Dry Mustard (Mustard flour. 100% pure white & brown mustard seeds.).",
+            "serving_size": "2 oz serving",
+            "calories": 144.0,
+            "ingredients": "Pork Shoulder Butt Boneless, Garlic Granules, Ground Cumin Seed, Oregano Leaf, Chili Powder (Ingredients:  Jalapeno Chili Powder), Kosher Salt, Coriander - Ground, Black pepper (Black Pepper).",
             "allergens": [],
             "dietary_labels": [],
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 267.0,
-              "fat_g": 15.0,
-              "saturated_fat_g": 6.0,
+              "calories": 144.0,
+              "fat_g": 8.0,
+              "saturated_fat_g": 2.9,
               "trans_fat_g": 0.1,
-              "cholesterol_mg": 113.0,
-              "sodium_mg": 127.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "cholesterol_mg": 57.0,
+              "sodium_mg": 189.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
-              "protein_g": 30.0,
-              "potassium_mg": 369.0,
-              "calcium_mg": 30.0,
-              "iron_mg": 2.2
+              "protein_g": 16.0,
+              "potassium_mg": 231.0,
+              "calcium_mg": 33.5,
+              "iron_mg": 2.0
             }
           }
         ],
@@ -199348,8 +199397,8 @@
             "name": "Spicy Kimchi",
             "description": "",
             "serving_size": "1 oz",
-            "calories": 5.0,
-            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosodium Glutamate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum..",
+            "calories": 10.0,
+            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosdium Glutimate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum., Contains: Fish (Anchovy).",
             "allergens": [
               "Fish"
             ],
@@ -199357,20 +199406,20 @@
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 5.0,
-              "fat_g": 0.1,
+              "calories": 10.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 141.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "sodium_mg": 253.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 0.0,
+              "total_sugar_g": 1.0,
               "protein_g": 0.0,
-              "potassium_mg": 43.0,
-              "calcium_mg": 9.5,
-              "iron_mg": 0.7
+              "potassium_mg": 71.0,
+              "calcium_mg": 20.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -199744,30 +199793,32 @@
             }
           },
           {
-            "name": "Sambal",
+            "name": "Sambal Ground Chili Paste",
             "description": "",
-            "serving_size": "2 fl oz",
-            "calories": 38.0,
-            "ingredients": "Fresno Red Peppers, Rice Wine Vinegar (Rice vinegar, water, high fructose corn syrup, salt, brown sugar.), Water, Roma Tomatoes, Ginger, Garlic, Green Onion, Kosher Salt.",
+            "serving_size": "1 Tbsp",
+            "calories": 0.0,
+            "ingredients": "Ingredients: Chili, Salt, Acetic Acid, Potassium Sorbate and Sodium metabisulfite as preservatives, Xanthan Gum.CONTAINS SULPHITE (SODIUM METABISULFITE).",
             "allergens": [],
-            "dietary_labels": [],
-            "is_vegan": false,
-            "is_vegetarian": false,
+            "dietary_labels": [
+              "Vegan"
+            ],
+            "is_vegan": true,
+            "is_vegetarian": true,
             "nutrition": {
-              "calories": 38.0,
-              "fat_g": 0.2,
+              "calories": 0.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 446.0,
-              "carbohydrates_g": 9.0,
-              "fiber_g": 1.0,
+              "sodium_mg": 315.0,
+              "carbohydrates_g": 0.0,
+              "fiber_g": 0.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 6.0,
-              "protein_g": 1.0,
-              "potassium_mg": 130.0,
-              "calcium_mg": 14.0,
-              "iron_mg": 0.3
+              "total_sugar_g": 0.0,
+              "protein_g": 0.0,
+              "potassium_mg": 63.0,
+              "calcium_mg": 4.0,
+              "iron_mg": 0.0
             }
           }
         ],
@@ -200555,7 +200606,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -204528,7 +204579,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -206576,9 +206627,9 @@
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
-              "protein_g": 0.0,
-              "potassium_mg": 132.0,
-              "calcium_mg": 5.6,
+              "protein_g": 1.0,
+              "potassium_mg": 134.0,
+              "calcium_mg": 6.0,
               "iron_mg": 0.2
             }
           },
@@ -207509,30 +207560,30 @@
             }
           },
           {
-            "name": "Shredded Pulled Pork",
+            "name": "Pork Carnitas",
             "description": "",
-            "serving_size": "4 oz serving",
-            "calories": 267.0,
-            "ingredients": "Pork Shoulder Butt Boneless, Brown Sugar, Chili Powder (Ingredients:  Jalapeno Chili Powder), Garlic Powder, Kosher Salt, Black pepper (Black Pepper), Cayenne Pepper (Black Pepper), Colman's Dry Mustard (Mustard flour. 100% pure white & brown mustard seeds.).",
+            "serving_size": "2 oz serving",
+            "calories": 144.0,
+            "ingredients": "Pork Shoulder Butt Boneless, Garlic Granules, Ground Cumin Seed, Oregano Leaf, Chili Powder (Ingredients:  Jalapeno Chili Powder), Kosher Salt, Coriander - Ground, Black pepper (Black Pepper).",
             "allergens": [],
             "dietary_labels": [],
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 267.0,
-              "fat_g": 15.0,
-              "saturated_fat_g": 6.0,
+              "calories": 144.0,
+              "fat_g": 8.0,
+              "saturated_fat_g": 2.9,
               "trans_fat_g": 0.1,
-              "cholesterol_mg": 113.0,
-              "sodium_mg": 127.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "cholesterol_mg": 57.0,
+              "sodium_mg": 189.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
-              "protein_g": 30.0,
-              "potassium_mg": 369.0,
-              "calcium_mg": 30.0,
-              "iron_mg": 2.2
+              "protein_g": 16.0,
+              "potassium_mg": 231.0,
+              "calcium_mg": 33.5,
+              "iron_mg": 2.0
             }
           },
           {
@@ -209289,8 +209340,8 @@
             "name": "Spicy Kimchi",
             "description": "",
             "serving_size": "1 oz",
-            "calories": 5.0,
-            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosodium Glutamate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum..",
+            "calories": 10.0,
+            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosdium Glutimate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum., Contains: Fish (Anchovy).",
             "allergens": [
               "Fish"
             ],
@@ -209298,20 +209349,20 @@
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 5.0,
-              "fat_g": 0.1,
+              "calories": 10.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 141.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "sodium_mg": 253.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 0.0,
+              "total_sugar_g": 1.0,
               "protein_g": 0.0,
-              "potassium_mg": 43.0,
-              "calcium_mg": 9.5,
-              "iron_mg": 0.7
+              "potassium_mg": 71.0,
+              "calcium_mg": 20.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -209590,30 +209641,32 @@
             }
           },
           {
-            "name": "Sambal",
+            "name": "Sambal Ground Chili Paste",
             "description": "",
-            "serving_size": "2 fl oz",
-            "calories": 38.0,
-            "ingredients": "Fresno Red Peppers, Rice Wine Vinegar (Rice vinegar, water, high fructose corn syrup, salt, brown sugar.), Water, Roma Tomatoes, Ginger, Garlic, Green Onion, Kosher Salt.",
+            "serving_size": "1 Tbsp",
+            "calories": 0.0,
+            "ingredients": "Ingredients: Chili, Salt, Acetic Acid, Potassium Sorbate and Sodium metabisulfite as preservatives, Xanthan Gum.CONTAINS SULPHITE (SODIUM METABISULFITE).",
             "allergens": [],
-            "dietary_labels": [],
-            "is_vegan": false,
-            "is_vegetarian": false,
+            "dietary_labels": [
+              "Vegan"
+            ],
+            "is_vegan": true,
+            "is_vegetarian": true,
             "nutrition": {
-              "calories": 38.0,
-              "fat_g": 0.2,
+              "calories": 0.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 446.0,
-              "carbohydrates_g": 9.0,
-              "fiber_g": 1.0,
+              "sodium_mg": 315.0,
+              "carbohydrates_g": 0.0,
+              "fiber_g": 0.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 6.0,
-              "protein_g": 1.0,
-              "potassium_mg": 130.0,
-              "calcium_mg": 14.0,
-              "iron_mg": 0.3
+              "total_sugar_g": 0.0,
+              "protein_g": 0.0,
+              "potassium_mg": 63.0,
+              "calcium_mg": 4.0,
+              "iron_mg": 0.0
             }
           }
         ],
@@ -210109,15 +210162,15 @@
               "fat_g": 10.0,
               "saturated_fat_g": 3.9,
               "trans_fat_g": 0.5,
-              "cholesterol_mg": 41.0,
-              "sodium_mg": 560.0,
+              "cholesterol_mg": 42.0,
+              "sodium_mg": 561.0,
               "carbohydrates_g": 27.0,
               "fiber_g": 12.0,
               "added_sugar_g": 1.0,
               "total_sugar_g": 2.0,
               "protein_g": 22.0,
               "potassium_mg": 354210.0,
-              "calcium_mg": 35.0,
+              "calcium_mg": 36.0,
               "iron_mg": 3.8
             }
           }
@@ -210380,7 +210433,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -214391,7 +214444,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -216113,9 +216166,9 @@
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
-              "protein_g": 0.0,
-              "potassium_mg": 132.0,
-              "calcium_mg": 5.6,
+              "protein_g": 1.0,
+              "potassium_mg": 134.0,
+              "calcium_mg": 6.0,
               "iron_mg": 0.2
             }
           },
@@ -217106,30 +217159,30 @@
             }
           },
           {
-            "name": "Shredded Pulled Pork",
+            "name": "Pork Carnitas",
             "description": "",
-            "serving_size": "4 oz serving",
-            "calories": 267.0,
-            "ingredients": "Pork Shoulder Butt Boneless, Brown Sugar, Chili Powder (Ingredients:  Jalapeno Chili Powder), Garlic Powder, Kosher Salt, Black pepper (Black Pepper), Cayenne Pepper (Black Pepper), Colman's Dry Mustard (Mustard flour. 100% pure white & brown mustard seeds.).",
+            "serving_size": "2 oz serving",
+            "calories": 144.0,
+            "ingredients": "Pork Shoulder Butt Boneless, Garlic Granules, Ground Cumin Seed, Oregano Leaf, Chili Powder (Ingredients:  Jalapeno Chili Powder), Kosher Salt, Coriander - Ground, Black pepper (Black Pepper).",
             "allergens": [],
             "dietary_labels": [],
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 267.0,
-              "fat_g": 15.0,
-              "saturated_fat_g": 6.0,
+              "calories": 144.0,
+              "fat_g": 8.0,
+              "saturated_fat_g": 2.9,
               "trans_fat_g": 0.1,
-              "cholesterol_mg": 113.0,
-              "sodium_mg": 127.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "cholesterol_mg": 57.0,
+              "sodium_mg": 189.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
-              "protein_g": 30.0,
-              "potassium_mg": 369.0,
-              "calcium_mg": 30.0,
-              "iron_mg": 2.2
+              "protein_g": 16.0,
+              "potassium_mg": 231.0,
+              "calcium_mg": 33.5,
+              "iron_mg": 2.0
             }
           }
         ],
@@ -219339,8 +219392,8 @@
             "name": "Spicy Kimchi",
             "description": "",
             "serving_size": "1 oz",
-            "calories": 5.0,
-            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosodium Glutamate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum..",
+            "calories": 10.0,
+            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosdium Glutimate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum., Contains: Fish (Anchovy).",
             "allergens": [
               "Fish"
             ],
@@ -219348,20 +219401,20 @@
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 5.0,
-              "fat_g": 0.1,
+              "calories": 10.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 141.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "sodium_mg": 253.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 0.0,
+              "total_sugar_g": 1.0,
               "protein_g": 0.0,
-              "potassium_mg": 43.0,
-              "calcium_mg": 9.5,
-              "iron_mg": 0.7
+              "potassium_mg": 71.0,
+              "calcium_mg": 20.0,
+              "iron_mg": 0.0
             }
           }
         ],
@@ -219670,30 +219723,32 @@
             }
           },
           {
-            "name": "Sambal",
+            "name": "Sambal Ground Chili Paste",
             "description": "",
-            "serving_size": "2 fl oz",
-            "calories": 38.0,
-            "ingredients": "Fresno Red Peppers, Rice Wine Vinegar (Rice vinegar, water, high fructose corn syrup, salt, brown sugar.), Water, Roma Tomatoes, Ginger, Garlic, Green Onion, Kosher Salt.",
+            "serving_size": "1 Tbsp",
+            "calories": 0.0,
+            "ingredients": "Ingredients: Chili, Salt, Acetic Acid, Potassium Sorbate and Sodium metabisulfite as preservatives, Xanthan Gum.CONTAINS SULPHITE (SODIUM METABISULFITE).",
             "allergens": [],
-            "dietary_labels": [],
-            "is_vegan": false,
-            "is_vegetarian": false,
+            "dietary_labels": [
+              "Vegan"
+            ],
+            "is_vegan": true,
+            "is_vegetarian": true,
             "nutrition": {
-              "calories": 38.0,
-              "fat_g": 0.2,
+              "calories": 0.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 446.0,
-              "carbohydrates_g": 9.0,
-              "fiber_g": 1.0,
+              "sodium_mg": 315.0,
+              "carbohydrates_g": 0.0,
+              "fiber_g": 0.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 6.0,
-              "protein_g": 1.0,
-              "potassium_mg": 130.0,
-              "calcium_mg": 14.0,
-              "iron_mg": 0.3
+              "total_sugar_g": 0.0,
+              "protein_g": 0.0,
+              "potassium_mg": 63.0,
+              "calcium_mg": 4.0,
+              "iron_mg": 0.0
             }
           }
         ],
@@ -220395,7 +220450,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -224403,7 +224458,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -226158,9 +226213,9 @@
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
-              "protein_g": 0.0,
-              "potassium_mg": 132.0,
-              "calcium_mg": 5.6,
+              "protein_g": 1.0,
+              "potassium_mg": 134.0,
+              "calcium_mg": 6.0,
               "iron_mg": 0.2
             }
           },
@@ -227242,30 +227297,30 @@
             }
           },
           {
-            "name": "Shredded Pulled Pork",
+            "name": "Pork Carnitas",
             "description": "",
-            "serving_size": "4 oz serving",
-            "calories": 267.0,
-            "ingredients": "Pork Shoulder Butt Boneless, Brown Sugar, Chili Powder (Ingredients:  Jalapeno Chili Powder), Garlic Powder, Kosher Salt, Black pepper (Black Pepper), Cayenne Pepper (Black Pepper), Colman's Dry Mustard (Mustard flour. 100% pure white & brown mustard seeds.).",
+            "serving_size": "2 oz serving",
+            "calories": 144.0,
+            "ingredients": "Pork Shoulder Butt Boneless, Garlic Granules, Ground Cumin Seed, Oregano Leaf, Chili Powder (Ingredients:  Jalapeno Chili Powder), Kosher Salt, Coriander - Ground, Black pepper (Black Pepper).",
             "allergens": [],
             "dietary_labels": [],
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 267.0,
-              "fat_g": 15.0,
-              "saturated_fat_g": 6.0,
+              "calories": 144.0,
+              "fat_g": 8.0,
+              "saturated_fat_g": 2.9,
               "trans_fat_g": 0.1,
-              "cholesterol_mg": 113.0,
-              "sodium_mg": 127.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "cholesterol_mg": 57.0,
+              "sodium_mg": 189.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
-              "protein_g": 30.0,
-              "potassium_mg": 369.0,
-              "calcium_mg": 30.0,
-              "iron_mg": 2.2
+              "protein_g": 16.0,
+              "potassium_mg": 231.0,
+              "calcium_mg": 33.5,
+              "iron_mg": 2.0
             }
           }
         ],
@@ -229833,8 +229888,8 @@
             "name": "Spicy Kimchi",
             "description": "",
             "serving_size": "1 oz",
-            "calories": 5.0,
-            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosodium Glutamate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum..",
+            "calories": 10.0,
+            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosdium Glutimate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum., Contains: Fish (Anchovy).",
             "allergens": [
               "Fish"
             ],
@@ -229842,20 +229897,20 @@
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 5.0,
-              "fat_g": 0.1,
+              "calories": 10.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 141.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "sodium_mg": 253.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 0.0,
+              "total_sugar_g": 1.0,
               "protein_g": 0.0,
-              "potassium_mg": 43.0,
-              "calcium_mg": 9.5,
-              "iron_mg": 0.7
+              "potassium_mg": 71.0,
+              "calcium_mg": 20.0,
+              "iron_mg": 0.0
             }
           }
         ],
@@ -230164,30 +230219,32 @@
             }
           },
           {
-            "name": "Sambal",
+            "name": "Sambal Ground Chili Paste",
             "description": "",
-            "serving_size": "2 fl oz",
-            "calories": 38.0,
-            "ingredients": "Fresno Red Peppers, Rice Wine Vinegar (Rice vinegar, water, high fructose corn syrup, salt, brown sugar.), Water, Roma Tomatoes, Ginger, Garlic, Green Onion, Kosher Salt.",
+            "serving_size": "1 Tbsp",
+            "calories": 0.0,
+            "ingredients": "Ingredients: Chili, Salt, Acetic Acid, Potassium Sorbate and Sodium metabisulfite as preservatives, Xanthan Gum.CONTAINS SULPHITE (SODIUM METABISULFITE).",
             "allergens": [],
-            "dietary_labels": [],
-            "is_vegan": false,
-            "is_vegetarian": false,
+            "dietary_labels": [
+              "Vegan"
+            ],
+            "is_vegan": true,
+            "is_vegetarian": true,
             "nutrition": {
-              "calories": 38.0,
-              "fat_g": 0.2,
+              "calories": 0.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 446.0,
-              "carbohydrates_g": 9.0,
-              "fiber_g": 1.0,
+              "sodium_mg": 315.0,
+              "carbohydrates_g": 0.0,
+              "fiber_g": 0.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 6.0,
-              "protein_g": 1.0,
-              "potassium_mg": 130.0,
-              "calcium_mg": 14.0,
-              "iron_mg": 0.3
+              "total_sugar_g": 0.0,
+              "protein_g": 0.0,
+              "potassium_mg": 63.0,
+              "calcium_mg": 4.0,
+              "iron_mg": 0.0
             }
           }
         ],
@@ -230982,7 +231039,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -234897,7 +234954,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -237348,9 +237405,9 @@
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
-              "protein_g": 0.0,
-              "potassium_mg": 132.0,
-              "calcium_mg": 5.6,
+              "protein_g": 1.0,
+              "potassium_mg": 134.0,
+              "calcium_mg": 6.0,
               "iron_mg": 0.2
             }
           },
@@ -238487,30 +238544,30 @@
             }
           },
           {
-            "name": "Shredded Pulled Pork",
+            "name": "Pork Carnitas",
             "description": "",
-            "serving_size": "4 oz serving",
-            "calories": 267.0,
-            "ingredients": "Pork Shoulder Butt Boneless, Brown Sugar, Chili Powder (Ingredients:  Jalapeno Chili Powder), Garlic Powder, Kosher Salt, Black pepper (Black Pepper), Cayenne Pepper (Black Pepper), Colman's Dry Mustard (Mustard flour. 100% pure white & brown mustard seeds.).",
+            "serving_size": "2 oz serving",
+            "calories": 144.0,
+            "ingredients": "Pork Shoulder Butt Boneless, Garlic Granules, Ground Cumin Seed, Oregano Leaf, Chili Powder (Ingredients:  Jalapeno Chili Powder), Kosher Salt, Coriander - Ground, Black pepper (Black Pepper).",
             "allergens": [],
             "dietary_labels": [],
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 267.0,
-              "fat_g": 15.0,
-              "saturated_fat_g": 6.0,
+              "calories": 144.0,
+              "fat_g": 8.0,
+              "saturated_fat_g": 2.9,
               "trans_fat_g": 0.1,
-              "cholesterol_mg": 113.0,
-              "sodium_mg": 127.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "cholesterol_mg": 57.0,
+              "sodium_mg": 189.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
-              "protein_g": 30.0,
-              "potassium_mg": 369.0,
-              "calcium_mg": 30.0,
-              "iron_mg": 2.2
+              "protein_g": 16.0,
+              "potassium_mg": 231.0,
+              "calcium_mg": 33.5,
+              "iron_mg": 2.0
             }
           },
           {
@@ -241235,8 +241292,8 @@
             "name": "Spicy Kimchi",
             "description": "",
             "serving_size": "1 oz",
-            "calories": 5.0,
-            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosodium Glutamate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum..",
+            "calories": 10.0,
+            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosdium Glutimate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum., Contains: Fish (Anchovy).",
             "allergens": [
               "Fish"
             ],
@@ -241244,20 +241301,20 @@
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 5.0,
-              "fat_g": 0.1,
+              "calories": 10.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 141.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "sodium_mg": 253.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 0.0,
+              "total_sugar_g": 1.0,
               "protein_g": 0.0,
-              "potassium_mg": 43.0,
-              "calcium_mg": 9.5,
-              "iron_mg": 0.7
+              "potassium_mg": 71.0,
+              "calcium_mg": 20.0,
+              "iron_mg": 0.0
             }
           }
         ],
@@ -241537,30 +241594,32 @@
             }
           },
           {
-            "name": "Sambal",
+            "name": "Sambal Ground Chili Paste",
             "description": "",
-            "serving_size": "2 fl oz",
-            "calories": 38.0,
-            "ingredients": "Fresno Red Peppers, Rice Wine Vinegar (Rice vinegar, water, high fructose corn syrup, salt, brown sugar.), Water, Roma Tomatoes, Ginger, Garlic, Green Onion, Kosher Salt.",
+            "serving_size": "1 Tbsp",
+            "calories": 0.0,
+            "ingredients": "Ingredients: Chili, Salt, Acetic Acid, Potassium Sorbate and Sodium metabisulfite as preservatives, Xanthan Gum.CONTAINS SULPHITE (SODIUM METABISULFITE).",
             "allergens": [],
-            "dietary_labels": [],
-            "is_vegan": false,
-            "is_vegetarian": false,
+            "dietary_labels": [
+              "Vegan"
+            ],
+            "is_vegan": true,
+            "is_vegetarian": true,
             "nutrition": {
-              "calories": 38.0,
-              "fat_g": 0.2,
+              "calories": 0.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 446.0,
-              "carbohydrates_g": 9.0,
-              "fiber_g": 1.0,
+              "sodium_mg": 315.0,
+              "carbohydrates_g": 0.0,
+              "fiber_g": 0.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 6.0,
-              "protein_g": 1.0,
-              "potassium_mg": 130.0,
-              "calcium_mg": 14.0,
-              "iron_mg": 0.3
+              "total_sugar_g": 0.0,
+              "protein_g": 0.0,
+              "potassium_mg": 63.0,
+              "calcium_mg": 4.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -242062,15 +242121,15 @@
               "fat_g": 10.0,
               "saturated_fat_g": 3.9,
               "trans_fat_g": 0.5,
-              "cholesterol_mg": 41.0,
-              "sodium_mg": 560.0,
+              "cholesterol_mg": 42.0,
+              "sodium_mg": 561.0,
               "carbohydrates_g": 27.0,
               "fiber_g": 12.0,
               "added_sugar_g": 1.0,
               "total_sugar_g": 2.0,
               "protein_g": 22.0,
               "potassium_mg": 354210.0,
-              "calcium_mg": 35.0,
+              "calcium_mg": 36.0,
               "iron_mg": 3.8
             }
           },
@@ -242362,7 +242421,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -246369,7 +246428,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -248801,9 +248860,9 @@
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
-              "protein_g": 0.0,
-              "potassium_mg": 132.0,
-              "calcium_mg": 5.6,
+              "protein_g": 1.0,
+              "potassium_mg": 134.0,
+              "calcium_mg": 6.0,
               "iron_mg": 0.2
             }
           },
@@ -249822,30 +249881,30 @@
             }
           },
           {
-            "name": "Shredded Pulled Pork",
+            "name": "Pork Carnitas",
             "description": "",
-            "serving_size": "4 oz serving",
-            "calories": 267.0,
-            "ingredients": "Pork Shoulder Butt Boneless, Brown Sugar, Chili Powder (Ingredients:  Jalapeno Chili Powder), Garlic Powder, Kosher Salt, Black pepper (Black Pepper), Cayenne Pepper (Black Pepper), Colman's Dry Mustard (Mustard flour. 100% pure white & brown mustard seeds.).",
+            "serving_size": "2 oz serving",
+            "calories": 144.0,
+            "ingredients": "Pork Shoulder Butt Boneless, Garlic Granules, Ground Cumin Seed, Oregano Leaf, Chili Powder (Ingredients:  Jalapeno Chili Powder), Kosher Salt, Coriander - Ground, Black pepper (Black Pepper).",
             "allergens": [],
             "dietary_labels": [],
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 267.0,
-              "fat_g": 15.0,
-              "saturated_fat_g": 6.0,
+              "calories": 144.0,
+              "fat_g": 8.0,
+              "saturated_fat_g": 2.9,
               "trans_fat_g": 0.1,
-              "cholesterol_mg": 113.0,
-              "sodium_mg": 127.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "cholesterol_mg": 57.0,
+              "sodium_mg": 189.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
-              "protein_g": 30.0,
-              "potassium_mg": 369.0,
-              "calcium_mg": 30.0,
-              "iron_mg": 2.2
+              "protein_g": 16.0,
+              "potassium_mg": 231.0,
+              "calcium_mg": 33.5,
+              "iron_mg": 2.0
             }
           },
           {
@@ -251147,8 +251206,8 @@
             "name": "Spicy Kimchi",
             "description": "",
             "serving_size": "2 oz",
-            "calories": 9.0,
-            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosodium Glutamate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum..",
+            "calories": 20.0,
+            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosdium Glutimate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum., Contains: Fish (Anchovy).",
             "allergens": [
               "Fish"
             ],
@@ -251156,20 +251215,20 @@
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 9.0,
-              "fat_g": 0.3,
+              "calories": 20.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 282.0,
-              "carbohydrates_g": 1.0,
+              "sodium_mg": 506.0,
+              "carbohydrates_g": 4.0,
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
-              "protein_g": 1.0,
-              "potassium_mg": 86.0,
-              "calcium_mg": 19.0,
-              "iron_mg": 1.4
+              "protein_g": 0.0,
+              "potassium_mg": 142.0,
+              "calcium_mg": 40.0,
+              "iron_mg": 0.0
             }
           }
         ],
@@ -252798,8 +252857,8 @@
             "name": "Spicy Kimchi",
             "description": "",
             "serving_size": "1 oz",
-            "calories": 5.0,
-            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosodium Glutamate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum..",
+            "calories": 10.0,
+            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosdium Glutimate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum., Contains: Fish (Anchovy).",
             "allergens": [
               "Fish"
             ],
@@ -252807,20 +252866,20 @@
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 5.0,
-              "fat_g": 0.1,
+              "calories": 10.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 141.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "sodium_mg": 253.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 0.0,
+              "total_sugar_g": 1.0,
               "protein_g": 0.0,
-              "potassium_mg": 43.0,
-              "calcium_mg": 9.5,
-              "iron_mg": 0.7
+              "potassium_mg": 71.0,
+              "calcium_mg": 20.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -253195,30 +253254,32 @@
             }
           },
           {
-            "name": "Sambal",
+            "name": "Sambal Ground Chili Paste",
             "description": "",
-            "serving_size": "2 fl oz",
-            "calories": 38.0,
-            "ingredients": "Fresno Red Peppers, Rice Wine Vinegar (Rice vinegar, water, high fructose corn syrup, salt, brown sugar.), Water, Roma Tomatoes, Ginger, Garlic, Green Onion, Kosher Salt.",
+            "serving_size": "1 Tbsp",
+            "calories": 0.0,
+            "ingredients": "Ingredients: Chili, Salt, Acetic Acid, Potassium Sorbate and Sodium metabisulfite as preservatives, Xanthan Gum.CONTAINS SULPHITE (SODIUM METABISULFITE).",
             "allergens": [],
-            "dietary_labels": [],
-            "is_vegan": false,
-            "is_vegetarian": false,
+            "dietary_labels": [
+              "Vegan"
+            ],
+            "is_vegan": true,
+            "is_vegetarian": true,
             "nutrition": {
-              "calories": 38.0,
-              "fat_g": 0.2,
+              "calories": 0.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 446.0,
-              "carbohydrates_g": 9.0,
-              "fiber_g": 1.0,
+              "sodium_mg": 315.0,
+              "carbohydrates_g": 0.0,
+              "fiber_g": 0.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 6.0,
-              "protein_g": 1.0,
-              "potassium_mg": 130.0,
-              "calcium_mg": 14.0,
-              "iron_mg": 0.3
+              "total_sugar_g": 0.0,
+              "protein_g": 0.0,
+              "potassium_mg": 63.0,
+              "calcium_mg": 4.0,
+              "iron_mg": 0.0
             }
           }
         ],
@@ -253985,7 +254046,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -257989,7 +258050,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -260452,9 +260513,9 @@
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
-              "protein_g": 0.0,
-              "potassium_mg": 132.0,
-              "calcium_mg": 5.6,
+              "protein_g": 1.0,
+              "potassium_mg": 134.0,
+              "calcium_mg": 6.0,
               "iron_mg": 0.2
             }
           },
@@ -261477,30 +261538,30 @@
             }
           },
           {
-            "name": "Shredded Pulled Pork",
+            "name": "Pork Carnitas",
             "description": "",
-            "serving_size": "4 oz serving",
-            "calories": 267.0,
-            "ingredients": "Pork Shoulder Butt Boneless, Brown Sugar, Chili Powder (Ingredients:  Jalapeno Chili Powder), Garlic Powder, Kosher Salt, Black pepper (Black Pepper), Cayenne Pepper (Black Pepper), Colman's Dry Mustard (Mustard flour. 100% pure white & brown mustard seeds.).",
+            "serving_size": "2 oz serving",
+            "calories": 144.0,
+            "ingredients": "Pork Shoulder Butt Boneless, Garlic Granules, Ground Cumin Seed, Oregano Leaf, Chili Powder (Ingredients:  Jalapeno Chili Powder), Kosher Salt, Coriander - Ground, Black pepper (Black Pepper).",
             "allergens": [],
             "dietary_labels": [],
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 267.0,
-              "fat_g": 15.0,
-              "saturated_fat_g": 6.0,
+              "calories": 144.0,
+              "fat_g": 8.0,
+              "saturated_fat_g": 2.9,
               "trans_fat_g": 0.1,
-              "cholesterol_mg": 113.0,
-              "sodium_mg": 127.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "cholesterol_mg": 57.0,
+              "sodium_mg": 189.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
-              "protein_g": 30.0,
-              "potassium_mg": 369.0,
-              "calcium_mg": 30.0,
-              "iron_mg": 2.2
+              "protein_g": 16.0,
+              "potassium_mg": 231.0,
+              "calcium_mg": 33.5,
+              "iron_mg": 2.0
             }
           }
         ],
@@ -264156,8 +264217,8 @@
             "name": "Spicy Kimchi",
             "description": "",
             "serving_size": "1 oz",
-            "calories": 5.0,
-            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosodium Glutamate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum..",
+            "calories": 10.0,
+            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosdium Glutimate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum., Contains: Fish (Anchovy).",
             "allergens": [
               "Fish"
             ],
@@ -264165,20 +264226,20 @@
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 5.0,
-              "fat_g": 0.1,
+              "calories": 10.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 141.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "sodium_mg": 253.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 0.0,
+              "total_sugar_g": 1.0,
               "protein_g": 0.0,
-              "potassium_mg": 43.0,
-              "calcium_mg": 9.5,
-              "iron_mg": 0.7
+              "potassium_mg": 71.0,
+              "calcium_mg": 20.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -264550,30 +264611,32 @@
             }
           },
           {
-            "name": "Sambal",
+            "name": "Sambal Ground Chili Paste",
             "description": "",
-            "serving_size": "2 fl oz",
-            "calories": 38.0,
-            "ingredients": "Fresno Red Peppers, Rice Wine Vinegar (Rice vinegar, water, high fructose corn syrup, salt, brown sugar.), Water, Roma Tomatoes, Ginger, Garlic, Green Onion, Kosher Salt.",
+            "serving_size": "1 Tbsp",
+            "calories": 0.0,
+            "ingredients": "Ingredients: Chili, Salt, Acetic Acid, Potassium Sorbate and Sodium metabisulfite as preservatives, Xanthan Gum.CONTAINS SULPHITE (SODIUM METABISULFITE).",
             "allergens": [],
-            "dietary_labels": [],
-            "is_vegan": false,
-            "is_vegetarian": false,
+            "dietary_labels": [
+              "Vegan"
+            ],
+            "is_vegan": true,
+            "is_vegetarian": true,
             "nutrition": {
-              "calories": 38.0,
-              "fat_g": 0.2,
+              "calories": 0.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 446.0,
-              "carbohydrates_g": 9.0,
-              "fiber_g": 1.0,
+              "sodium_mg": 315.0,
+              "carbohydrates_g": 0.0,
+              "fiber_g": 0.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 6.0,
-              "protein_g": 1.0,
-              "potassium_mg": 130.0,
-              "calcium_mg": 14.0,
-              "iron_mg": 0.3
+              "total_sugar_g": 0.0,
+              "protein_g": 0.0,
+              "potassium_mg": 63.0,
+              "calcium_mg": 4.0,
+              "iron_mg": 0.0
             }
           }
         ],
@@ -265007,15 +265070,15 @@
               "fat_g": 10.0,
               "saturated_fat_g": 3.9,
               "trans_fat_g": 0.5,
-              "cholesterol_mg": 41.0,
-              "sodium_mg": 560.0,
+              "cholesterol_mg": 42.0,
+              "sodium_mg": 561.0,
               "carbohydrates_g": 27.0,
               "fiber_g": 12.0,
               "added_sugar_g": 1.0,
               "total_sugar_g": 2.0,
               "protein_g": 22.0,
               "potassium_mg": 354210.0,
-              "calcium_mg": 35.0,
+              "calcium_mg": 36.0,
               "iron_mg": 3.8
             }
           },
@@ -265336,7 +265399,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -269344,7 +269407,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -271335,9 +271398,9 @@
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
-              "protein_g": 0.0,
-              "potassium_mg": 132.0,
-              "calcium_mg": 5.6,
+              "protein_g": 1.0,
+              "potassium_mg": 134.0,
+              "calcium_mg": 6.0,
               "iron_mg": 0.2
             }
           },
@@ -272390,30 +272453,30 @@
             }
           },
           {
-            "name": "Shredded Pulled Pork",
+            "name": "Pork Carnitas",
             "description": "",
-            "serving_size": "4 oz serving",
-            "calories": 267.0,
-            "ingredients": "Pork Shoulder Butt Boneless, Brown Sugar, Chili Powder (Ingredients:  Jalapeno Chili Powder), Garlic Powder, Kosher Salt, Black pepper (Black Pepper), Cayenne Pepper (Black Pepper), Colman's Dry Mustard (Mustard flour. 100% pure white & brown mustard seeds.).",
+            "serving_size": "2 oz serving",
+            "calories": 144.0,
+            "ingredients": "Pork Shoulder Butt Boneless, Garlic Granules, Ground Cumin Seed, Oregano Leaf, Chili Powder (Ingredients:  Jalapeno Chili Powder), Kosher Salt, Coriander - Ground, Black pepper (Black Pepper).",
             "allergens": [],
             "dietary_labels": [],
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 267.0,
-              "fat_g": 15.0,
-              "saturated_fat_g": 6.0,
+              "calories": 144.0,
+              "fat_g": 8.0,
+              "saturated_fat_g": 2.9,
               "trans_fat_g": 0.1,
-              "cholesterol_mg": 113.0,
-              "sodium_mg": 127.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "cholesterol_mg": 57.0,
+              "sodium_mg": 189.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
-              "protein_g": 30.0,
-              "potassium_mg": 369.0,
-              "calcium_mg": 30.0,
-              "iron_mg": 2.2
+              "protein_g": 16.0,
+              "potassium_mg": 231.0,
+              "calcium_mg": 33.5,
+              "iron_mg": 2.0
             }
           }
         ],
@@ -274863,8 +274926,8 @@
             "name": "Spicy Kimchi",
             "description": "",
             "serving_size": "1 oz",
-            "calories": 5.0,
-            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosodium Glutamate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum..",
+            "calories": 10.0,
+            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosdium Glutimate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum., Contains: Fish (Anchovy).",
             "allergens": [
               "Fish"
             ],
@@ -274872,20 +274935,20 @@
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 5.0,
-              "fat_g": 0.1,
+              "calories": 10.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 141.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "sodium_mg": 253.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 0.0,
+              "total_sugar_g": 1.0,
               "protein_g": 0.0,
-              "potassium_mg": 43.0,
-              "calcium_mg": 9.5,
-              "iron_mg": 0.7
+              "potassium_mg": 71.0,
+              "calcium_mg": 20.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -275226,30 +275289,32 @@
             }
           },
           {
-            "name": "Sambal",
+            "name": "Sambal Ground Chili Paste",
             "description": "",
-            "serving_size": "2 fl oz",
-            "calories": 38.0,
-            "ingredients": "Fresno Red Peppers, Rice Wine Vinegar (Rice vinegar, water, high fructose corn syrup, salt, brown sugar.), Water, Roma Tomatoes, Ginger, Garlic, Green Onion, Kosher Salt.",
+            "serving_size": "1 Tbsp",
+            "calories": 0.0,
+            "ingredients": "Ingredients: Chili, Salt, Acetic Acid, Potassium Sorbate and Sodium metabisulfite as preservatives, Xanthan Gum.CONTAINS SULPHITE (SODIUM METABISULFITE).",
             "allergens": [],
-            "dietary_labels": [],
-            "is_vegan": false,
-            "is_vegetarian": false,
+            "dietary_labels": [
+              "Vegan"
+            ],
+            "is_vegan": true,
+            "is_vegetarian": true,
             "nutrition": {
-              "calories": 38.0,
-              "fat_g": 0.2,
+              "calories": 0.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 446.0,
-              "carbohydrates_g": 9.0,
-              "fiber_g": 1.0,
+              "sodium_mg": 315.0,
+              "carbohydrates_g": 0.0,
+              "fiber_g": 0.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 6.0,
-              "protein_g": 1.0,
-              "potassium_mg": 130.0,
-              "calcium_mg": 14.0,
-              "iron_mg": 0.3
+              "total_sugar_g": 0.0,
+              "protein_g": 0.0,
+              "potassium_mg": 63.0,
+              "calcium_mg": 4.0,
+              "iron_mg": 0.0
             }
           }
         ],
@@ -276037,7 +276102,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -280039,7 +280104,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -282066,9 +282131,9 @@
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
-              "protein_g": 0.0,
-              "potassium_mg": 132.0,
-              "calcium_mg": 5.6,
+              "protein_g": 1.0,
+              "potassium_mg": 134.0,
+              "calcium_mg": 6.0,
               "iron_mg": 0.2
             }
           },
@@ -283028,30 +283093,30 @@
             }
           },
           {
-            "name": "Shredded Pulled Pork",
+            "name": "Pork Carnitas",
             "description": "",
-            "serving_size": "4 oz serving",
-            "calories": 267.0,
-            "ingredients": "Pork Shoulder Butt Boneless, Brown Sugar, Chili Powder (Ingredients:  Jalapeno Chili Powder), Garlic Powder, Kosher Salt, Black pepper (Black Pepper), Cayenne Pepper (Black Pepper), Colman's Dry Mustard (Mustard flour. 100% pure white & brown mustard seeds.).",
+            "serving_size": "2 oz serving",
+            "calories": 144.0,
+            "ingredients": "Pork Shoulder Butt Boneless, Garlic Granules, Ground Cumin Seed, Oregano Leaf, Chili Powder (Ingredients:  Jalapeno Chili Powder), Kosher Salt, Coriander - Ground, Black pepper (Black Pepper).",
             "allergens": [],
             "dietary_labels": [],
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 267.0,
-              "fat_g": 15.0,
-              "saturated_fat_g": 6.0,
+              "calories": 144.0,
+              "fat_g": 8.0,
+              "saturated_fat_g": 2.9,
               "trans_fat_g": 0.1,
-              "cholesterol_mg": 113.0,
-              "sodium_mg": 127.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "cholesterol_mg": 57.0,
+              "sodium_mg": 189.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
-              "protein_g": 30.0,
-              "potassium_mg": 369.0,
-              "calcium_mg": 30.0,
-              "iron_mg": 2.2
+              "protein_g": 16.0,
+              "potassium_mg": 231.0,
+              "calcium_mg": 33.5,
+              "iron_mg": 2.0
             }
           },
           {
@@ -284747,8 +284812,8 @@
             "name": "Spicy Kimchi",
             "description": "",
             "serving_size": "1 oz",
-            "calories": 5.0,
-            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosodium Glutamate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum..",
+            "calories": 10.0,
+            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosdium Glutimate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum., Contains: Fish (Anchovy).",
             "allergens": [
               "Fish"
             ],
@@ -284756,20 +284821,20 @@
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 5.0,
-              "fat_g": 0.1,
+              "calories": 10.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 141.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "sodium_mg": 253.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 0.0,
+              "total_sugar_g": 1.0,
               "protein_g": 0.0,
-              "potassium_mg": 43.0,
-              "calcium_mg": 9.5,
-              "iron_mg": 0.7
+              "potassium_mg": 71.0,
+              "calcium_mg": 20.0,
+              "iron_mg": 0.0
             }
           }
         ],
@@ -285047,30 +285112,32 @@
             }
           },
           {
-            "name": "Sambal",
+            "name": "Sambal Ground Chili Paste",
             "description": "",
-            "serving_size": "2 fl oz",
-            "calories": 38.0,
-            "ingredients": "Fresno Red Peppers, Rice Wine Vinegar (Rice vinegar, water, high fructose corn syrup, salt, brown sugar.), Water, Roma Tomatoes, Ginger, Garlic, Green Onion, Kosher Salt.",
+            "serving_size": "1 Tbsp",
+            "calories": 0.0,
+            "ingredients": "Ingredients: Chili, Salt, Acetic Acid, Potassium Sorbate and Sodium metabisulfite as preservatives, Xanthan Gum.CONTAINS SULPHITE (SODIUM METABISULFITE).",
             "allergens": [],
-            "dietary_labels": [],
-            "is_vegan": false,
-            "is_vegetarian": false,
+            "dietary_labels": [
+              "Vegan"
+            ],
+            "is_vegan": true,
+            "is_vegetarian": true,
             "nutrition": {
-              "calories": 38.0,
-              "fat_g": 0.2,
+              "calories": 0.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 446.0,
-              "carbohydrates_g": 9.0,
-              "fiber_g": 1.0,
+              "sodium_mg": 315.0,
+              "carbohydrates_g": 0.0,
+              "fiber_g": 0.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 6.0,
-              "protein_g": 1.0,
-              "potassium_mg": 130.0,
-              "calcium_mg": 14.0,
-              "iron_mg": 0.3
+              "total_sugar_g": 0.0,
+              "protein_g": 0.0,
+              "potassium_mg": 63.0,
+              "calcium_mg": 4.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -285572,15 +285639,15 @@
               "fat_g": 10.0,
               "saturated_fat_g": 3.9,
               "trans_fat_g": 0.5,
-              "cholesterol_mg": 41.0,
-              "sodium_mg": 560.0,
+              "cholesterol_mg": 42.0,
+              "sodium_mg": 561.0,
               "carbohydrates_g": 27.0,
               "fiber_g": 12.0,
               "added_sugar_g": 1.0,
               "total_sugar_g": 2.0,
               "protein_g": 22.0,
               "potassium_mg": 354210.0,
-              "calcium_mg": 35.0,
+              "calcium_mg": 36.0,
               "iron_mg": 3.8
             }
           }
@@ -285843,7 +285910,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -289854,7 +289921,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -291574,9 +291641,9 @@
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
-              "protein_g": 0.0,
-              "potassium_mg": 132.0,
-              "calcium_mg": 5.6,
+              "protein_g": 1.0,
+              "potassium_mg": 134.0,
+              "calcium_mg": 6.0,
               "iron_mg": 0.2
             }
           },
@@ -292567,30 +292634,30 @@
             }
           },
           {
-            "name": "Shredded Pulled Pork",
+            "name": "Pork Carnitas",
             "description": "",
-            "serving_size": "4 oz serving",
-            "calories": 267.0,
-            "ingredients": "Pork Shoulder Butt Boneless, Brown Sugar, Chili Powder (Ingredients:  Jalapeno Chili Powder), Garlic Powder, Kosher Salt, Black pepper (Black Pepper), Cayenne Pepper (Black Pepper), Colman's Dry Mustard (Mustard flour. 100% pure white & brown mustard seeds.).",
+            "serving_size": "2 oz serving",
+            "calories": 144.0,
+            "ingredients": "Pork Shoulder Butt Boneless, Garlic Granules, Ground Cumin Seed, Oregano Leaf, Chili Powder (Ingredients:  Jalapeno Chili Powder), Kosher Salt, Coriander - Ground, Black pepper (Black Pepper).",
             "allergens": [],
             "dietary_labels": [],
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 267.0,
-              "fat_g": 15.0,
-              "saturated_fat_g": 6.0,
+              "calories": 144.0,
+              "fat_g": 8.0,
+              "saturated_fat_g": 2.9,
               "trans_fat_g": 0.1,
-              "cholesterol_mg": 113.0,
-              "sodium_mg": 127.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "cholesterol_mg": 57.0,
+              "sodium_mg": 189.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
-              "protein_g": 30.0,
-              "potassium_mg": 369.0,
-              "calcium_mg": 30.0,
-              "iron_mg": 2.2
+              "protein_g": 16.0,
+              "potassium_mg": 231.0,
+              "calcium_mg": 33.5,
+              "iron_mg": 2.0
             }
           }
         ],
@@ -294737,8 +294804,8 @@
             "name": "Spicy Kimchi",
             "description": "",
             "serving_size": "1 oz",
-            "calories": 5.0,
-            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosodium Glutamate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum..",
+            "calories": 10.0,
+            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosdium Glutimate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum., Contains: Fish (Anchovy).",
             "allergens": [
               "Fish"
             ],
@@ -294746,20 +294813,20 @@
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 5.0,
-              "fat_g": 0.1,
+              "calories": 10.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 141.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "sodium_mg": 253.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 0.0,
+              "total_sugar_g": 1.0,
               "protein_g": 0.0,
-              "potassium_mg": 43.0,
-              "calcium_mg": 9.5,
-              "iron_mg": 0.7
+              "potassium_mg": 71.0,
+              "calcium_mg": 20.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -295100,30 +295167,32 @@
             }
           },
           {
-            "name": "Sambal",
+            "name": "Sambal Ground Chili Paste",
             "description": "",
-            "serving_size": "2 fl oz",
-            "calories": 38.0,
-            "ingredients": "Fresno Red Peppers, Rice Wine Vinegar (Rice vinegar, water, high fructose corn syrup, salt, brown sugar.), Water, Roma Tomatoes, Ginger, Garlic, Green Onion, Kosher Salt.",
+            "serving_size": "1 Tbsp",
+            "calories": 0.0,
+            "ingredients": "Ingredients: Chili, Salt, Acetic Acid, Potassium Sorbate and Sodium metabisulfite as preservatives, Xanthan Gum.CONTAINS SULPHITE (SODIUM METABISULFITE).",
             "allergens": [],
-            "dietary_labels": [],
-            "is_vegan": false,
-            "is_vegetarian": false,
+            "dietary_labels": [
+              "Vegan"
+            ],
+            "is_vegan": true,
+            "is_vegetarian": true,
             "nutrition": {
-              "calories": 38.0,
-              "fat_g": 0.2,
+              "calories": 0.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 446.0,
-              "carbohydrates_g": 9.0,
-              "fiber_g": 1.0,
+              "sodium_mg": 315.0,
+              "carbohydrates_g": 0.0,
+              "fiber_g": 0.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 6.0,
-              "protein_g": 1.0,
-              "potassium_mg": 130.0,
-              "calcium_mg": 14.0,
-              "iron_mg": 0.3
+              "total_sugar_g": 0.0,
+              "protein_g": 0.0,
+              "potassium_mg": 63.0,
+              "calcium_mg": 4.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -295858,7 +295927,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -299928,7 +299997,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -301685,9 +301754,9 @@
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
-              "protein_g": 0.0,
-              "potassium_mg": 132.0,
-              "calcium_mg": 5.6,
+              "protein_g": 1.0,
+              "potassium_mg": 134.0,
+              "calcium_mg": 6.0,
               "iron_mg": 0.2
             }
           },
@@ -302774,30 +302843,30 @@
             }
           },
           {
-            "name": "Shredded Pulled Pork",
+            "name": "Pork Carnitas",
             "description": "",
-            "serving_size": "4 oz serving",
-            "calories": 267.0,
-            "ingredients": "Pork Shoulder Butt Boneless, Brown Sugar, Chili Powder (Ingredients:  Jalapeno Chili Powder), Garlic Powder, Kosher Salt, Black pepper (Black Pepper), Cayenne Pepper (Black Pepper), Colman's Dry Mustard (Mustard flour. 100% pure white & brown mustard seeds.).",
+            "serving_size": "2 oz serving",
+            "calories": 144.0,
+            "ingredients": "Pork Shoulder Butt Boneless, Garlic Granules, Ground Cumin Seed, Oregano Leaf, Chili Powder (Ingredients:  Jalapeno Chili Powder), Kosher Salt, Coriander - Ground, Black pepper (Black Pepper).",
             "allergens": [],
             "dietary_labels": [],
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 267.0,
-              "fat_g": 15.0,
-              "saturated_fat_g": 6.0,
+              "calories": 144.0,
+              "fat_g": 8.0,
+              "saturated_fat_g": 2.9,
               "trans_fat_g": 0.1,
-              "cholesterol_mg": 113.0,
-              "sodium_mg": 127.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "cholesterol_mg": 57.0,
+              "sodium_mg": 189.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
-              "protein_g": 30.0,
-              "potassium_mg": 369.0,
-              "calcium_mg": 30.0,
-              "iron_mg": 2.2
+              "protein_g": 16.0,
+              "potassium_mg": 231.0,
+              "calcium_mg": 33.5,
+              "iron_mg": 2.0
             }
           }
         ],
@@ -305310,8 +305379,8 @@
             "name": "Spicy Kimchi",
             "description": "",
             "serving_size": "1 oz",
-            "calories": 5.0,
-            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosodium Glutamate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum..",
+            "calories": 10.0,
+            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosdium Glutimate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum., Contains: Fish (Anchovy).",
             "allergens": [
               "Fish"
             ],
@@ -305319,20 +305388,20 @@
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 5.0,
-              "fat_g": 0.1,
+              "calories": 10.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 141.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "sodium_mg": 253.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 0.0,
+              "total_sugar_g": 1.0,
               "protein_g": 0.0,
-              "potassium_mg": 43.0,
-              "calcium_mg": 9.5,
-              "iron_mg": 0.7
+              "potassium_mg": 71.0,
+              "calcium_mg": 20.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -305550,30 +305619,32 @@
             }
           },
           {
-            "name": "Sambal",
+            "name": "Sambal Ground Chili Paste",
             "description": "",
-            "serving_size": "2 fl oz",
-            "calories": 38.0,
-            "ingredients": "Fresno Red Peppers, Rice Wine Vinegar (Rice vinegar, water, high fructose corn syrup, salt, brown sugar.), Water, Roma Tomatoes, Ginger, Garlic, Green Onion, Kosher Salt.",
+            "serving_size": "1 Tbsp",
+            "calories": 0.0,
+            "ingredients": "Ingredients: Chili, Salt, Acetic Acid, Potassium Sorbate and Sodium metabisulfite as preservatives, Xanthan Gum.CONTAINS SULPHITE (SODIUM METABISULFITE).",
             "allergens": [],
-            "dietary_labels": [],
-            "is_vegan": false,
-            "is_vegetarian": false,
+            "dietary_labels": [
+              "Vegan"
+            ],
+            "is_vegan": true,
+            "is_vegetarian": true,
             "nutrition": {
-              "calories": 38.0,
-              "fat_g": 0.2,
+              "calories": 0.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 446.0,
-              "carbohydrates_g": 9.0,
-              "fiber_g": 1.0,
+              "sodium_mg": 315.0,
+              "carbohydrates_g": 0.0,
+              "fiber_g": 0.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 6.0,
-              "protein_g": 1.0,
-              "potassium_mg": 130.0,
-              "calcium_mg": 14.0,
-              "iron_mg": 0.3
+              "total_sugar_g": 0.0,
+              "protein_g": 0.0,
+              "potassium_mg": 63.0,
+              "calcium_mg": 4.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -306260,7 +306331,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -310436,7 +310507,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -312891,9 +312962,9 @@
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
-              "protein_g": 0.0,
-              "potassium_mg": 132.0,
-              "calcium_mg": 5.6,
+              "protein_g": 1.0,
+              "potassium_mg": 134.0,
+              "calcium_mg": 6.0,
               "iron_mg": 0.2
             }
           },
@@ -313975,30 +314046,30 @@
             }
           },
           {
-            "name": "Shredded Pulled Pork",
+            "name": "Pork Carnitas",
             "description": "",
-            "serving_size": "4 oz serving",
-            "calories": 267.0,
-            "ingredients": "Pork Shoulder Butt Boneless, Brown Sugar, Chili Powder (Ingredients:  Jalapeno Chili Powder), Garlic Powder, Kosher Salt, Black pepper (Black Pepper), Cayenne Pepper (Black Pepper), Colman's Dry Mustard (Mustard flour. 100% pure white & brown mustard seeds.).",
+            "serving_size": "2 oz serving",
+            "calories": 144.0,
+            "ingredients": "Pork Shoulder Butt Boneless, Garlic Granules, Ground Cumin Seed, Oregano Leaf, Chili Powder (Ingredients:  Jalapeno Chili Powder), Kosher Salt, Coriander - Ground, Black pepper (Black Pepper).",
             "allergens": [],
             "dietary_labels": [],
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 267.0,
-              "fat_g": 15.0,
-              "saturated_fat_g": 6.0,
+              "calories": 144.0,
+              "fat_g": 8.0,
+              "saturated_fat_g": 2.9,
               "trans_fat_g": 0.1,
-              "cholesterol_mg": 113.0,
-              "sodium_mg": 127.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "cholesterol_mg": 57.0,
+              "sodium_mg": 189.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
-              "protein_g": 30.0,
-              "potassium_mg": 369.0,
-              "calcium_mg": 30.0,
-              "iron_mg": 2.2
+              "protein_g": 16.0,
+              "potassium_mg": 231.0,
+              "calcium_mg": 33.5,
+              "iron_mg": 2.0
             }
           },
           {
@@ -316631,8 +316702,8 @@
             "name": "Spicy Kimchi",
             "description": "",
             "serving_size": "1 oz",
-            "calories": 5.0,
-            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosodium Glutamate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum..",
+            "calories": 10.0,
+            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosdium Glutimate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum., Contains: Fish (Anchovy).",
             "allergens": [
               "Fish"
             ],
@@ -316640,20 +316711,20 @@
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 5.0,
-              "fat_g": 0.1,
+              "calories": 10.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 141.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "sodium_mg": 253.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 0.0,
+              "total_sugar_g": 1.0,
               "protein_g": 0.0,
-              "potassium_mg": 43.0,
-              "calcium_mg": 9.5,
-              "iron_mg": 0.7
+              "potassium_mg": 71.0,
+              "calcium_mg": 20.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -317021,30 +317092,32 @@
             }
           },
           {
-            "name": "Sambal",
+            "name": "Sambal Ground Chili Paste",
             "description": "",
-            "serving_size": "2 fl oz",
-            "calories": 38.0,
-            "ingredients": "Fresno Red Peppers, Rice Wine Vinegar (Rice vinegar, water, high fructose corn syrup, salt, brown sugar.), Water, Roma Tomatoes, Ginger, Garlic, Green Onion, Kosher Salt.",
+            "serving_size": "1 Tbsp",
+            "calories": 0.0,
+            "ingredients": "Ingredients: Chili, Salt, Acetic Acid, Potassium Sorbate and Sodium metabisulfite as preservatives, Xanthan Gum.CONTAINS SULPHITE (SODIUM METABISULFITE).",
             "allergens": [],
-            "dietary_labels": [],
-            "is_vegan": false,
-            "is_vegetarian": false,
+            "dietary_labels": [
+              "Vegan"
+            ],
+            "is_vegan": true,
+            "is_vegetarian": true,
             "nutrition": {
-              "calories": 38.0,
-              "fat_g": 0.2,
+              "calories": 0.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 446.0,
-              "carbohydrates_g": 9.0,
-              "fiber_g": 1.0,
+              "sodium_mg": 315.0,
+              "carbohydrates_g": 0.0,
+              "fiber_g": 0.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 6.0,
-              "protein_g": 1.0,
-              "potassium_mg": 130.0,
-              "calcium_mg": 14.0,
-              "iron_mg": 0.3
+              "total_sugar_g": 0.0,
+              "protein_g": 0.0,
+              "potassium_mg": 63.0,
+              "calcium_mg": 4.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -317575,15 +317648,15 @@
               "fat_g": 10.0,
               "saturated_fat_g": 3.9,
               "trans_fat_g": 0.5,
-              "cholesterol_mg": 41.0,
-              "sodium_mg": 560.0,
+              "cholesterol_mg": 42.0,
+              "sodium_mg": 561.0,
               "carbohydrates_g": 27.0,
               "fiber_g": 12.0,
               "added_sugar_g": 1.0,
               "total_sugar_g": 2.0,
               "protein_g": 22.0,
               "potassium_mg": 354210.0,
-              "calcium_mg": 35.0,
+              "calcium_mg": 36.0,
               "iron_mg": 3.8
             }
           },
@@ -317955,7 +318028,7 @@
               "saturated_fat_g": 12.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 61.0,
-              "sodium_mg": 365.0,
+              "sodium_mg": 364.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -321913,7 +321986,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -324350,9 +324423,9 @@
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
-              "protein_g": 0.0,
-              "potassium_mg": 132.0,
-              "calcium_mg": 5.6,
+              "protein_g": 1.0,
+              "potassium_mg": 134.0,
+              "calcium_mg": 6.0,
               "iron_mg": 0.2
             }
           },
@@ -325497,30 +325570,30 @@
             }
           },
           {
-            "name": "Shredded Pulled Pork",
+            "name": "Pork Carnitas",
             "description": "",
-            "serving_size": "4 oz serving",
-            "calories": 267.0,
-            "ingredients": "Pork Shoulder Butt Boneless, Brown Sugar, Chili Powder (Ingredients:  Jalapeno Chili Powder), Garlic Powder, Kosher Salt, Black pepper (Black Pepper), Cayenne Pepper (Black Pepper), Colman's Dry Mustard (Mustard flour. 100% pure white & brown mustard seeds.).",
+            "serving_size": "2 oz serving",
+            "calories": 144.0,
+            "ingredients": "Pork Shoulder Butt Boneless, Garlic Granules, Ground Cumin Seed, Oregano Leaf, Chili Powder (Ingredients:  Jalapeno Chili Powder), Kosher Salt, Coriander - Ground, Black pepper (Black Pepper).",
             "allergens": [],
             "dietary_labels": [],
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 267.0,
-              "fat_g": 15.0,
-              "saturated_fat_g": 6.0,
+              "calories": 144.0,
+              "fat_g": 8.0,
+              "saturated_fat_g": 2.9,
               "trans_fat_g": 0.1,
-              "cholesterol_mg": 113.0,
-              "sodium_mg": 127.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "cholesterol_mg": 57.0,
+              "sodium_mg": 189.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
-              "protein_g": 30.0,
-              "potassium_mg": 369.0,
-              "calcium_mg": 30.0,
-              "iron_mg": 2.2
+              "protein_g": 16.0,
+              "potassium_mg": 231.0,
+              "calcium_mg": 33.5,
+              "iron_mg": 2.0
             }
           }
         ],
@@ -326762,8 +326835,8 @@
             "name": "Spicy Kimchi",
             "description": "",
             "serving_size": "2 oz",
-            "calories": 9.0,
-            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosodium Glutamate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum..",
+            "calories": 20.0,
+            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosdium Glutimate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum., Contains: Fish (Anchovy).",
             "allergens": [
               "Fish"
             ],
@@ -326771,20 +326844,20 @@
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 9.0,
-              "fat_g": 0.3,
+              "calories": 20.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 282.0,
-              "carbohydrates_g": 1.0,
+              "sodium_mg": 506.0,
+              "carbohydrates_g": 4.0,
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
-              "protein_g": 1.0,
-              "potassium_mg": 86.0,
-              "calcium_mg": 19.0,
-              "iron_mg": 1.4
+              "protein_g": 0.0,
+              "potassium_mg": 142.0,
+              "calcium_mg": 40.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -328849,30 +328922,32 @@
             }
           },
           {
-            "name": "Sambal",
+            "name": "Sambal Ground Chili Paste",
             "description": "",
-            "serving_size": "2 fl oz",
-            "calories": 38.0,
-            "ingredients": "Fresno Red Peppers, Rice Wine Vinegar (Rice vinegar, water, high fructose corn syrup, salt, brown sugar.), Water, Roma Tomatoes, Ginger, Garlic, Green Onion, Kosher Salt.",
+            "serving_size": "1 Tbsp",
+            "calories": 0.0,
+            "ingredients": "Ingredients: Chili, Salt, Acetic Acid, Potassium Sorbate and Sodium metabisulfite as preservatives, Xanthan Gum.CONTAINS SULPHITE (SODIUM METABISULFITE).",
             "allergens": [],
-            "dietary_labels": [],
-            "is_vegan": false,
-            "is_vegetarian": false,
+            "dietary_labels": [
+              "Vegan"
+            ],
+            "is_vegan": true,
+            "is_vegetarian": true,
             "nutrition": {
-              "calories": 38.0,
-              "fat_g": 0.2,
+              "calories": 0.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 446.0,
-              "carbohydrates_g": 9.0,
-              "fiber_g": 1.0,
+              "sodium_mg": 315.0,
+              "carbohydrates_g": 0.0,
+              "fiber_g": 0.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 6.0,
-              "protein_g": 1.0,
-              "potassium_mg": 130.0,
-              "calcium_mg": 14.0,
-              "iron_mg": 0.3
+              "total_sugar_g": 0.0,
+              "protein_g": 0.0,
+              "potassium_mg": 63.0,
+              "calcium_mg": 4.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -329664,7 +329739,7 @@
               "saturated_fat_g": 12.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 61.0,
-              "sodium_mg": 365.0,
+              "sodium_mg": 364.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -333673,7 +333748,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -334237,15 +334312,15 @@
               "fat_g": 10.0,
               "saturated_fat_g": 3.9,
               "trans_fat_g": 0.5,
-              "cholesterol_mg": 41.0,
-              "sodium_mg": 560.0,
+              "cholesterol_mg": 42.0,
+              "sodium_mg": 561.0,
               "carbohydrates_g": 27.0,
               "fiber_g": 12.0,
               "added_sugar_g": 1.0,
               "total_sugar_g": 2.0,
               "protein_g": 22.0,
               "potassium_mg": 354210.0,
-              "calcium_mg": 35.0,
+              "calcium_mg": 36.0,
               "iron_mg": 3.8
             }
           },
@@ -336162,9 +336237,9 @@
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
-              "protein_g": 0.0,
-              "potassium_mg": 132.0,
-              "calcium_mg": 5.6,
+              "protein_g": 1.0,
+              "potassium_mg": 134.0,
+              "calcium_mg": 6.0,
               "iron_mg": 0.2
             }
           },
@@ -337217,30 +337292,30 @@
             }
           },
           {
-            "name": "Shredded Pulled Pork",
+            "name": "Pork Carnitas",
             "description": "",
-            "serving_size": "4 oz serving",
-            "calories": 267.0,
-            "ingredients": "Pork Shoulder Butt Boneless, Brown Sugar, Chili Powder (Ingredients:  Jalapeno Chili Powder), Garlic Powder, Kosher Salt, Black pepper (Black Pepper), Cayenne Pepper (Black Pepper), Colman's Dry Mustard (Mustard flour. 100% pure white & brown mustard seeds.).",
+            "serving_size": "2 oz serving",
+            "calories": 144.0,
+            "ingredients": "Pork Shoulder Butt Boneless, Garlic Granules, Ground Cumin Seed, Oregano Leaf, Chili Powder (Ingredients:  Jalapeno Chili Powder), Kosher Salt, Coriander - Ground, Black pepper (Black Pepper).",
             "allergens": [],
             "dietary_labels": [],
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 267.0,
-              "fat_g": 15.0,
-              "saturated_fat_g": 6.0,
+              "calories": 144.0,
+              "fat_g": 8.0,
+              "saturated_fat_g": 2.9,
               "trans_fat_g": 0.1,
-              "cholesterol_mg": 113.0,
-              "sodium_mg": 127.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "cholesterol_mg": 57.0,
+              "sodium_mg": 189.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
-              "protein_g": 30.0,
-              "potassium_mg": 369.0,
-              "calcium_mg": 30.0,
-              "iron_mg": 2.2
+              "protein_g": 16.0,
+              "potassium_mg": 231.0,
+              "calcium_mg": 33.5,
+              "iron_mg": 2.0
             }
           },
           {
@@ -339962,8 +340037,8 @@
             "name": "Spicy Kimchi",
             "description": "",
             "serving_size": "1 oz",
-            "calories": 5.0,
-            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosodium Glutamate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum..",
+            "calories": 10.0,
+            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosdium Glutimate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum., Contains: Fish (Anchovy).",
             "allergens": [
               "Fish"
             ],
@@ -339971,20 +340046,20 @@
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 5.0,
-              "fat_g": 0.1,
+              "calories": 10.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 141.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "sodium_mg": 253.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 0.0,
+              "total_sugar_g": 1.0,
               "protein_g": 0.0,
-              "potassium_mg": 43.0,
-              "calcium_mg": 9.5,
-              "iron_mg": 0.7
+              "potassium_mg": 71.0,
+              "calcium_mg": 20.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -340356,30 +340431,32 @@
             }
           },
           {
-            "name": "Sambal",
+            "name": "Sambal Ground Chili Paste",
             "description": "",
-            "serving_size": "2 fl oz",
-            "calories": 38.0,
-            "ingredients": "Fresno Red Peppers, Rice Wine Vinegar (Rice vinegar, water, high fructose corn syrup, salt, brown sugar.), Water, Roma Tomatoes, Ginger, Garlic, Green Onion, Kosher Salt.",
+            "serving_size": "1 Tbsp",
+            "calories": 0.0,
+            "ingredients": "Ingredients: Chili, Salt, Acetic Acid, Potassium Sorbate and Sodium metabisulfite as preservatives, Xanthan Gum.CONTAINS SULPHITE (SODIUM METABISULFITE).",
             "allergens": [],
-            "dietary_labels": [],
-            "is_vegan": false,
-            "is_vegetarian": false,
+            "dietary_labels": [
+              "Vegan"
+            ],
+            "is_vegan": true,
+            "is_vegetarian": true,
             "nutrition": {
-              "calories": 38.0,
-              "fat_g": 0.2,
+              "calories": 0.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 446.0,
-              "carbohydrates_g": 9.0,
-              "fiber_g": 1.0,
+              "sodium_mg": 315.0,
+              "carbohydrates_g": 0.0,
+              "fiber_g": 0.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 6.0,
-              "protein_g": 1.0,
-              "potassium_mg": 130.0,
-              "calcium_mg": 14.0,
-              "iron_mg": 0.3
+              "total_sugar_g": 0.0,
+              "protein_g": 0.0,
+              "potassium_mg": 63.0,
+              "calcium_mg": 4.0,
+              "iron_mg": 0.0
             }
           }
         ],
@@ -340664,15 +340741,15 @@
               "fat_g": 10.0,
               "saturated_fat_g": 3.9,
               "trans_fat_g": 0.5,
-              "cholesterol_mg": 41.0,
-              "sodium_mg": 560.0,
+              "cholesterol_mg": 42.0,
+              "sodium_mg": 561.0,
               "carbohydrates_g": 27.0,
               "fiber_g": 12.0,
               "added_sugar_g": 1.0,
               "total_sugar_g": 2.0,
               "protein_g": 22.0,
               "potassium_mg": 354210.0,
-              "calcium_mg": 35.0,
+              "calcium_mg": 36.0,
               "iron_mg": 3.8
             }
           },
@@ -341134,7 +341211,7 @@
               "saturated_fat_g": 12.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 61.0,
-              "sodium_mg": 365.0,
+              "sodium_mg": 364.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -345149,7 +345226,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -347169,9 +347246,9 @@
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
-              "protein_g": 0.0,
-              "potassium_mg": 132.0,
-              "calcium_mg": 5.6,
+              "protein_g": 1.0,
+              "potassium_mg": 134.0,
+              "calcium_mg": 6.0,
               "iron_mg": 0.2
             }
           },
@@ -348285,30 +348362,30 @@
             }
           },
           {
-            "name": "Shredded Pulled Pork",
+            "name": "Pork Carnitas",
             "description": "",
-            "serving_size": "4 oz serving",
-            "calories": 267.0,
-            "ingredients": "Pork Shoulder Butt Boneless, Brown Sugar, Chili Powder (Ingredients:  Jalapeno Chili Powder), Garlic Powder, Kosher Salt, Black pepper (Black Pepper), Cayenne Pepper (Black Pepper), Colman's Dry Mustard (Mustard flour. 100% pure white & brown mustard seeds.).",
+            "serving_size": "2 oz serving",
+            "calories": 144.0,
+            "ingredients": "Pork Shoulder Butt Boneless, Garlic Granules, Ground Cumin Seed, Oregano Leaf, Chili Powder (Ingredients:  Jalapeno Chili Powder), Kosher Salt, Coriander - Ground, Black pepper (Black Pepper).",
             "allergens": [],
             "dietary_labels": [],
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 267.0,
-              "fat_g": 15.0,
-              "saturated_fat_g": 6.0,
+              "calories": 144.0,
+              "fat_g": 8.0,
+              "saturated_fat_g": 2.9,
               "trans_fat_g": 0.1,
-              "cholesterol_mg": 113.0,
-              "sodium_mg": 127.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "cholesterol_mg": 57.0,
+              "sodium_mg": 189.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
-              "protein_g": 30.0,
-              "potassium_mg": 369.0,
-              "calcium_mg": 30.0,
-              "iron_mg": 2.2
+              "protein_g": 16.0,
+              "potassium_mg": 231.0,
+              "calcium_mg": 33.5,
+              "iron_mg": 2.0
             }
           }
         ],
@@ -350725,8 +350802,8 @@
             "name": "Spicy Kimchi",
             "description": "",
             "serving_size": "1 oz",
-            "calories": 5.0,
-            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosodium Glutamate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum..",
+            "calories": 10.0,
+            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosdium Glutimate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum., Contains: Fish (Anchovy).",
             "allergens": [
               "Fish"
             ],
@@ -350734,20 +350811,20 @@
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 5.0,
-              "fat_g": 0.1,
+              "calories": 10.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 141.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "sodium_mg": 253.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 0.0,
+              "total_sugar_g": 1.0,
               "protein_g": 0.0,
-              "potassium_mg": 43.0,
-              "calcium_mg": 9.5,
-              "iron_mg": 0.7
+              "potassium_mg": 71.0,
+              "calcium_mg": 20.0,
+              "iron_mg": 0.0
             }
           }
         ],
@@ -351085,30 +351162,32 @@
             }
           },
           {
-            "name": "Sambal",
+            "name": "Sambal Ground Chili Paste",
             "description": "",
-            "serving_size": "2 fl oz",
-            "calories": 38.0,
-            "ingredients": "Fresno Red Peppers, Rice Wine Vinegar (Rice vinegar, water, high fructose corn syrup, salt, brown sugar.), Water, Roma Tomatoes, Ginger, Garlic, Green Onion, Kosher Salt.",
+            "serving_size": "1 Tbsp",
+            "calories": 0.0,
+            "ingredients": "Ingredients: Chili, Salt, Acetic Acid, Potassium Sorbate and Sodium metabisulfite as preservatives, Xanthan Gum.CONTAINS SULPHITE (SODIUM METABISULFITE).",
             "allergens": [],
-            "dietary_labels": [],
-            "is_vegan": false,
-            "is_vegetarian": false,
+            "dietary_labels": [
+              "Vegan"
+            ],
+            "is_vegan": true,
+            "is_vegetarian": true,
             "nutrition": {
-              "calories": 38.0,
-              "fat_g": 0.2,
+              "calories": 0.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 446.0,
-              "carbohydrates_g": 9.0,
-              "fiber_g": 1.0,
+              "sodium_mg": 315.0,
+              "carbohydrates_g": 0.0,
+              "fiber_g": 0.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 6.0,
-              "protein_g": 1.0,
-              "potassium_mg": 130.0,
-              "calcium_mg": 14.0,
-              "iron_mg": 0.3
+              "total_sugar_g": 0.0,
+              "protein_g": 0.0,
+              "potassium_mg": 63.0,
+              "calcium_mg": 4.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -351918,7 +351997,7 @@
               "saturated_fat_g": 12.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 61.0,
-              "sodium_mg": 365.0,
+              "sodium_mg": 364.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -355925,7 +356004,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
@@ -357663,7 +357742,7 @@
             "description": "",
             "serving_size": "4 oz",
             "calories": 199.0,
-            "ingredients": "Linguini Pasta (Semolina (wheat), Durum Wheat Flour, Vitamin B3 (niacin), Iron (ferrous Sulfate), Vitamin B1 (thiamine Mononitrate), Vitamin B2 (riboflavin), Folic Acid.  Contains: Wheat, May Contain: Eggs), Whole Milk (Milk, vitamin d3.), Whipping Cream (Heavy cream, carrageenan., Contains: Milk.), Water, Base Roux Dry GF (Chickpea Flour, Rice Flour, Quinoa Flour, Food Starch --Modified, Rice Starch.), Sundried Tomatoes, Parmesan Cheese (Pasteurized cow's milk, cheese culture, salt, enzymes.), Cheese Mozzarella Shredded (INGREDIENTS: Low moisture part skim mozzarella cheese (pasteurized part skim milk, cheese cultures, salt, enzymes)), Organic Baby Spinach, Rice Bran Oil (100% Rice Bran Oil), Extra Virgin Olive Oil, Garlic Whole Peeled Case, Parmesan Cheese ((pasteurized milk, salt, cheese cultures, enzymes), powdered cellulose (to prevent caking).), Lemon Juice (Lemon juice from concentrate (water, concentrated lemon juice), sodium benzoate, sodium metabisulfite and sodium sulfite (preservatives), lemon oil.), Kosher Salt, Black pepper (Black Pepper), Oregano Leaf, White Pepper, Garlic Granules, Onion Granules, Ground Nutmeg.",
+            "ingredients": "Linguini Pasta (Semolina (wheat), Durum Wheat Flour, Vitamin B3 (niacin), Iron (ferrous Sulfate), Vitamin B1 (thiamine Mononitrate), Vitamin B2 (riboflavin), Folic Acid.  Contains: Wheat), Whole Milk (Milk, vitamin d3.), Whipping Cream (Heavy cream, carrageenan., Contains: Milk.), Water, Base Roux Dry GF (Chickpea Flour, Rice Flour, Quinoa Flour, Food Starch --Modified, Rice Starch.), Sundried Tomatoes, Parmesan Cheese (Pasteurized cow's milk, cheese culture, salt, enzymes.), Cheese Mozzarella Shredded (INGREDIENTS: Low moisture part skim mozzarella cheese (pasteurized part skim milk, cheese cultures, salt, enzymes)), Organic Baby Spinach, Rice Bran Oil (100% Rice Bran Oil), Extra Virgin Olive Oil, Garlic Whole Peeled Case, Parmesan Cheese ((pasteurized milk, salt, cheese cultures, enzymes), powdered cellulose (to prevent caking).), Lemon Juice (Lemon juice from concentrate (water, concentrated lemon juice), sodium benzoate, sodium metabisulfite and sodium sulfite (preservatives), lemon oil.), Kosher Salt, Black pepper (Black Pepper), Oregano Leaf, White Pepper, Garlic Granules, Onion Granules, Ground Nutmeg.",
             "allergens": [
               "Milk",
               "Wheat"
@@ -357953,9 +358032,9 @@
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
-              "protein_g": 0.0,
-              "potassium_mg": 132.0,
-              "calcium_mg": 5.6,
+              "protein_g": 1.0,
+              "potassium_mg": 134.0,
+              "calcium_mg": 6.0,
               "iron_mg": 0.2
             }
           },
@@ -358884,30 +358963,30 @@
             }
           },
           {
-            "name": "Shredded Pulled Pork",
+            "name": "Pork Carnitas",
             "description": "",
-            "serving_size": "4 oz serving",
-            "calories": 267.0,
-            "ingredients": "Pork Shoulder Butt Boneless, Brown Sugar, Chili Powder (Ingredients:  Jalapeno Chili Powder), Garlic Powder, Kosher Salt, Black pepper (Black Pepper), Cayenne Pepper (Black Pepper), Colman's Dry Mustard (Mustard flour. 100% pure white & brown mustard seeds.).",
+            "serving_size": "2 oz serving",
+            "calories": 144.0,
+            "ingredients": "Pork Shoulder Butt Boneless, Garlic Granules, Ground Cumin Seed, Oregano Leaf, Chili Powder (Ingredients:  Jalapeno Chili Powder), Kosher Salt, Coriander - Ground, Black pepper (Black Pepper).",
             "allergens": [],
             "dietary_labels": [],
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 267.0,
-              "fat_g": 15.0,
-              "saturated_fat_g": 6.0,
+              "calories": 144.0,
+              "fat_g": 8.0,
+              "saturated_fat_g": 2.9,
               "trans_fat_g": 0.1,
-              "cholesterol_mg": 113.0,
-              "sodium_mg": 127.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "cholesterol_mg": 57.0,
+              "sodium_mg": 189.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
-              "protein_g": 30.0,
-              "potassium_mg": 369.0,
-              "calcium_mg": 30.0,
-              "iron_mg": 2.2
+              "protein_g": 16.0,
+              "potassium_mg": 231.0,
+              "calcium_mg": 33.5,
+              "iron_mg": 2.0
             }
           },
           {
@@ -360633,8 +360712,8 @@
             "name": "Spicy Kimchi",
             "description": "",
             "serving_size": "1 oz",
-            "calories": 5.0,
-            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosodium Glutamate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum..",
+            "calories": 10.0,
+            "ingredients": "Napa Cabbage, Radish, Water, Red Pepper, Garlic, Cane Sugar, Fish Sauce (Anchovies, Salt), Sea Salt, Monosdium Glutimate, Calcium Lactate, Ginger, Sorbitol, Onion, Xanthan Gum., Contains: Fish (Anchovy).",
             "allergens": [
               "Fish"
             ],
@@ -360642,20 +360721,20 @@
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 5.0,
-              "fat_g": 0.1,
+              "calories": 10.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 141.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
+              "sodium_mg": 253.0,
+              "carbohydrates_g": 2.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 0.0,
+              "total_sugar_g": 1.0,
               "protein_g": 0.0,
-              "potassium_mg": 43.0,
-              "calcium_mg": 9.5,
-              "iron_mg": 0.7
+              "potassium_mg": 71.0,
+              "calcium_mg": 20.0,
+              "iron_mg": 0.0
             }
           },
           {
@@ -361030,30 +361109,32 @@
             }
           },
           {
-            "name": "Sambal",
+            "name": "Sambal Ground Chili Paste",
             "description": "",
-            "serving_size": "2 fl oz",
-            "calories": 38.0,
-            "ingredients": "Fresno Red Peppers, Rice Wine Vinegar (Rice vinegar, water, high fructose corn syrup, salt, brown sugar.), Water, Roma Tomatoes, Ginger, Garlic, Green Onion, Kosher Salt.",
+            "serving_size": "1 Tbsp",
+            "calories": 0.0,
+            "ingredients": "Ingredients: Chili, Salt, Acetic Acid, Potassium Sorbate and Sodium metabisulfite as preservatives, Xanthan Gum.CONTAINS SULPHITE (SODIUM METABISULFITE).",
             "allergens": [],
-            "dietary_labels": [],
-            "is_vegan": false,
-            "is_vegetarian": false,
+            "dietary_labels": [
+              "Vegan"
+            ],
+            "is_vegan": true,
+            "is_vegetarian": true,
             "nutrition": {
-              "calories": 38.0,
-              "fat_g": 0.2,
+              "calories": 0.0,
+              "fat_g": 0.0,
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 446.0,
-              "carbohydrates_g": 9.0,
-              "fiber_g": 1.0,
+              "sodium_mg": 315.0,
+              "carbohydrates_g": 0.0,
+              "fiber_g": 0.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 6.0,
-              "protein_g": 1.0,
-              "potassium_mg": 130.0,
-              "calcium_mg": 14.0,
-              "iron_mg": 0.3
+              "total_sugar_g": 0.0,
+              "protein_g": 0.0,
+              "potassium_mg": 63.0,
+              "calcium_mg": 4.0,
+              "iron_mg": 0.0
             }
           }
         ],
@@ -361353,7 +361434,7 @@
               "total_sugar_g": 1.0,
               "protein_g": 7.0,
               "potassium_mg": 118070.0,
-              "calcium_mg": 11.7,
+              "calcium_mg": 12.0,
               "iron_mg": 1.3
             }
           },
@@ -361645,7 +361726,7 @@
               "saturated_fat_g": 12.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 61.0,
-              "sodium_mg": 365.0,
+              "sodium_mg": 364.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -365804,7 +365885,7 @@
               "total_sugar_g": 0.0,
               "protein_g": 10.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 284.0,
+              "calcium_mg": 283.0,
               "iron_mg": 0.0
             }
           },
