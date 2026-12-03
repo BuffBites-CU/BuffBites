@@ -156,7 +156,7 @@
               "saturated_fat_g": 3.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 18.0,
-              "sodium_mg": 162.0,
+              "sodium_mg": 161.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -1691,17 +1691,17 @@
             "nutrition": {
               "calories": 251.0,
               "fat_g": 12.0,
-              "saturated_fat_g": 5.0,
+              "saturated_fat_g": 4.9,
               "trans_fat_g": 0.1,
               "cholesterol_mg": 24.0,
-              "sodium_mg": 613.0,
+              "sodium_mg": 612.0,
               "carbohydrates_g": 23.0,
               "fiber_g": 2.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 3.0,
               "protein_g": 11.0,
               "potassium_mg": 36.0,
-              "calcium_mg": 222.0,
+              "calcium_mg": 221.0,
               "iron_mg": 0.6
             }
           },
@@ -3914,8 +3914,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -4213,13 +4213,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -4236,11 +4236,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -4248,7 +4248,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -4267,7 +4267,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -4389,14 +4389,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
@@ -8318,7 +8318,7 @@
               "saturated_fat_g": 3.8,
               "trans_fat_g": 0.1,
               "cholesterol_mg": 18.0,
-              "sodium_mg": 572.0,
+              "sodium_mg": 573.0,
               "carbohydrates_g": 22.0,
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
@@ -10774,8 +10774,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -11076,13 +11076,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -11126,11 +11126,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -11138,7 +11138,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -11157,7 +11157,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -11252,14 +11252,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
@@ -13580,7 +13580,7 @@
             "description": "",
             "serving_size": "1 bratwurst",
             "calories": 420.0,
-            "ingredients": "Bratwurst Link (INGREDIENTS: Pork, Salt, Spices), Hot Dog Bun (Unbleached Enriched Flour (wheat Flour, Malted Barley Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Water, Fully Refined Soybean Oil, Yeast, Granulated Sugar, Wheat Gluten, Salt, Dough Improver (malted Wheat Flour, Enzymes And 2% Or Less Of Ascorbic Acid), Calcium Propionate (to Retain Freshness), Enriched Wheat Flour (wheat Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin , Folic Acid), Contains Less Than 2% Of Enzymes, Contains: Wheat, May contain: Sesame seeds).",
+            "ingredients": "Bratwurst (Pork, Water, Salt, Garlic, Spices, Rosemary Extract.), Hot Dog Bun (Unbleached Enriched Flour (wheat Flour, Malted Barley Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Water, Fully Refined Soybean Oil, Yeast, Granulated Sugar, Wheat Gluten, Salt, Dough Improver (malted Wheat Flour, Enzymes And 2% Or Less Of Ascorbic Acid), Calcium Propionate (to Retain Freshness), Enriched Wheat Flour (wheat Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin , Folic Acid), Contains Less Than 2% Of Enzymes, Contains: Wheat, May contain: Sesame seeds).",
             "allergens": [
               "Wheat",
               "Sesame"
@@ -13595,14 +13595,14 @@
               "trans_fat_g": 0.0,
               "cholesterol_mg": 60.0,
               "sodium_mg": 890.0,
-              "carbohydrates_g": 22.0,
+              "carbohydrates_g": 21.0,
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 19.0,
               "potassium_mg": 38.0,
-              "calcium_mg": 111.0,
-              "iron_mg": 81.4
+              "calcium_mg": 71.0,
+              "iron_mg": 1.4
             }
           },
           {
@@ -13779,7 +13779,7 @@
               "saturated_fat_g": 3.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 18.0,
-              "sodium_mg": 162.0,
+              "sodium_mg": 161.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -15593,17 +15593,17 @@
             "nutrition": {
               "calories": 251.0,
               "fat_g": 12.0,
-              "saturated_fat_g": 5.0,
+              "saturated_fat_g": 4.9,
               "trans_fat_g": 0.1,
               "cholesterol_mg": 24.0,
-              "sodium_mg": 613.0,
+              "sodium_mg": 612.0,
               "carbohydrates_g": 23.0,
               "fiber_g": 2.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 3.0,
               "protein_g": 11.0,
               "potassium_mg": 36.0,
-              "calcium_mg": 222.0,
+              "calcium_mg": 221.0,
               "iron_mg": 0.6
             }
           },
@@ -17781,8 +17781,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -18052,13 +18052,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -18102,11 +18102,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -18114,7 +18114,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -18133,7 +18133,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -18228,14 +18228,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
@@ -24521,8 +24521,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -24792,13 +24792,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -24842,11 +24842,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -24854,7 +24854,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -24873,7 +24873,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -24968,14 +24968,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
@@ -29047,17 +29047,17 @@
             "nutrition": {
               "calories": 251.0,
               "fat_g": 12.0,
-              "saturated_fat_g": 5.0,
+              "saturated_fat_g": 4.9,
               "trans_fat_g": 0.1,
               "cholesterol_mg": 24.0,
-              "sodium_mg": 613.0,
+              "sodium_mg": 612.0,
               "carbohydrates_g": 23.0,
               "fiber_g": 2.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 3.0,
               "protein_g": 11.0,
               "potassium_mg": 36.0,
-              "calcium_mg": 222.0,
+              "calcium_mg": 221.0,
               "iron_mg": 0.6
             }
           },
@@ -31567,8 +31567,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -31838,13 +31838,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -31888,11 +31888,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -31900,7 +31900,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -31919,7 +31919,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -32014,14 +32014,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
@@ -34513,7 +34513,7 @@
               "saturated_fat_g": 3.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 18.0,
-              "sodium_mg": 162.0,
+              "sodium_mg": 161.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -35710,7 +35710,7 @@
               "saturated_fat_g": 3.8,
               "trans_fat_g": 0.1,
               "cholesterol_mg": 18.0,
-              "sodium_mg": 572.0,
+              "sodium_mg": 573.0,
               "carbohydrates_g": 22.0,
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
@@ -35772,17 +35772,17 @@
             "nutrition": {
               "calories": 251.0,
               "fat_g": 12.0,
-              "saturated_fat_g": 5.0,
+              "saturated_fat_g": 4.9,
               "trans_fat_g": 0.1,
               "cholesterol_mg": 24.0,
-              "sodium_mg": 613.0,
+              "sodium_mg": 612.0,
               "carbohydrates_g": 23.0,
               "fiber_g": 2.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 3.0,
               "protein_g": 11.0,
               "potassium_mg": 36.0,
-              "calcium_mg": 222.0,
+              "calcium_mg": 221.0,
               "iron_mg": 0.6
             }
           },
@@ -38090,8 +38090,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -38361,13 +38361,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -38411,11 +38411,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -38423,7 +38423,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -38442,7 +38442,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -38537,14 +38537,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
@@ -40943,7 +40943,7 @@
               "saturated_fat_g": 3.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 18.0,
-              "sodium_mg": 162.0,
+              "sodium_mg": 161.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -42664,17 +42664,17 @@
             "nutrition": {
               "calories": 251.0,
               "fat_g": 12.0,
-              "saturated_fat_g": 5.0,
+              "saturated_fat_g": 4.9,
               "trans_fat_g": 0.1,
               "cholesterol_mg": 24.0,
-              "sodium_mg": 613.0,
+              "sodium_mg": 612.0,
               "carbohydrates_g": 23.0,
               "fiber_g": 2.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 3.0,
               "protein_g": 11.0,
               "potassium_mg": 36.0,
-              "calcium_mg": 222.0,
+              "calcium_mg": 221.0,
               "iron_mg": 0.6
             }
           },
@@ -42698,7 +42698,7 @@
               "saturated_fat_g": 3.8,
               "trans_fat_g": 0.1,
               "cholesterol_mg": 18.0,
-              "sodium_mg": 572.0,
+              "sodium_mg": 573.0,
               "carbohydrates_g": 22.0,
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
@@ -44884,8 +44884,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -45088,13 +45088,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -45111,11 +45111,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -45123,7 +45123,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -45142,7 +45142,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -45237,14 +45237,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
@@ -49138,7 +49138,7 @@
               "saturated_fat_g": 3.8,
               "trans_fat_g": 0.1,
               "cholesterol_mg": 18.0,
-              "sodium_mg": 572.0,
+              "sodium_mg": 573.0,
               "carbohydrates_g": 22.0,
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
@@ -51720,8 +51720,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -51924,13 +51924,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -51947,11 +51947,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -51959,7 +51959,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -51978,7 +51978,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -52073,14 +52073,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
@@ -54402,7 +54402,7 @@
             "description": "",
             "serving_size": "1 bratwurst",
             "calories": 420.0,
-            "ingredients": "Bratwurst Link (INGREDIENTS: Pork, Salt, Spices), Hot Dog Bun (Unbleached Enriched Flour (wheat Flour, Malted Barley Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Water, Fully Refined Soybean Oil, Yeast, Granulated Sugar, Wheat Gluten, Salt, Dough Improver (malted Wheat Flour, Enzymes And 2% Or Less Of Ascorbic Acid), Calcium Propionate (to Retain Freshness), Enriched Wheat Flour (wheat Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin , Folic Acid), Contains Less Than 2% Of Enzymes, Contains: Wheat, May contain: Sesame seeds).",
+            "ingredients": "Bratwurst (Pork, Water, Salt, Garlic, Spices, Rosemary Extract.), Hot Dog Bun (Unbleached Enriched Flour (wheat Flour, Malted Barley Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Water, Fully Refined Soybean Oil, Yeast, Granulated Sugar, Wheat Gluten, Salt, Dough Improver (malted Wheat Flour, Enzymes And 2% Or Less Of Ascorbic Acid), Calcium Propionate (to Retain Freshness), Enriched Wheat Flour (wheat Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin , Folic Acid), Contains Less Than 2% Of Enzymes, Contains: Wheat, May contain: Sesame seeds).",
             "allergens": [
               "Wheat",
               "Sesame"
@@ -54417,14 +54417,14 @@
               "trans_fat_g": 0.0,
               "cholesterol_mg": 60.0,
               "sodium_mg": 890.0,
-              "carbohydrates_g": 22.0,
+              "carbohydrates_g": 21.0,
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 19.0,
               "potassium_mg": 38.0,
-              "calcium_mg": 111.0,
-              "iron_mg": 81.4
+              "calcium_mg": 71.0,
+              "iron_mg": 1.4
             }
           },
           {
@@ -54601,7 +54601,7 @@
               "saturated_fat_g": 3.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 18.0,
-              "sodium_mg": 162.0,
+              "sodium_mg": 161.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -56357,17 +56357,17 @@
             "nutrition": {
               "calories": 251.0,
               "fat_g": 12.0,
-              "saturated_fat_g": 5.0,
+              "saturated_fat_g": 4.9,
               "trans_fat_g": 0.1,
               "cholesterol_mg": 24.0,
-              "sodium_mg": 613.0,
+              "sodium_mg": 612.0,
               "carbohydrates_g": 23.0,
               "fiber_g": 2.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 3.0,
               "protein_g": 11.0,
               "potassium_mg": 36.0,
-              "calcium_mg": 222.0,
+              "calcium_mg": 221.0,
               "iron_mg": 0.6
             }
           },
@@ -58579,8 +58579,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -58783,13 +58783,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -58806,11 +58806,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -58818,7 +58818,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -58837,7 +58837,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -58932,14 +58932,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
@@ -61927,6 +61927,38 @@
               "potassium_mg": 0.0,
               "calcium_mg": 100.0,
               "iron_mg": 1.1
+            }
+          },
+          {
+            "name": "Huevo Rancheros",
+            "description": "",
+            "serving_size": "1 serving",
+            "calories": 386.0,
+            "ingredients": "White Flour Tortilla (Ingredients, ENRICHED UNBLEACHED FLOUR (WHEAT FLOUR, NIACIN, REDUCED IRON, THIAMINE MONONITRATE, RIBOFLAVIN AND FOLIC ACID), WATER, VEGETABLE SHORTENING (CONTAINS ONE OR MORE OF THE FOLLOWING: PALM AND/OR CORN OIL), CONTAINS 2% OR LESS OF THE FOLLOWING: SALT, ALUMINUM-FREE LEAVENING (SODIUM ACID PYROPHOSPHATE, SODIUM BICARBONATE, CORNSTARCH, MONOCALCIUM PHOSPHATE), WHEAT PROTEIN, PRESERVATIVES (CALCIUM PROPIONATE, SORBIC ACID), DOUGH CONDITIONER (FUMARIC ACID, XANTHAN GUM, MONO- AND DIGLYCERIDES, SODIUM METABISULPHITE). ALLERGENS: WHEAT), Whole Eggs (Cage Free), Pinto Beans, Water, Roma Tomatoes, Red Bermuda Onions, Pepper Jalapeno Case, Yellow Onion, Cilantro 30 CT, Garlic Whole Peeled Case, Green Chilis, Fresh Limes, Chipotle Peppers in Adobo Sauce, Lime Juice (Lime Juice From Concentrate (water, Concentrated Lime Juice), And Less Than 2% Of Lime Oil, Sodium Benzoate (preservative), Sodium Metabisulfite (preservative).), Kosher Salt, Oregano Leaf, Whole Cumin Seed, Black pepper (Black Pepper), Coriander - Whole, Garlic Granules, Onion Granules, Thyme Leaf.",
+            "allergens": [
+              "Egg",
+              "Wheat"
+            ],
+            "dietary_labels": [
+              "Vegetarian"
+            ],
+            "is_vegan": false,
+            "is_vegetarian": true,
+            "nutrition": {
+              "calories": 386.0,
+              "fat_g": 12.0,
+              "saturated_fat_g": 5.0,
+              "trans_fat_g": 0.0,
+              "cholesterol_mg": 211.0,
+              "sodium_mg": 742.0,
+              "carbohydrates_g": 54.0,
+              "fiber_g": 7.0,
+              "added_sugar_g": 0.0,
+              "total_sugar_g": 3.0,
+              "protein_g": 19.0,
+              "potassium_mg": 506.0,
+              "calcium_mg": 162.0,
+              "iron_mg": 4.6
             }
           },
           {
@@ -65444,8 +65476,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -65621,13 +65653,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -65644,11 +65676,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -65656,7 +65688,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -65675,7 +65707,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -65797,14 +65829,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
@@ -70067,17 +70099,17 @@
             "nutrition": {
               "calories": 251.0,
               "fat_g": 12.0,
-              "saturated_fat_g": 5.0,
+              "saturated_fat_g": 4.9,
               "trans_fat_g": 0.1,
               "cholesterol_mg": 24.0,
-              "sodium_mg": 613.0,
+              "sodium_mg": 612.0,
               "carbohydrates_g": 23.0,
               "fiber_g": 2.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 3.0,
               "protein_g": 11.0,
               "potassium_mg": 36.0,
-              "calcium_mg": 222.0,
+              "calcium_mg": 221.0,
               "iron_mg": 0.6
             }
           },
@@ -72559,8 +72591,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -72763,13 +72795,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -72786,11 +72818,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -72798,7 +72830,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -72817,7 +72849,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -72912,14 +72944,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
@@ -75378,7 +75410,7 @@
               "saturated_fat_g": 3.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 18.0,
-              "sodium_mg": 162.0,
+              "sodium_mg": 161.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -76516,7 +76548,7 @@
               "saturated_fat_g": 3.8,
               "trans_fat_g": 0.1,
               "cholesterol_mg": 18.0,
-              "sodium_mg": 572.0,
+              "sodium_mg": 573.0,
               "carbohydrates_g": 22.0,
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
@@ -76578,17 +76610,17 @@
             "nutrition": {
               "calories": 251.0,
               "fat_g": 12.0,
-              "saturated_fat_g": 5.0,
+              "saturated_fat_g": 4.9,
               "trans_fat_g": 0.1,
               "cholesterol_mg": 24.0,
-              "sodium_mg": 613.0,
+              "sodium_mg": 612.0,
               "carbohydrates_g": 23.0,
               "fiber_g": 2.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 3.0,
               "protein_g": 11.0,
               "potassium_mg": 36.0,
-              "calcium_mg": 222.0,
+              "calcium_mg": 221.0,
               "iron_mg": 0.6
             }
           },
@@ -78709,8 +78741,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -79045,13 +79077,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -79068,11 +79100,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -79080,7 +79112,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -79099,7 +79131,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -79221,14 +79253,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
@@ -85404,8 +85436,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -85608,13 +85640,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -85631,11 +85663,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -85643,7 +85675,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -85662,7 +85694,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -85757,14 +85789,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
@@ -88228,7 +88260,7 @@
               "saturated_fat_g": 3.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 18.0,
-              "sodium_mg": 162.0,
+              "sodium_mg": 161.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -89885,17 +89917,17 @@
             "nutrition": {
               "calories": 251.0,
               "fat_g": 12.0,
-              "saturated_fat_g": 5.0,
+              "saturated_fat_g": 4.9,
               "trans_fat_g": 0.1,
               "cholesterol_mg": 24.0,
-              "sodium_mg": 613.0,
+              "sodium_mg": 612.0,
               "carbohydrates_g": 23.0,
               "fiber_g": 2.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 3.0,
               "protein_g": 11.0,
               "potassium_mg": 36.0,
-              "calcium_mg": 222.0,
+              "calcium_mg": 221.0,
               "iron_mg": 0.6
             }
           },
@@ -92108,8 +92140,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -92407,13 +92439,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -92430,11 +92462,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -92442,7 +92474,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -92461,7 +92493,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -92583,14 +92615,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
@@ -96632,7 +96664,7 @@
               "saturated_fat_g": 3.8,
               "trans_fat_g": 0.1,
               "cholesterol_mg": 18.0,
-              "sodium_mg": 572.0,
+              "sodium_mg": 573.0,
               "carbohydrates_g": 22.0,
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
@@ -99088,8 +99120,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -99390,13 +99422,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -99440,11 +99472,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -99452,7 +99484,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -99471,7 +99503,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -99566,14 +99598,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
@@ -101894,7 +101926,7 @@
             "description": "",
             "serving_size": "1 bratwurst",
             "calories": 420.0,
-            "ingredients": "Bratwurst Link (INGREDIENTS: Pork, Salt, Spices), Hot Dog Bun (Unbleached Enriched Flour (wheat Flour, Malted Barley Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Water, Fully Refined Soybean Oil, Yeast, Granulated Sugar, Wheat Gluten, Salt, Dough Improver (malted Wheat Flour, Enzymes And 2% Or Less Of Ascorbic Acid), Calcium Propionate (to Retain Freshness), Enriched Wheat Flour (wheat Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin , Folic Acid), Contains Less Than 2% Of Enzymes, Contains: Wheat, May contain: Sesame seeds).",
+            "ingredients": "Bratwurst (Pork, Water, Salt, Garlic, Spices, Rosemary Extract.), Hot Dog Bun (Unbleached Enriched Flour (wheat Flour, Malted Barley Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Water, Fully Refined Soybean Oil, Yeast, Granulated Sugar, Wheat Gluten, Salt, Dough Improver (malted Wheat Flour, Enzymes And 2% Or Less Of Ascorbic Acid), Calcium Propionate (to Retain Freshness), Enriched Wheat Flour (wheat Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin , Folic Acid), Contains Less Than 2% Of Enzymes, Contains: Wheat, May contain: Sesame seeds).",
             "allergens": [
               "Wheat",
               "Sesame"
@@ -101909,14 +101941,14 @@
               "trans_fat_g": 0.0,
               "cholesterol_mg": 60.0,
               "sodium_mg": 890.0,
-              "carbohydrates_g": 22.0,
+              "carbohydrates_g": 21.0,
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 19.0,
               "potassium_mg": 38.0,
-              "calcium_mg": 111.0,
-              "iron_mg": 81.4
+              "calcium_mg": 71.0,
+              "iron_mg": 1.4
             }
           },
           {
@@ -102093,7 +102125,7 @@
               "saturated_fat_g": 3.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 18.0,
-              "sodium_mg": 162.0,
+              "sodium_mg": 161.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -103907,17 +103939,17 @@
             "nutrition": {
               "calories": 251.0,
               "fat_g": 12.0,
-              "saturated_fat_g": 5.0,
+              "saturated_fat_g": 4.9,
               "trans_fat_g": 0.1,
               "cholesterol_mg": 24.0,
-              "sodium_mg": 613.0,
+              "sodium_mg": 612.0,
               "carbohydrates_g": 23.0,
               "fiber_g": 2.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 3.0,
               "protein_g": 11.0,
               "potassium_mg": 36.0,
-              "calcium_mg": 222.0,
+              "calcium_mg": 221.0,
               "iron_mg": 0.6
             }
           },
@@ -106095,8 +106127,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -106366,13 +106398,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -106416,11 +106448,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -106428,7 +106460,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -106447,7 +106479,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -106542,14 +106574,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
@@ -112835,8 +112867,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -113106,13 +113138,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -113156,11 +113188,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -113168,7 +113200,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -113187,7 +113219,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -113282,14 +113314,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
@@ -117328,17 +117360,17 @@
             "nutrition": {
               "calories": 251.0,
               "fat_g": 12.0,
-              "saturated_fat_g": 5.0,
+              "saturated_fat_g": 4.9,
               "trans_fat_g": 0.1,
               "cholesterol_mg": 24.0,
-              "sodium_mg": 613.0,
+              "sodium_mg": 612.0,
               "carbohydrates_g": 23.0,
               "fiber_g": 2.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 3.0,
               "protein_g": 11.0,
               "potassium_mg": 36.0,
-              "calcium_mg": 222.0,
+              "calcium_mg": 221.0,
               "iron_mg": 0.6
             }
           },
@@ -119848,8 +119880,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -120119,13 +120151,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -120169,11 +120201,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -120181,7 +120213,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -120200,7 +120232,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -120295,14 +120327,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
@@ -122974,7 +123006,7 @@
               "saturated_fat_g": 3.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 18.0,
-              "sodium_mg": 162.0,
+              "sodium_mg": 161.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -124171,7 +124203,7 @@
               "saturated_fat_g": 3.8,
               "trans_fat_g": 0.1,
               "cholesterol_mg": 18.0,
-              "sodium_mg": 572.0,
+              "sodium_mg": 573.0,
               "carbohydrates_g": 22.0,
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
@@ -124233,17 +124265,17 @@
             "nutrition": {
               "calories": 251.0,
               "fat_g": 12.0,
-              "saturated_fat_g": 5.0,
+              "saturated_fat_g": 4.9,
               "trans_fat_g": 0.1,
               "cholesterol_mg": 24.0,
-              "sodium_mg": 613.0,
+              "sodium_mg": 612.0,
               "carbohydrates_g": 23.0,
               "fiber_g": 2.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 3.0,
               "protein_g": 11.0,
               "potassium_mg": 36.0,
-              "calcium_mg": 222.0,
+              "calcium_mg": 221.0,
               "iron_mg": 0.6
             }
           },
@@ -126551,8 +126583,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -126822,13 +126854,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -126872,11 +126904,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -126884,7 +126916,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -126903,7 +126935,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -126998,14 +127030,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
@@ -133056,8 +133088,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -133233,13 +133265,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -133283,11 +133315,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -133295,7 +133327,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -133314,7 +133346,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -133409,14 +133441,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
@@ -135936,7 +135968,7 @@
               "saturated_fat_g": 3.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 18.0,
-              "sodium_mg": 162.0,
+              "sodium_mg": 161.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -137408,17 +137440,17 @@
             "nutrition": {
               "calories": 251.0,
               "fat_g": 12.0,
-              "saturated_fat_g": 5.0,
+              "saturated_fat_g": 4.9,
               "trans_fat_g": 0.1,
               "cholesterol_mg": 24.0,
-              "sodium_mg": 613.0,
+              "sodium_mg": 612.0,
               "carbohydrates_g": 23.0,
               "fiber_g": 2.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 3.0,
               "protein_g": 11.0,
               "potassium_mg": 36.0,
-              "calcium_mg": 222.0,
+              "calcium_mg": 221.0,
               "iron_mg": 0.6
             }
           },
@@ -137442,7 +137474,7 @@
               "saturated_fat_g": 3.8,
               "trans_fat_g": 0.1,
               "cholesterol_mg": 18.0,
-              "sodium_mg": 572.0,
+              "sodium_mg": 573.0,
               "carbohydrates_g": 22.0,
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
@@ -139726,8 +139758,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -139932,13 +139964,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -139982,11 +140014,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -139994,7 +140026,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -140013,7 +140045,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -140108,14 +140140,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
@@ -144352,7 +144384,7 @@
               "saturated_fat_g": 3.8,
               "trans_fat_g": 0.1,
               "cholesterol_mg": 18.0,
-              "sodium_mg": 572.0,
+              "sodium_mg": 573.0,
               "carbohydrates_g": 22.0,
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
@@ -146778,8 +146810,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -147083,13 +147115,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -147106,11 +147138,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -147118,7 +147150,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -147137,7 +147169,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -147259,14 +147291,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
@@ -149580,7 +149612,7 @@
             "description": "",
             "serving_size": "1 bratwurst",
             "calories": 420.0,
-            "ingredients": "Bratwurst Link (INGREDIENTS: Pork, Salt, Spices), Hot Dog Bun (Unbleached Enriched Flour (wheat Flour, Malted Barley Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Water, Fully Refined Soybean Oil, Yeast, Granulated Sugar, Wheat Gluten, Salt, Dough Improver (malted Wheat Flour, Enzymes And 2% Or Less Of Ascorbic Acid), Calcium Propionate (to Retain Freshness), Enriched Wheat Flour (wheat Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin , Folic Acid), Contains Less Than 2% Of Enzymes, Contains: Wheat, May contain: Sesame seeds).",
+            "ingredients": "Bratwurst (Pork, Water, Salt, Garlic, Spices, Rosemary Extract.), Hot Dog Bun (Unbleached Enriched Flour (wheat Flour, Malted Barley Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Water, Fully Refined Soybean Oil, Yeast, Granulated Sugar, Wheat Gluten, Salt, Dough Improver (malted Wheat Flour, Enzymes And 2% Or Less Of Ascorbic Acid), Calcium Propionate (to Retain Freshness), Enriched Wheat Flour (wheat Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin , Folic Acid), Contains Less Than 2% Of Enzymes, Contains: Wheat, May contain: Sesame seeds).",
             "allergens": [
               "Wheat",
               "Sesame"
@@ -149595,14 +149627,14 @@
               "trans_fat_g": 0.0,
               "cholesterol_mg": 60.0,
               "sodium_mg": 890.0,
-              "carbohydrates_g": 22.0,
+              "carbohydrates_g": 21.0,
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 19.0,
               "potassium_mg": 38.0,
-              "calcium_mg": 111.0,
-              "iron_mg": 81.4
+              "calcium_mg": 71.0,
+              "iron_mg": 1.4
             }
           },
           {
@@ -149779,7 +149811,7 @@
               "saturated_fat_g": 3.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 18.0,
-              "sodium_mg": 162.0,
+              "sodium_mg": 161.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -151565,17 +151597,17 @@
             "nutrition": {
               "calories": 251.0,
               "fat_g": 12.0,
-              "saturated_fat_g": 5.0,
+              "saturated_fat_g": 4.9,
               "trans_fat_g": 0.1,
               "cholesterol_mg": 24.0,
-              "sodium_mg": 613.0,
+              "sodium_mg": 612.0,
               "carbohydrates_g": 23.0,
               "fiber_g": 2.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 3.0,
               "protein_g": 11.0,
               "potassium_mg": 36.0,
-              "calcium_mg": 222.0,
+              "calcium_mg": 221.0,
               "iron_mg": 0.6
             }
           },
@@ -153662,8 +153694,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -154029,13 +154061,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -154052,11 +154084,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -154064,7 +154096,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -154083,7 +154115,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -154205,14 +154237,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
@@ -160603,8 +160635,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -160781,13 +160813,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -160804,11 +160836,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -160816,7 +160848,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -160835,7 +160867,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -160957,14 +160989,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
@@ -165156,17 +165188,17 @@
             "nutrition": {
               "calories": 251.0,
               "fat_g": 12.0,
-              "saturated_fat_g": 5.0,
+              "saturated_fat_g": 4.9,
               "trans_fat_g": 0.1,
               "cholesterol_mg": 24.0,
-              "sodium_mg": 613.0,
+              "sodium_mg": 612.0,
               "carbohydrates_g": 23.0,
               "fiber_g": 2.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 3.0,
               "protein_g": 11.0,
               "potassium_mg": 36.0,
-              "calcium_mg": 222.0,
+              "calcium_mg": 221.0,
               "iron_mg": 0.6
             }
           },
@@ -167710,8 +167742,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -167887,13 +167919,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -167910,11 +167942,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -167922,7 +167954,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -167941,7 +167973,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -168063,14 +168095,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
@@ -170556,7 +170588,7 @@
               "saturated_fat_g": 3.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 18.0,
-              "sodium_mg": 162.0,
+              "sodium_mg": 161.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -171658,7 +171690,7 @@
               "saturated_fat_g": 3.8,
               "trans_fat_g": 0.1,
               "cholesterol_mg": 18.0,
-              "sodium_mg": 572.0,
+              "sodium_mg": 573.0,
               "carbohydrates_g": 22.0,
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
@@ -171720,17 +171752,17 @@
             "nutrition": {
               "calories": 251.0,
               "fat_g": 12.0,
-              "saturated_fat_g": 5.0,
+              "saturated_fat_g": 4.9,
               "trans_fat_g": 0.1,
               "cholesterol_mg": 24.0,
-              "sodium_mg": 613.0,
+              "sodium_mg": 612.0,
               "carbohydrates_g": 23.0,
               "fiber_g": 2.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 3.0,
               "protein_g": 11.0,
               "potassium_mg": 36.0,
-              "calcium_mg": 222.0,
+              "calcium_mg": 221.0,
               "iron_mg": 0.6
             }
           },
@@ -174038,8 +174070,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -174273,13 +174305,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -174296,11 +174328,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -174308,7 +174340,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -174327,7 +174359,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -174422,14 +174454,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
@@ -177561,7 +177593,7 @@
             "description": "",
             "serving_size": "1 bratwurst",
             "calories": 420.0,
-            "ingredients": "Bratwurst Link (INGREDIENTS: Pork, Salt, Spices), Hot Dog Bun (Unbleached Enriched Flour (wheat Flour, Malted Barley Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Water, Fully Refined Soybean Oil, Yeast, Granulated Sugar, Wheat Gluten, Salt, Dough Improver (malted Wheat Flour, Enzymes And 2% Or Less Of Ascorbic Acid), Calcium Propionate (to Retain Freshness), Enriched Wheat Flour (wheat Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin , Folic Acid), Contains Less Than 2% Of Enzymes, Contains: Wheat, May contain: Sesame seeds).",
+            "ingredients": "Bratwurst (Pork, Water, Salt, Garlic, Spices, Rosemary Extract.), Hot Dog Bun (Unbleached Enriched Flour (wheat Flour, Malted Barley Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Water, Fully Refined Soybean Oil, Yeast, Granulated Sugar, Wheat Gluten, Salt, Dough Improver (malted Wheat Flour, Enzymes And 2% Or Less Of Ascorbic Acid), Calcium Propionate (to Retain Freshness), Enriched Wheat Flour (wheat Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin , Folic Acid), Contains Less Than 2% Of Enzymes, Contains: Wheat, May contain: Sesame seeds).",
             "allergens": [
               "Wheat",
               "Sesame"
@@ -177576,14 +177608,14 @@
               "trans_fat_g": 0.0,
               "cholesterol_mg": 60.0,
               "sodium_mg": 890.0,
-              "carbohydrates_g": 22.0,
+              "carbohydrates_g": 21.0,
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 19.0,
               "potassium_mg": 38.0,
-              "calcium_mg": 111.0,
-              "iron_mg": 81.4
+              "calcium_mg": 71.0,
+              "iron_mg": 1.4
             }
           }
         ],
@@ -180677,8 +180709,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -180881,13 +180913,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -180904,11 +180936,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -180916,7 +180948,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -180935,7 +180967,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -181030,14 +181062,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
@@ -183472,7 +183504,7 @@
               "saturated_fat_g": 3.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 18.0,
-              "sodium_mg": 162.0,
+              "sodium_mg": 161.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -185193,17 +185225,17 @@
             "nutrition": {
               "calories": 251.0,
               "fat_g": 12.0,
-              "saturated_fat_g": 5.0,
+              "saturated_fat_g": 4.9,
               "trans_fat_g": 0.1,
               "cholesterol_mg": 24.0,
-              "sodium_mg": 613.0,
+              "sodium_mg": 612.0,
               "carbohydrates_g": 23.0,
               "fiber_g": 2.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 3.0,
               "protein_g": 11.0,
               "potassium_mg": 36.0,
-              "calcium_mg": 222.0,
+              "calcium_mg": 221.0,
               "iron_mg": 0.6
             }
           },
@@ -185227,7 +185259,7 @@
               "saturated_fat_g": 3.8,
               "trans_fat_g": 0.1,
               "cholesterol_mg": 18.0,
-              "sodium_mg": 572.0,
+              "sodium_mg": 573.0,
               "carbohydrates_g": 22.0,
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
@@ -187413,8 +187445,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -187617,13 +187649,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -187640,11 +187672,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -187652,7 +187684,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -187671,7 +187703,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -187766,14 +187798,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
@@ -191667,7 +191699,7 @@
               "saturated_fat_g": 3.8,
               "trans_fat_g": 0.1,
               "cholesterol_mg": 18.0,
-              "sodium_mg": 572.0,
+              "sodium_mg": 573.0,
               "carbohydrates_g": 22.0,
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
@@ -194249,8 +194281,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -194453,13 +194485,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -194476,11 +194508,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -194488,7 +194520,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -194507,7 +194539,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -194602,14 +194634,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
@@ -196931,7 +196963,7 @@
             "description": "",
             "serving_size": "1 bratwurst",
             "calories": 420.0,
-            "ingredients": "Bratwurst Link (INGREDIENTS: Pork, Salt, Spices), Hot Dog Bun (Unbleached Enriched Flour (wheat Flour, Malted Barley Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Water, Fully Refined Soybean Oil, Yeast, Granulated Sugar, Wheat Gluten, Salt, Dough Improver (malted Wheat Flour, Enzymes And 2% Or Less Of Ascorbic Acid), Calcium Propionate (to Retain Freshness), Enriched Wheat Flour (wheat Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin , Folic Acid), Contains Less Than 2% Of Enzymes, Contains: Wheat, May contain: Sesame seeds).",
+            "ingredients": "Bratwurst (Pork, Water, Salt, Garlic, Spices, Rosemary Extract.), Hot Dog Bun (Unbleached Enriched Flour (wheat Flour, Malted Barley Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Water, Fully Refined Soybean Oil, Yeast, Granulated Sugar, Wheat Gluten, Salt, Dough Improver (malted Wheat Flour, Enzymes And 2% Or Less Of Ascorbic Acid), Calcium Propionate (to Retain Freshness), Enriched Wheat Flour (wheat Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin , Folic Acid), Contains Less Than 2% Of Enzymes, Contains: Wheat, May contain: Sesame seeds).",
             "allergens": [
               "Wheat",
               "Sesame"
@@ -196946,14 +196978,14 @@
               "trans_fat_g": 0.0,
               "cholesterol_mg": 60.0,
               "sodium_mg": 890.0,
-              "carbohydrates_g": 22.0,
+              "carbohydrates_g": 21.0,
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 19.0,
               "potassium_mg": 38.0,
-              "calcium_mg": 111.0,
-              "iron_mg": 81.4
+              "calcium_mg": 71.0,
+              "iron_mg": 1.4
             }
           },
           {
@@ -197130,7 +197162,7 @@
               "saturated_fat_g": 3.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 18.0,
-              "sodium_mg": 162.0,
+              "sodium_mg": 161.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -198886,17 +198918,17 @@
             "nutrition": {
               "calories": 251.0,
               "fat_g": 12.0,
-              "saturated_fat_g": 5.0,
+              "saturated_fat_g": 4.9,
               "trans_fat_g": 0.1,
               "cholesterol_mg": 24.0,
-              "sodium_mg": 613.0,
+              "sodium_mg": 612.0,
               "carbohydrates_g": 23.0,
               "fiber_g": 2.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 3.0,
               "protein_g": 11.0,
               "potassium_mg": 36.0,
-              "calcium_mg": 222.0,
+              "calcium_mg": 221.0,
               "iron_mg": 0.6
             }
           },
@@ -201108,8 +201140,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -201312,13 +201344,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -201335,11 +201367,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -201347,7 +201379,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -201366,7 +201398,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -201461,14 +201493,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
@@ -204456,6 +204488,38 @@
               "potassium_mg": 0.0,
               "calcium_mg": 100.0,
               "iron_mg": 1.1
+            }
+          },
+          {
+            "name": "Huevo Rancheros",
+            "description": "",
+            "serving_size": "1 serving",
+            "calories": 386.0,
+            "ingredients": "White Flour Tortilla (Ingredients, ENRICHED UNBLEACHED FLOUR (WHEAT FLOUR, NIACIN, REDUCED IRON, THIAMINE MONONITRATE, RIBOFLAVIN AND FOLIC ACID), WATER, VEGETABLE SHORTENING (CONTAINS ONE OR MORE OF THE FOLLOWING: PALM AND/OR CORN OIL), CONTAINS 2% OR LESS OF THE FOLLOWING: SALT, ALUMINUM-FREE LEAVENING (SODIUM ACID PYROPHOSPHATE, SODIUM BICARBONATE, CORNSTARCH, MONOCALCIUM PHOSPHATE), WHEAT PROTEIN, PRESERVATIVES (CALCIUM PROPIONATE, SORBIC ACID), DOUGH CONDITIONER (FUMARIC ACID, XANTHAN GUM, MONO- AND DIGLYCERIDES, SODIUM METABISULPHITE). ALLERGENS: WHEAT), Whole Eggs (Cage Free), Pinto Beans, Water, Roma Tomatoes, Red Bermuda Onions, Pepper Jalapeno Case, Yellow Onion, Cilantro 30 CT, Garlic Whole Peeled Case, Green Chilis, Fresh Limes, Chipotle Peppers in Adobo Sauce, Lime Juice (Lime Juice From Concentrate (water, Concentrated Lime Juice), And Less Than 2% Of Lime Oil, Sodium Benzoate (preservative), Sodium Metabisulfite (preservative).), Kosher Salt, Oregano Leaf, Whole Cumin Seed, Black pepper (Black Pepper), Coriander - Whole, Garlic Granules, Onion Granules, Thyme Leaf.",
+            "allergens": [
+              "Egg",
+              "Wheat"
+            ],
+            "dietary_labels": [
+              "Vegetarian"
+            ],
+            "is_vegan": false,
+            "is_vegetarian": true,
+            "nutrition": {
+              "calories": 386.0,
+              "fat_g": 12.0,
+              "saturated_fat_g": 5.0,
+              "trans_fat_g": 0.0,
+              "cholesterol_mg": 211.0,
+              "sodium_mg": 742.0,
+              "carbohydrates_g": 54.0,
+              "fiber_g": 7.0,
+              "added_sugar_g": 0.0,
+              "total_sugar_g": 3.0,
+              "protein_g": 19.0,
+              "potassium_mg": 506.0,
+              "calcium_mg": 162.0,
+              "iron_mg": 4.6
             }
           },
           {
@@ -207973,8 +208037,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -208150,13 +208214,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -208173,11 +208237,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -208185,7 +208249,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -208204,7 +208268,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -208326,14 +208390,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
@@ -212596,17 +212660,17 @@
             "nutrition": {
               "calories": 251.0,
               "fat_g": 12.0,
-              "saturated_fat_g": 5.0,
+              "saturated_fat_g": 4.9,
               "trans_fat_g": 0.1,
               "cholesterol_mg": 24.0,
-              "sodium_mg": 613.0,
+              "sodium_mg": 612.0,
               "carbohydrates_g": 23.0,
               "fiber_g": 2.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 3.0,
               "protein_g": 11.0,
               "potassium_mg": 36.0,
-              "calcium_mg": 222.0,
+              "calcium_mg": 221.0,
               "iron_mg": 0.6
             }
           },
@@ -215088,8 +215152,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -215292,13 +215356,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -215315,11 +215379,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -215327,7 +215391,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -215346,7 +215410,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -215441,14 +215505,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
@@ -217907,7 +217971,7 @@
               "saturated_fat_g": 3.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 18.0,
-              "sodium_mg": 162.0,
+              "sodium_mg": 161.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -219045,7 +219109,7 @@
               "saturated_fat_g": 3.8,
               "trans_fat_g": 0.1,
               "cholesterol_mg": 18.0,
-              "sodium_mg": 572.0,
+              "sodium_mg": 573.0,
               "carbohydrates_g": 22.0,
               "fiber_g": 1.0,
               "added_sugar_g": 0.0,
@@ -219107,17 +219171,17 @@
             "nutrition": {
               "calories": 251.0,
               "fat_g": 12.0,
-              "saturated_fat_g": 5.0,
+              "saturated_fat_g": 4.9,
               "trans_fat_g": 0.1,
               "cholesterol_mg": 24.0,
-              "sodium_mg": 613.0,
+              "sodium_mg": 612.0,
               "carbohydrates_g": 23.0,
               "fiber_g": 2.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 3.0,
               "protein_g": 11.0,
               "potassium_mg": 36.0,
-              "calcium_mg": 222.0,
+              "calcium_mg": 221.0,
               "iron_mg": 0.6
             }
           },
@@ -221238,8 +221302,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -221574,13 +221638,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -221597,11 +221661,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -221609,7 +221673,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -221628,7 +221692,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -221750,14 +221814,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
@@ -227933,8 +227997,8 @@
               "added_sugar_g": 0.0,
               "total_sugar_g": 1.0,
               "protein_g": 9.0,
-              "potassium_mg": 99.0,
-              "calcium_mg": 18.0,
+              "potassium_mg": 98.0,
+              "calcium_mg": 18.1,
               "iron_mg": 3.8
             }
           },
@@ -228137,13 +228201,13 @@
               "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 15.0,
-              "sodium_mg": 189.0,
+              "sodium_mg": 191.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 5.0,
-              "potassium_mg": 111.0,
+              "potassium_mg": 113.0,
               "calcium_mg": 2.6,
               "iron_mg": 0.4
             }
@@ -228160,11 +228224,11 @@
             "is_vegetarian": false,
             "nutrition": {
               "calories": 43.0,
-              "fat_g": 3.7,
+              "fat_g": 3.6,
               "saturated_fat_g": 1.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 11.0,
-              "sodium_mg": 192.0,
+              "sodium_mg": 190.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -228172,7 +228236,7 @@
               "protein_g": 2.0,
               "potassium_mg": 0.0,
               "calcium_mg": 0.0,
-              "iron_mg": 0.1
+              "iron_mg": 0.2
             }
           },
           {
@@ -228191,7 +228255,7 @@
               "saturated_fat_g": 0.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 19.0,
-              "sodium_mg": 256.0,
+              "sodium_mg": 253.0,
               "carbohydrates_g": 0.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
@@ -228286,14 +228350,14 @@
               "saturated_fat_g": 5.0,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 25.0,
-              "sodium_mg": 61.0,
+              "sodium_mg": 60.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
               "protein_g": 8.0,
               "potassium_mg": 0.0,
-              "calcium_mg": 253.0,
+              "calcium_mg": 252.0,
               "iron_mg": 0.0
             }
           }
