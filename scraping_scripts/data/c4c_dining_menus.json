@@ -88541,31 +88541,29 @@
             "name": "Smoky Mushroom, Beet & Lentil Greens",
             "description": "",
             "serving_size": "6 oz",
-            "calories": 228.0,
-            "ingredients": "Crimini Mushrooms, Red Lentils, Mushroom Mix Case, Beets, Arugula, Smart Balance® Buttery Spread (Oil blend (canola, palm, olive, and soybean oils), water, less than 2% of: salt, pea protein, natgural and artificial flavors, sunflower lecithin, lactic acid, vitamin A palmitate, beta carotene (color), vitamin D, monoglycerides of vegetable fatty acids (emulsifier), potassium sorbate, calcium disodium EDTA (to preserve freshness).), Extra Virgin Olive Oil, Garlic Whole Peeled Case, Lemon Juice (Lemon juice from concentrate (water, concentrated lemon juice), sodium benzoate, sodium metabisulfite and sodium sulfite (preservatives), lemon oil.), Rosemary, Kosher Salt, Black pepper (Black Pepper), Grey Poupon Mustard (Distilled White Vinegar, Mustard Seed, Water, Salt, White Wine, Citric Acid, Tartaric Acid, Fruit Pectin, Sugar, Spices.), Spice Paprika Smoked (Paprika, Silicon Dioxide (added to make free flowing).), Cane Sugar (Sugar).",
-            "allergens": [
-              "Soy"
-            ],
+            "calories": 311.0,
+            "ingredients": "Red Lentils, Mushroom Mix Case, Beets, Arugula, Extra Virgin Olive Oil, Garlic Whole Peeled Case, Red Bell Peppers, Lemon Juice (Lemon juice from concentrate (water, concentrated lemon juice), sodium benzoate, sodium metabisulfite and sodium sulfite (preservatives), lemon oil.), Rosemary, Paprika (Paprika, Silicon Dioxide (added to make free flowing).), Kosher Salt, Black pepper (Black Pepper), Spice Paprika Smoked (Paprika, Silicon Dioxide (added to make free flowing).), Coriander - Ground.",
+            "allergens": [],
             "dietary_labels": [
               "Vegan"
             ],
             "is_vegan": true,
             "is_vegetarian": true,
             "nutrition": {
-              "calories": 228.0,
-              "fat_g": 7.0,
-              "saturated_fat_g": 1.4,
+              "calories": 311.0,
+              "fat_g": 3.6,
+              "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 147.0,
-              "carbohydrates_g": 30.0,
-              "fiber_g": 6.0,
+              "sodium_mg": 205.0,
+              "carbohydrates_g": 51.0,
+              "fiber_g": 11.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 1.0,
-              "protein_g": 13.0,
-              "potassium_mg": 183.0,
-              "calcium_mg": 21.0,
-              "iron_mg": 4.0
+              "total_sugar_g": 2.0,
+              "protein_g": 22.0,
+              "potassium_mg": 310.0,
+              "calcium_mg": 35.0,
+              "iron_mg": 6.9
             }
           },
           {
@@ -315093,31 +315091,29 @@
             "name": "Smoky Mushroom, Beet & Lentil Greens",
             "description": "",
             "serving_size": "6 oz",
-            "calories": 228.0,
-            "ingredients": "Crimini Mushrooms, Red Lentils, Mushroom Mix Case, Beets, Arugula, Smart Balance® Buttery Spread (Oil blend (canola, palm, olive, and soybean oils), water, less than 2% of: salt, pea protein, natgural and artificial flavors, sunflower lecithin, lactic acid, vitamin A palmitate, beta carotene (color), vitamin D, monoglycerides of vegetable fatty acids (emulsifier), potassium sorbate, calcium disodium EDTA (to preserve freshness).), Extra Virgin Olive Oil, Garlic Whole Peeled Case, Lemon Juice (Lemon juice from concentrate (water, concentrated lemon juice), sodium benzoate, sodium metabisulfite and sodium sulfite (preservatives), lemon oil.), Rosemary, Kosher Salt, Black pepper (Black Pepper), Grey Poupon Mustard (Distilled White Vinegar, Mustard Seed, Water, Salt, White Wine, Citric Acid, Tartaric Acid, Fruit Pectin, Sugar, Spices.), Spice Paprika Smoked (Paprika, Silicon Dioxide (added to make free flowing).), Cane Sugar (Sugar).",
-            "allergens": [
-              "Soy"
-            ],
+            "calories": 311.0,
+            "ingredients": "Red Lentils, Mushroom Mix Case, Beets, Arugula, Extra Virgin Olive Oil, Garlic Whole Peeled Case, Red Bell Peppers, Lemon Juice (Lemon juice from concentrate (water, concentrated lemon juice), sodium benzoate, sodium metabisulfite and sodium sulfite (preservatives), lemon oil.), Rosemary, Paprika (Paprika, Silicon Dioxide (added to make free flowing).), Kosher Salt, Black pepper (Black Pepper), Spice Paprika Smoked (Paprika, Silicon Dioxide (added to make free flowing).), Coriander - Ground.",
+            "allergens": [],
             "dietary_labels": [
               "Vegan"
             ],
             "is_vegan": true,
             "is_vegetarian": true,
             "nutrition": {
-              "calories": 228.0,
-              "fat_g": 7.0,
-              "saturated_fat_g": 1.4,
+              "calories": 311.0,
+              "fat_g": 3.6,
+              "saturated_fat_g": 0.4,
               "trans_fat_g": 0.0,
               "cholesterol_mg": 0.0,
-              "sodium_mg": 147.0,
-              "carbohydrates_g": 30.0,
-              "fiber_g": 6.0,
+              "sodium_mg": 205.0,
+              "carbohydrates_g": 51.0,
+              "fiber_g": 11.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 1.0,
-              "protein_g": 13.0,
-              "potassium_mg": 183.0,
-              "calcium_mg": 21.0,
-              "iron_mg": 4.0
+              "total_sugar_g": 2.0,
+              "protein_g": 22.0,
+              "potassium_mg": 310.0,
+              "calcium_mg": 35.0,
+              "iron_mg": 6.9
             }
           },
           {
