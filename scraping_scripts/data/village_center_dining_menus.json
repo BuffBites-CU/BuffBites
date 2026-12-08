@@ -61992,30 +61992,32 @@
             }
           },
           {
-            "name": "Red Hot Chicken Wings",
+            "name": "Hatch Chili Cheese Links",
             "description": "",
-            "serving_size": "10 wing",
-            "calories": 658.0,
-            "ingredients": "Chicken Drummies (Chicken Wing Sections, Water, Salt, and Sodium Phosphates.), Franks Red Hot Sauce (Aged Cayenne Red Peppers, Distilled Vinegar, Water, Salt and Garlic Powder.), Kosher Salt, Black pepper (Black Pepper).",
-            "allergens": [],
+            "serving_size": "4 oz link",
+            "calories": 310.0,
+            "ingredients": "Pork, Green Chili Peppers, Reduced Fat Mozzarella Cheese (Pasteurized Part Skim Milk, Nonfat Milk, Modified Food Starch, Cultures, Salt, Vitamin A Palmitate, Enzymes), Salt, Seasoning..",
+            "allergens": [
+              "Milk"
+            ],
             "dietary_labels": [],
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 658.0,
-              "fat_g": 45.0,
-              "saturated_fat_g": 0.0,
+              "calories": 310.0,
+              "fat_g": 26.0,
+              "saturated_fat_g": 9.0,
               "trans_fat_g": 0.0,
-              "cholesterol_mg": 362.0,
-              "sodium_mg": 5179.0,
+              "cholesterol_mg": 75.0,
+              "sodium_mg": 800.0,
               "carbohydrates_g": 1.0,
               "fiber_g": 0.0,
               "added_sugar_g": 0.0,
               "total_sugar_g": 0.0,
-              "protein_g": 59.0,
-              "potassium_mg": 15.0,
-              "calcium_mg": 5.0,
-              "iron_mg": 0.1
+              "protein_g": 16.0,
+              "potassium_mg": 10.0,
+              "calcium_mg": 48.0,
+              "iron_mg": 1.0
             }
           }
         ],
@@ -74779,35 +74781,6 @@
               "potassium_mg": 181.0,
               "calcium_mg": 67.0,
               "iron_mg": 1.8
-            }
-          },
-          {
-            "name": "Hatch Chili Cheese Links",
-            "description": "",
-            "serving_size": "4 oz link",
-            "calories": 310.0,
-            "ingredients": "Pork, Green Chili Peppers, Reduced Fat Mozzarella Cheese (Pasteurized Part Skim Milk, Nonfat Milk, Modified Food Starch, Cultures, Salt, Vitamin A Palmitate, Enzymes), Salt, Seasoning..",
-            "allergens": [
-              "Milk"
-            ],
-            "dietary_labels": [],
-            "is_vegan": false,
-            "is_vegetarian": false,
-            "nutrition": {
-              "calories": 310.0,
-              "fat_g": 26.0,
-              "saturated_fat_g": 9.0,
-              "trans_fat_g": 0.0,
-              "cholesterol_mg": 75.0,
-              "sodium_mg": 800.0,
-              "carbohydrates_g": 1.0,
-              "fiber_g": 0.0,
-              "added_sugar_g": 0.0,
-              "total_sugar_g": 0.0,
-              "protein_g": 16.0,
-              "potassium_mg": 10.0,
-              "calcium_mg": 48.0,
-              "iron_mg": 1.0
             }
           },
           {
