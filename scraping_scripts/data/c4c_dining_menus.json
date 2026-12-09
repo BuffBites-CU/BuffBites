@@ -95699,11 +95699,11 @@
             }
           },
           {
-            "name": "Bacon, Jalapeno, & Pineapple Pizza",
+            "name": "Pepperoni Pizza",
             "description": "",
             "serving_size": "1 slice",
-            "calories": 643.0,
-            "ingredients": "Cheese Mozzarella Shredded (INGREDIENTS: Low moisture part skim mozzarella cheese (pasteurized part skim milk, cheese cultures, salt, enzymes)), Organic Flour, Bacon (Cured With: Water, Contains 2% Or Less Of: Salt, Sugar, Sodium Erythorbate, Sodium Nitrite. May Contain Natural Smoke Flavoring, Sodium Phosphates.), Pineapple, Water, Pizza Sauce (Vine-ripened fresh tomatoes, salt, dehydrated basil and naturally derived citric acid.), Oil Blend (80% soybean oil, 20% olive pomace oil.), Pepper Jalapeno Case, Corn Meal (Enriched yellow corn meal (niacin, thiamin mononitrate, riboflavin, reduced iron, folic acid).), Sugar Granulated (Sugar), Kosher Salt, All Purpose Flour (Bleached Wheat Flour, Malted Barley Flour, Niacin, Iron, Thiamin Mononitrate, Riboflavin, Folic Acid), Garlic Granules, Extra Virgin Olive Oil, Garlic Whole Peeled Case, Yeast Instant Gold (Yeast (Saccharomyces cerevisiae), sorbitan monostearate, ascorbic acid.), Basil, Black pepper (Black Pepper).",
+            "calories": 279.0,
+            "ingredients": "Organic Flour, Cheese Mozzarella Shredded (INGREDIENTS: Low moisture part skim mozzarella cheese (pasteurized part skim milk, cheese cultures, salt, enzymes)), Water, Pizza Sauce (Vine-ripened fresh tomatoes, salt, dehydrated basil and naturally derived citric acid.), Pepperoni (Ingredients, Bha, Bht With Citric Acid Added To Help Protect Flavor Ingredients: Pork, Beef, Salt, Contains 2% Or Less Of Water, Dextrose, Spices, Lactic Acid Starter Culture, Sodium Ascorbate, Oleoresin Of Paprika, Garlic Powder, Sodium Nitrite, Bha, Bht, Citric Acid. In Collagen Casing.), Oil Blend (80% soybean oil, 20% olive pomace oil.), Corn Meal (Enriched yellow corn meal (niacin, thiamin mononitrate, riboflavin, reduced iron, folic acid).), Parmesan Cheese ((pasteurized milk, salt, cheese cultures, enzymes), powdered cellulose (to prevent caking).), Sugar Granulated (Sugar), Kosher Salt, All Purpose Flour (Bleached Wheat Flour, Malted Barley Flour, Niacin, Iron, Thiamin Mononitrate, Riboflavin, Folic Acid), Garlic Granules, Extra Virgin Olive Oil, Garlic Whole Peeled Case, Yeast Instant Gold (Yeast (Saccharomyces cerevisiae), sorbitan monostearate, ascorbic acid.), Basil, Black pepper (Black Pepper).",
             "allergens": [
               "Milk",
               "Wheat"
@@ -95712,20 +95712,20 @@
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 643.0,
-              "fat_g": 36.0,
-              "saturated_fat_g": 12.0,
-              "trans_fat_g": 0.4,
-              "cholesterol_mg": 73.0,
-              "sodium_mg": 1127.0,
-              "carbohydrates_g": 50.0,
-              "fiber_g": 3.0,
+              "calories": 279.0,
+              "fat_g": 15.0,
+              "saturated_fat_g": 4.9,
+              "trans_fat_g": 0.2,
+              "cholesterol_mg": 23.0,
+              "sodium_mg": 440.0,
+              "carbohydrates_g": 24.0,
+              "fiber_g": 1.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 7.0,
-              "protein_g": 30.0,
-              "potassium_mg": 372.0,
-              "calcium_mg": 396.0,
-              "iron_mg": 1.6
+              "total_sugar_g": 2.0,
+              "protein_g": 11.0,
+              "potassium_mg": 100.0,
+              "calcium_mg": 167.0,
+              "iron_mg": 0.7
             }
           }
         ],
