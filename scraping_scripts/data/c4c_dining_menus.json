@@ -139423,11 +139423,11 @@
         ],
         "Italian - Stone-Fired Pizza": [
           {
-            "name": "BBQ Chicken Pizza",
+            "name": "Pepperoni Pizza",
             "description": "",
             "serving_size": "1 slice",
-            "calories": 245.0,
-            "ingredients": "Chicken Breast Chunk (Chicken nuggets containing up to 12% of a solution of water and sea salt.), Organic Flour, Cheese Mozzarella Shredded (INGREDIENTS: Low moisture part skim mozzarella cheese (pasteurized part skim milk, cheese cultures, salt, enzymes)), Ketchup (Tomato Concentrate, Sugar, Distilled Vinegar, Salt, Onion Powder, Natural Flavors), Water, Oil Blend (80% soybean oil, 20% olive pomace oil.), Red Bermuda Onions, Tomato Sauce (Tomato concentrate (tomato paste, water), salt, spice, dextrose, garlic powder, onion powder and natural flavors.), Corn Meal (Enriched yellow corn meal (niacin, thiamin mononitrate, riboflavin, reduced iron, folic acid).), Molasses (Ingredients:, Molasses), Brown Sugar, Red Wine Vinegar (Red wine vinegar (diluted with water to 5% acidity), potassium metabisulfite (a preservative).), Parmesan Cheese ((pasteurized milk, salt, cheese cultures, enzymes), powdered cellulose (to prevent caking).), Fresh Parsley, All Purpose Flour (Bleached Wheat Flour, Malted Barley Flour, Niacin, Iron, Thiamin Mononitrate, Riboflavin, Folic Acid), Kosher Salt, Sugar Granulated (Sugar), Garlic Granules, Yeast Instant Gold (Yeast (Saccharomyces cerevisiae), sorbitan monostearate, ascorbic acid.), Liquid Smoke (Water, Natural Hickory Smoke Concentrate.), Black Pepper (Black Pepper), Spice Paprika Smoked (Paprika, Silicon Dioxide (added to make free flowing).), Onion Granules, Chili Powder (Ingredients:  Jalapeno Chili Powder), Celery Seed, Cinnamon Sticks, Cayenne Pepper (Black Pepper).",
+            "calories": 279.0,
+            "ingredients": "Organic Flour, Cheese Mozzarella Shredded (INGREDIENTS: Low moisture part skim mozzarella cheese (pasteurized part skim milk, cheese cultures, salt, enzymes)), Water, Pizza Sauce (Vine-ripened fresh tomatoes, salt, dehydrated basil and naturally derived citric acid.), Pepperoni (Ingredients, Bha, Bht With Citric Acid Added To Help Protect Flavor Ingredients: Pork, Beef, Salt, Contains 2% Or Less Of Water, Dextrose, Spices, Lactic Acid Starter Culture, Sodium Ascorbate, Oleoresin Of Paprika, Garlic Powder, Sodium Nitrite, Bha, Bht, Citric Acid. In Collagen Casing.), Oil Blend (80% soybean oil, 20% olive pomace oil.), Corn Meal (Enriched yellow corn meal (niacin, thiamin mononitrate, riboflavin, reduced iron, folic acid).), Parmesan Cheese ((pasteurized milk, salt, cheese cultures, enzymes), powdered cellulose (to prevent caking).), Sugar Granulated (Sugar), Kosher Salt, All Purpose Flour (Bleached Wheat Flour, Malted Barley Flour, Niacin, Iron, Thiamin Mononitrate, Riboflavin, Folic Acid), Garlic Granules, Extra Virgin Olive Oil, Garlic Whole Peeled Case, Yeast Instant Gold (Yeast (Saccharomyces cerevisiae), sorbitan monostearate, ascorbic acid.), Basil, Black pepper (Black Pepper).",
             "allergens": [
               "Milk",
               "Wheat"
@@ -139436,28 +139436,28 @@
             "is_vegan": false,
             "is_vegetarian": false,
             "nutrition": {
-              "calories": 245.0,
-              "fat_g": 10.0,
-              "saturated_fat_g": 3.5,
+              "calories": 279.0,
+              "fat_g": 15.0,
+              "saturated_fat_g": 4.9,
               "trans_fat_g": 0.2,
-              "cholesterol_mg": 104.0,
-              "sodium_mg": 372.0,
-              "carbohydrates_g": 23.0,
+              "cholesterol_mg": 23.0,
+              "sodium_mg": 440.0,
+              "carbohydrates_g": 24.0,
               "fiber_g": 1.0,
-              "added_sugar_g": 1.0,
-              "total_sugar_g": 5.0,
-              "protein_g": 15.0,
-              "potassium_mg": 206.0,
-              "calcium_mg": 168.0,
-              "iron_mg": 0.6
+              "added_sugar_g": 0.0,
+              "total_sugar_g": 2.0,
+              "protein_g": 11.0,
+              "potassium_mg": 100.0,
+              "calcium_mg": 167.0,
+              "iron_mg": 0.7
             }
           },
           {
-            "name": "Cheese Pizza",
+            "name": "Artichoke, Arugula, Basil, & Feta Pizza",
             "description": "",
             "serving_size": "1 slice",
-            "calories": 240.0,
-            "ingredients": "Organic Flour, Cheese Mozzarella Shredded (INGREDIENTS: Low moisture part skim mozzarella cheese (pasteurized part skim milk, cheese cultures, salt, enzymes)), Water, Pizza Sauce (Vine-ripened fresh tomatoes, salt, dehydrated basil and naturally derived citric acid.), Oil Blend (80% soybean oil, 20% olive pomace oil.), Corn Meal (Enriched yellow corn meal (niacin, thiamin mononitrate, riboflavin, reduced iron, folic acid).), Parmesan Cheese ((pasteurized milk, salt, cheese cultures, enzymes), powdered cellulose (to prevent caking).), Sugar Granulated (Sugar), Kosher Salt, All Purpose Flour (Bleached Wheat Flour, Malted Barley Flour, Niacin, Iron, Thiamin Mononitrate, Riboflavin, Folic Acid), Garlic Granules, Extra Virgin Olive Oil, Garlic Whole Peeled Case, Yeast Instant Gold (Yeast (Saccharomyces cerevisiae), sorbitan monostearate, ascorbic acid.), Basil, Black pepper (Black Pepper).",
+            "calories": 262.0,
+            "ingredients": "Organic Flour, Cheese Mozzarella Shredded (INGREDIENTS: Low moisture part skim mozzarella cheese (pasteurized part skim milk, cheese cultures, salt, enzymes)), Basil Pesto (Basil, Canola Oil, Water, Parmesan Cheese (pasteurized Part-skim Cows’ Milk, Cheese Culture, Salt, Enzymes), Granulated Garlic, Salt.), Artichoke Hearts (Artichoke Hearts, Water, Sunflower Oil, Cane Vinegar, Salt, Spices, Citric Acid.), Water, Oil Blend (80% soybean oil, 20% olive pomace oil.), Baby Arugula, Corn Meal (Enriched yellow corn meal (niacin, thiamin mononitrate, riboflavin, reduced iron, folic acid).), All Purpose Flour (Bleached Wheat Flour, Malted Barley Flour, Niacin, Iron, Thiamin Mononitrate, Riboflavin, Folic Acid), Kosher Salt, Sugar Granulated (Sugar), Garlic Granules, Yeast Instant Gold (Yeast (Saccharomyces cerevisiae), sorbitan monostearate, ascorbic acid.).",
             "allergens": [
               "Milk",
               "Wheat"
@@ -139468,53 +139468,24 @@
             "is_vegan": false,
             "is_vegetarian": true,
             "nutrition": {
-              "calories": 240.0,
-              "fat_g": 12.0,
-              "saturated_fat_g": 3.6,
-              "trans_fat_g": 0.2,
-              "cholesterol_mg": 14.0,
-              "sodium_mg": 303.0,
-              "carbohydrates_g": 24.0,
-              "fiber_g": 1.0,
+              "calories": 262.0,
+              "fat_g": 15.0,
+              "saturated_fat_g": 3.4,
+              "trans_fat_g": 0.1,
+              "cholesterol_mg": 11.0,
+              "sodium_mg": 285.0,
+              "carbohydrates_g": 23.0,
+              "fiber_g": 2.0,
               "added_sugar_g": 0.0,
-              "total_sugar_g": 2.0,
-              "protein_g": 10.0,
-              "potassium_mg": 78.0,
-              "calcium_mg": 167.0,
-              "iron_mg": 0.6
+              "total_sugar_g": 1.0,
+              "protein_g": 9.0,
+              "potassium_mg": 94.0,
+              "calcium_mg": 144.0,
+              "iron_mg": 0.7
             }
           }
         ],
         "Italian - Vegetables & Sides": [
-          {
-            "name": "Roasted Broccoli",
-            "description": "",
-            "serving_size": "0.5 cups",
-            "calories": 47.0,
-            "ingredients": "Broccoli Florets, Extra Virgin Olive Oil, Garlic Granules, Lemon Juice (Lemon juice from concentrate (water, concentrated lemon juice), sodium benzoate, sodium metabisulfite and sodium sulfite (preservatives), lemon oil.), Kosher Salt.",
-            "allergens": [],
-            "dietary_labels": [
-              "Vegan"
-            ],
-            "is_vegan": true,
-            "is_vegetarian": true,
-            "nutrition": {
-              "calories": 47.0,
-              "fat_g": 3.8,
-              "saturated_fat_g": 0.6,
-              "trans_fat_g": 0.0,
-              "cholesterol_mg": 0.0,
-              "sodium_mg": 188.0,
-              "carbohydrates_g": 3.0,
-              "fiber_g": 1.0,
-              "added_sugar_g": 0.0,
-              "total_sugar_g": 1.0,
-              "protein_g": 1.0,
-              "potassium_mg": 140.0,
-              "calcium_mg": 20.0,
-              "iron_mg": 0.4
-            }
-          },
           {
             "name": "Garlic Bread",
             "description": "",
@@ -139544,6 +139515,35 @@
               "protein_g": 4.0,
               "potassium_mg": 13.0,
               "calcium_mg": 86.0,
+              "iron_mg": 0.4
+            }
+          },
+          {
+            "name": "Roasted Lemon and Balsamic Zucchini",
+            "description": "",
+            "serving_size": "4 oz serving",
+            "calories": 31.0,
+            "ingredients": "Fresh Zucchini, Lemon Juice (Lemon juice from concentrate (water, concentrated lemon juice), sodium benzoate, sodium metabisulfite and sodium sulfite (preservatives), lemon oil.), Balsamic Vinegar (Organic Balsamic Vinegar.), Extra Virgin Olive Oil, Kosher Salt, Black pepper (Black Pepper), Herb Mint Fresh 1 LB, Sugar Granulated (Sugar).",
+            "allergens": [],
+            "dietary_labels": [
+              "Vegan"
+            ],
+            "is_vegan": true,
+            "is_vegetarian": true,
+            "nutrition": {
+              "calories": 31.0,
+              "fat_g": 1.7,
+              "saturated_fat_g": 0.3,
+              "trans_fat_g": 0.0,
+              "cholesterol_mg": 0.0,
+              "sodium_mg": 201.0,
+              "carbohydrates_g": 3.0,
+              "fiber_g": 1.0,
+              "added_sugar_g": 0.0,
+              "total_sugar_g": 2.0,
+              "protein_g": 1.0,
+              "potassium_mg": 287.0,
+              "calcium_mg": 20.0,
               "iron_mg": 0.4
             }
           }
